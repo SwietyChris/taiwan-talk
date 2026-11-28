@@ -1,0 +1,11 @@
+# secrets (BYOK keys live in browser localStorage, but never risk a file)
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# node (not used today, future-proof)
+node_modules/
