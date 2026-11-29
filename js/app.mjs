@@ -1,18 +1,18 @@
-const APP_VERSION = "v15";
+const APP_VERSION = "v16";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
-import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs?v=15";
-import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs?v=15";
-import { requestReview, saveReviewVocab } from "./review.mjs?v=15";
-import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs?v=15";
-import { onVoicesReady, pickBestZhVoice, getVoices, speak } from "./speech.mjs?v=15";
-import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=15";
-import { listModels, chat } from "./mistral.mjs?v=15";
-import { toTraditional, ensureConverter } from "./hanzi.mjs?v=15";
-import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs?v=15";
-import { t, applyI18n, lang } from "./i18n.mjs?v=15";
-import { initCards, cardsOnShow } from "./flashcards.mjs?v=15";
+import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs?v=16";
+import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs?v=16";
+import { requestReview, saveReviewVocab } from "./review.mjs?v=16";
+import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs?v=16";
+import { onVoicesReady, pickBestZhVoice, getVoices, speak } from "./speech.mjs?v=16";
+import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=16";
+import { listModels, chat } from "./mistral.mjs?v=16";
+import { toTraditional, ensureConverter } from "./hanzi.mjs?v=16";
+import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs?v=16";
+import { t, applyI18n, lang } from "./i18n.mjs?v=16";
+import { initCards, cardsOnShow } from "./flashcards.mjs?v=16";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));

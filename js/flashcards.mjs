@@ -8,11 +8,11 @@
 // - 🎤 practice with Mistral: see English, say/type the word, Voxtral
 //   transcribes, Mistral judges, the word is spoken with the zh-TW OS voice
 
-import { WORDLIST } from "./wordlist.mjs?v=15";
-import { load, save, getSettings } from "./store.mjs?v=15";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=15";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=15";
-import { t } from "./i18n.mjs?v=15";
+import { WORDLIST } from "./wordlist.mjs?v=16";
+import { load, save, getSettings } from "./store.mjs?v=16";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=16";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=16";
+import { t } from "./i18n.mjs?v=16";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));

@@ -472,3 +472,26 @@ input, select, textarea { font-family: inherit; }
 .fc-nav .icon-btn { min-width: 44px; }
 .fc-edit { flex: 1; min-width: 120px; background: var(--bg); color: var(--text); border: 1px solid var(--accent-2); border-radius: 8px; padding: 4px 8px; font-size: 13px; }
 .fc-r-en { display: flex; align-items: center; gap: 4px; }
+
+/* ---- cards: bigger text with font-size setting (esp. hanzi) ---- */
+.fc-word { font-size: 52px; }
+.fc-r-word { font-size: 24px; }
+.fc-py { font-size: 24px; }
+.fc-en { font-size: 25px; }
+.big-en { font-size: 34px; }
+.fc-r-py, .fc-r-en, .fc-meta, .fc-summary, .fc-hint { font-size: 15px; }
+.fc-levels .chip { font-size: 15px; padding: 8px 14px; }
+html.fs-big .fc-word { font-size: 64px; }
+html.fs-big .fc-r-word { font-size: 28px; }
+html.fs-big .fc-py { font-size: 28px; }
+html.fs-big .fc-en { font-size: 29px; }
+html.fs-big .big-en { font-size: 40px; }
+html.fs-big .fc-r-py, html.fs-big .fc-r-en, html.fs-big .fc-meta, html.fs-big .fc-summary, html.fs-big .fc-hint { font-size: 17px; }
+html.fs-big .fc-levels .chip { font-size: 17px; }
+html.fs-xl .fc-word { font-size: 78px; }
+html.fs-xl .fc-r-word { font-size: 32px; }
+html.fs-xl .fc-py { font-size: 32px; }
+html.fs-xl .fc-en { font-size: 34px; }
+html.fs-xl .big-en { font-size: 48px; }
+html.fs-xl .fc-r-py, html.fs-xl .fc-r-en, html.fs-xl .fc-meta, html.fs-xl .fc-summary, html.fs-xl .fc-hint { font-size: 19px; }
+html.fs-xl .fc-levels .chip { font-size: 19px; }
