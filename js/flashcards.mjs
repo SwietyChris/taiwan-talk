@@ -8,11 +8,11 @@
 // - 🎤 practice with Mistral: see English, say/type the word, Voxtral
 //   transcribes, Mistral judges, the word is spoken with the zh-TW OS voice
 
-import { WORDLIST } from "./wordlist.mjs?v=12";
-import { load, save, getSettings } from "./store.mjs?v=12";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=12";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=12";
-import { t } from "./i18n.mjs?v=12";
+import { WORDLIST } from "./wordlist.mjs?v=13";
+import { load, save, getSettings } from "./store.mjs?v=13";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=13";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=13";
+import { t } from "./i18n.mjs?v=13";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -250,6 +250,30 @@ function editRow(rowEl, key) {
   inp.onkeydown = (e) => { if (e.key === "Enter") done(true); if (e.key === "Escape") done(false); };
 }
 
+// ---------- translate whole list ----------
+
+async function translateWholeList(btn) {
+  const s = getSettings();
+  if (!s.apiKey) { $("#fc-summary").textContent = t("needKey"); return; }
+  const words = currentListWords();
+  const missing = words.map((w) => w.key).filter((k) => !translations()[k]);
+  if (!missing.length) { $("#fc-summary").textContent = t("translatedDone"); return; }
+  btn.disabled = true;
+  const CH = 25;
+  try {
+    for (let i = 0; i < missing.length; i += CH) {
+      const chunk = missing.slice(i, i + CH);
+      $("#fc-summary").textContent = t("translatingList", { a: Math.min(i + CH, missing.length), b: missing.length });
+      try { await ensureTranslations(chunk); } catch (e) { console.error("translate chunk failed", e); }
+      renderList();
+    }
+    $("#fc-summary").textContent = t("translatedDone");
+  } finally {
+    btn.disabled = false;
+    renderCardsHome();
+  }
+}
+
 // ---------- review session ----------
 
 function startSession() {
@@ -260,7 +284,8 @@ function startSession() {
   const fresh = words.filter((w) => !cs[w.key]);
   const rest = words.filter((w) => cs[w.key] && cs[w.key].due > now);
   const pick = (arr) => [...arr].sort(() => Math.random() - 0.5);
-  const queue = due.length ? pick(due) : fresh.length ? pick(fresh) : pick(rest);
+  // every word of the list, due cards first — due badges never block the rest
+  const queue = [...pick(due), ...pick(fresh), ...pick(rest)];
   if (!queue.length) { $("#fc-summary").textContent = t("noCards"); return; }
   session = { queue, idx: 0 };
   $("#fc-list").style.display = "none";
@@ -326,7 +351,7 @@ async function startPractice() {
   const words = currentListWords();
   const due = words.filter((w) => cs[w.key]?.due && cs[w.key].due <= now);
   const fresh = words.filter((w) => !cs[w.key]);
-  const pool = due.length ? due : fresh.length ? fresh : words;
+  const pool = [...due, ...fresh, ...words.filter((w) => cs[w.key] && cs[w.key].due > now)];
   practice = { words: [...pool].sort(() => Math.random() - 0.5), idx: 0 };
   $("#fc-list").style.display = "none";
   $("#fc-session").style.display = "none";
@@ -417,6 +442,7 @@ export function initCards() {
   $("#fc-home").onclick = () => { session = null; practice = null; recorder?.abort?.(); recorder = null; renderCardsHome(); };
   $("#fc-start").onclick = startSession;
   $("#fc-practice").onclick = startPractice;
+  $("#fc-translate").onclick = (e) => translateWholeList(e.currentTarget);
   $("#fc-card").onclick = flipCard;
   $("#fc-speak").onclick = (e) => {
     e.stopPropagation();

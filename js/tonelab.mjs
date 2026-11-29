@@ -1,4 +1,4 @@
-import { seriesStats } from "./pitch.mjs?v=12";
+import { seriesStats } from "./pitch.mjs?v=13";
 
 // tonelab.mjs — tone-pair drill data + idealized contours + scoring.
 // Method based on AllSet Learning / Sinosplice tone-pair research:
