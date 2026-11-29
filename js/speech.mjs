@@ -199,6 +199,10 @@ export class LiveMic {
       audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
     });
     const src = this.ctx.createMediaStreamSource(this.stream);
+    const outGain = this.ctx.createGain();
+    outGain.gain.value = 0;
+    src.connect(outGain);
+    outGain.connect(this.ctx.destination); // iOS audio-graph pull
     this.analyser = this.ctx.createAnalyser();
     this.analyser.fftSize = 1024;
     this.buf = new Float32Array(this.analyser.fftSize);
@@ -265,7 +269,7 @@ export class LiveMic {
     this.closed = true;
     try { this.recorder?.stop(); } catch {}
     this.stream?.getTracks().forEach((t) => t.stop());
-    this.ctx?.close?.();
-    this.stream = null; this.ctx = null; this.analyser = null;
+    // shared AudioContext: leave it running (see pitch.mjs)
+    this.stream = null; this.analyser = null;
   }
 }

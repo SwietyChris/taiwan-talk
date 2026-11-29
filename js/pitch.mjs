@@ -156,6 +156,12 @@ export class PitchTracker {
       audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
     });
     const src = this.ctx.createMediaStreamSource(this.stream);
+    // iOS: route through a zero-gain node to destination so the input graph
+    // actually gets pulled/processed (without it, analyser can see silence)
+    const outGain = this.ctx.createGain();
+    outGain.gain.value = 0;
+    src.connect(outGain);
+    outGain.connect(this.ctx.destination);
     this.analyser = this.ctx.createAnalyser();
     this.analyser.fftSize = 2048;
     this.buf = new Float32Array(this.analyser.fftSize);
@@ -180,9 +186,10 @@ export class PitchTracker {
     this.running = false;
     cancelAnimationFrame(this.raf);
     this.stream?.getTracks().forEach((t) => t.stop());
-    try { this.ctx?.close(); } catch { /* noop */ }
+    // NOTE: do NOT close this.ctx — it is the shared unlockAudio() context.
+    // Closing it would kill all later mic usage (the 'works once then dies' bug).
     this.stream = null;
-    this.ctx = null;
+    this.analyser = null;
     return smoothContour(this.frames);
   }
 }

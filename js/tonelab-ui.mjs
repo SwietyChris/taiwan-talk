@@ -14,6 +14,7 @@ let tracker = null;
 let quizPair = null;
 let quizWord = null;
 let quizLock = false;
+let lastUserCurve = null;
 
 // ---------- pair grid ----------
 
@@ -63,6 +64,7 @@ function newWord() {
   $("#tl-en").textContent = currentWord.en;
   $("#tl-score").innerHTML = "";
   $("#tl-feedback").innerHTML = "";
+  lastUserCurve = null;
   drawChart();
 }
 
@@ -114,6 +116,7 @@ async function recordAttempt() {
   const result = scoreAttempt(split, pair);
   recordProdScore(currentPairId, result.overall);
 
+  lastUserCurve = result.curve;
   drawChart(result.curve);
   const tone = result.overall >= 80 ? "var(--good)" : result.overall >= 55 ? "var(--accent-2)" : "var(--accent)";
   $("#tl-score").innerHTML = `<span class="big" style="color:${tone}">${result.overall}</span> <span style="color:var(--muted)">/ 100</span> <span style="font-size:12px;color:var(--muted)">（第一聲字 ${result.s1.score}・第二聲字 ${result.s2.score}）</span>`;
@@ -138,7 +141,8 @@ function idealPoints(pair) {
   ];
 }
 
-function drawChart(userCurve = null) {
+function drawChart(userCurve) {
+  if (userCurve === undefined) userCurve = lastUserCurve;
   const canvas = $("#tl-canvas");
   if (!canvas) return;
   const dpr = window.devicePixelRatio || 1;
