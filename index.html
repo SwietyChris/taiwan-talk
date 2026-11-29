@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=11" />
+  <link rel="stylesheet" href="css/style.css?v=12" />
 </head>
 <body>
   <header class="topbar">
@@ -57,7 +57,7 @@
 
     <footer class="foot" data-i18n-html="footer">
       你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v11</b>
+      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v12</b>
     </footer>
   </main>
 
@@ -132,6 +132,7 @@
   <main id="cards" class="view">
     <div class="tl-head">
       <div class="tl-title" data-i18n-html="cardsTitle">詞卡 <span class="en">TOCFL 八千詞 flashcards</span></div>
+      <button id="fc-home" class="btn small secondary" data-i18n="homeBtn" title="🏠">🏠 列表</button>
     </div>
     <div id="fc-levels" class="fc-levels scenario-row"></div>
     <div id="fc-summary" class="fc-summary"></div>
@@ -142,7 +143,11 @@
 
     <div id="fc-session" class="fc-session" style="display:none">
       <div class="fc-progress"><div id="fc-progress-fill"></div></div>
-      <div id="fc-count" class="fc-count"></div>
+      <div class="fc-nav">
+        <button id="fc-prev" class="icon-btn" data-i18n-title="prevT" title="◀ 上一張">◀</button>
+        <div id="fc-count" class="fc-count"></div>
+        <button id="fc-next" class="icon-btn" data-i18n-title="nextT" title="下一張 ▶">▶</button>
+      </div>
       <div id="fc-card" class="fc-card">
         <div class="fc-front">
           <div id="fc-word" class="fc-word"></div>
@@ -160,15 +165,20 @@
         <button class="btn small" data-grade="hard" data-i18n="gHard">困難</button>
         <button class="btn small secondary" data-grade="good" data-i18n="gGood">好</button>
         <button class="btn small" data-grade="easy" data-i18n="gEasy">簡單</button>
+        <button id="fc-addreview" class="btn small secondary" data-i18n-title="addReview" title="⭐ 加進複習卡">☆</button>
       </div>
     </div>
 
     <div id="fc-practice-panel" class="fc-session" style="display:none">
       <div class="fc-progress"><div id="fcp-progress-fill"></div></div>
-      <div id="fcp-count" class="fc-count"></div>
+      <div class="fc-nav">
+        <button id="fcp-prev" class="icon-btn" data-i18n-title="prevT" title="◀ 上一個">◀</button>
+        <div id="fcp-count" class="fc-count"></div>
+        <button id="fcp-next" class="icon-btn" data-i18n-title="nextWord" title="下一個 ▶">▶</button>
+      </div>
       <div class="fc-card">
         <div id="fcp-en" class="fc-en big-en"></div>
-        <div class="fc-hint" data-i18n="practiceHint">看英文，用中文唸出這個詞</div>
+        <div class="fc-hint" data-i18n="practiceHint">看英文，用中文唸出這個詞（或打出來）</div>
         <div id="fcp-target" class="fc-py"></div>
         <div class="chat-input-row">
           <input id="fcp-input" type="text" data-i18n-ph="practicePh" placeholder="打出來…或按 🎤 說" />
@@ -178,7 +188,6 @@
         <div id="fcp-feedback" class="tl-feedback"></div>
         <div class="fc-grades" style="display:flex">
           <button id="fcp-replay" class="btn small secondary">🔊</button>
-          <button id="fcp-next" class="btn primary small" data-i18n="nextWord">下一個 →</button>
         </div>
       </div>
     </div>
@@ -287,6 +296,6 @@
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=11"></script>
+  <script type="module" src="js/app.mjs?v=12"></script>
 </body>
 </html>

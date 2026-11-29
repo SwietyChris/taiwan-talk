@@ -3,7 +3,7 @@
 // and dynamic JS strings go through t(key, vars).
 // A ?lang=zh|en URL param overrides the stored setting (testing/sharing links).
 
-import { getSettings, updateSettings } from "./store.mjs?v=11";
+import { getSettings, updateSettings } from "./store.mjs?v=12";
 
 const STRINGS = {
   zh: {
@@ -18,7 +18,7 @@ const STRINGS = {
     startChat: "開始聊天 →",
     savedWords: "單字卡 (未來 FSRS 複習)",
     history: "聊天紀錄",
-    footer: "你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id=\"ver\">v11</b>",
+    footer: "你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id=\"ver\">v12</b>",
     endChat: "結束 & 復盤",
     endChatBusy: "復盤中…",
     micTap: "點按",
@@ -126,6 +126,15 @@ const STRINGS = {
     practiceHint: "看英文，用中文唸出這個詞（或打出來）",
     practicePh: "打出來…或按 🎤 說",
     nextWord: "下一個 →",
+    homeBtn: "🏠 列表",
+    reviewDeck: "⭐ 複習卡匣",
+    addReview: "加進複習卡匣 / move to review deck",
+    editCard: "編輯英文意思",
+    delCard: "刪除這張卡",
+    saveEd: "儲存",
+    cancelEd: "取消",
+    prevT: "上一張",
+    nextT: "下一張",
   },
   en: {
     tagline: "Chat with Taiwanese students — learn casual, real-life Mandarin",
@@ -139,7 +148,7 @@ const STRINGS = {
     startChat: "Start chatting →",
     savedWords: "Word cards (future FSRS deck)",
     history: "Chat history",
-    footer: "Your API key stays in this browser's localStorage on this device — calls go straight to Mistral. Audio uses the device's built-in Taiwanese voice. Made for Chris 🇹🇼 · <b id=\"ver\">v11</b>",
+    footer: "Your API key stays in this browser's localStorage on this device — calls go straight to Mistral. Audio uses the device's built-in Taiwanese voice. Made for Chris 🇹🇼 · <b id=\"ver\">v12</b>",
     endChat: "End & Review",
     endChatBusy: "Reviewing…",
     micTap: "Tap",
@@ -247,6 +256,15 @@ const STRINGS = {
     practiceHint: "See the English — say the word in Mandarin (or type it)",
     practicePh: "type it… or tap 🎤 and speak",
     nextWord: "Next →",
+    homeBtn: "🏠 List",
+    reviewDeck: "⭐ Review deck",
+    addReview: "add to review deck",
+    editCard: "edit English meaning",
+    delCard: "delete this card",
+    saveEd: "save",
+    cancelEd: "cancel",
+    prevT: "previous card",
+    nextT: "next card",
   },
 };
 

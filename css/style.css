@@ -465,3 +465,10 @@ input, select, textarea { font-family: inherit; }
 .fc-r-en { color: var(--muted); font-size: 13px; flex: 1; }
 .fc-row .tool { margin-left: auto; }
 #fcp-input { flex: 1; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 16px; }
+
+/* ---- cards v2: nav + edit ---- */
+.fc-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.fc-nav .fc-count { margin: 0; }
+.fc-nav .icon-btn { min-width: 44px; }
+.fc-edit { flex: 1; min-width: 120px; background: var(--bg); color: var(--text); border: 1px solid var(--accent-2); border-radius: 8px; padding: 4px 8px; font-size: 13px; }
+.fc-r-en { display: flex; align-items: center; gap: 4px; }

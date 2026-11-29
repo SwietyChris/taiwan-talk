@@ -4,7 +4,7 @@
 // buttons dead. So HTML/CSS/JS are always fetched with cache: "no-store"
 // (network-first), and the cache is only a *fallback for offline* use.
 
-const CACHE = "taiwan-talk-v11";
+const CACHE = "taiwan-talk-v12";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
