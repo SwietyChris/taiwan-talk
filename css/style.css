@@ -435,3 +435,33 @@ input, select, textarea { font-family: inherit; }
   /* bigger text toggle sizes still apply, but cap on tiny screens */
   html.fs-xl { --chat-fs: 22px; --py-fs: 17px; }
 }
+
+/* ---- flashcards (Cards tab) ---- */
+.fc-levels { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.fc-level .fc-n { color: var(--muted); font-size: 12px; }
+.fc-level .fc-due { background: var(--accent); color: #fff; border-radius: 999px; padding: 0 7px; font-size: 11px; }
+.fc-summary { color: var(--muted); font-size: 13px; margin: 6px 2px 12px; }
+.fc-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.fc-session { margin: 8px 0 16px; }
+.fc-progress { height: 6px; background: var(--card); border-radius: 999px; overflow: hidden; margin-bottom: 8px; }
+.fc-progress > div { height: 100%; background: var(--accent-2); width: 0; transition: width .25s; }
+.fc-count { color: var(--muted); font-size: 12px; text-align: right; margin-bottom: 6px; }
+.fc-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 26px 18px; text-align: center; cursor: pointer; user-select: none; }
+.fc-word { font-size: 44px; font-weight: 700; line-height: 1.2; }
+.fs-big .fc-word, .fs-xl .fc-word { font-size: 54px; }
+.fc-py { color: var(--accent-2); font-size: 20px; margin-top: 8px; }
+.fc-front .icon-btn { margin-top: 12px; }
+.fc-en { font-size: 22px; color: var(--text); }
+.big-en { font-size: 30px; font-weight: 600; }
+.fc-meta { color: var(--muted); font-size: 13px; margin-top: 10px; }
+.fc-hint { color: var(--muted); font-size: 12.5px; text-align: center; margin: 10px 0; }
+.fc-grades { display: flex; gap: 8px; justify-content: center; margin-top: 6px; }
+.fc-list { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+.fc-row { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.fc-row.due { border-left: 3px solid var(--accent); }
+.fc-row.learned { opacity: .75; }
+.fc-r-word { font-size: 20px; font-weight: 600; min-width: 90px; }
+.fc-r-py { color: var(--accent-2); font-size: 13px; min-width: 80px; }
+.fc-r-en { color: var(--muted); font-size: 13px; flex: 1; }
+.fc-row .tool { margin-left: auto; }
+#fcp-input { flex: 1; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 16px; }

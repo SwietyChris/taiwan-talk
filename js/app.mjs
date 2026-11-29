@@ -1,4 +1,4 @@
-const APP_VERSION = "v9";
+const APP_VERSION = "v10";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
@@ -12,6 +12,7 @@ import { listModels, chat } from "./mistral.mjs";
 import { toTraditional, ensureConverter } from "./hanzi.mjs";
 import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs";
 import { t, applyI18n, lang } from "./i18n.mjs";
+import { initCards, cardsOnShow } from "./flashcards.mjs";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -99,6 +100,7 @@ async function saveSettings() {
   renderPairGrid?.();
   refreshToneLabStatic?.();
   chatUI?.render();
+  cardsOnShow?.();
   if (key) {
     // validate + populate model list quietly
     try {
@@ -421,18 +423,17 @@ function showReview(review) {
 }
 
 function showView(name) {
-  const target = name === "tonelab" ? $("#tonelab") : name === "chat" ? $("#chat") : $("#home");
+  const target = $("#" + name); // home | chat | tonelab | cards
   if (!target) {
     console.error("[taiwan-talk] view not found:", name);
     showErrorBanner("畫面載入有問題（view missing: " + name + "）— 請按 Ctrl+Shift+R 強制重新整理");
     return;
   }
-  $("#home").classList.remove("active");
-  $("#chat").classList.remove("active");
-  $("#tonelab")?.classList.remove("active");
+  $$(".view").forEach((v) => v.classList.remove("active"));
   target.classList.add("active");
   $$(".tab").forEach((t) => t.classList.toggle("sel", t.dataset.view === (name === "chat" ? "home" : name)));
   if (name === "tonelab") tonelabOnShow?.();
+  if (name === "cards") cardsOnShow?.();
 }
 
 function backHome() {
@@ -491,6 +492,7 @@ async function boot() {
   applyFontSize();
   refreshMicPills();
   initToneLab();
+  initCards();
 
   // top tabs
   $$(".tab").forEach((t) => (t.onclick = () => showView(t.dataset.view)));

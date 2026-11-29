@@ -1,0 +1,7659 @@
+Sheet: 準備級一級(Novice 1)
+"任務領域
+Context","詞彙
+Vocabulary","漢語拼音
+Pinyin","詞類
+Parts of Speech"
+個人資料,我,wŏ,N
+個人資料,你/妳,nĭ,N
+個人資料,他/她,tā,N
+個人資料,我們,wŏmen ,N
+個人資料,你們/妳們,nĭmen ,N
+個人資料,他們/她們,tāmen,N
+個人資料,您,nín ,N
+個人資料,誰,shéi ,N
+個人資料,姓名,xìngmíng ,N
+個人資料,人,rén ,N
+個人資料,國,guó ,N
+個人資料,中國,zhōngguó ,N
+個人資料,美國,měiguó ,N
+個人資料,日本,rìběn ,N
+個人資料,台灣/臺灣,táiwān,N
+個人資料,名字(˙ㄗ),míngzi,N
+個人資料,家,jiā ,N
+個人資料,電話,diànhuà ,N
+個人資料,時間,shíjiān ,N
+個人資料,小時,xiăoshí ,N
+個人資料,現在,xiànzài ,N
+個人資料,今年,jīnnián ,N
+個人資料,今天,jīntiān ,N
+個人資料,明天,míngtiān ,N
+個人資料,昨天,zuótiān ,N
+個人資料,早上,zăoshàng ,N
+個人資料,上午,shàngwŭ,N
+個人資料,中午,zhōngwŭ,N
+個人資料,下午,xiàwŭ,N
+個人資料,晚上,wănshàng ,N
+個人資料,一,yī ,N
+個人資料,二,èr ,N
+個人資料,三,sān ,N
+個人資料,四,sì ,N
+個人資料,五,wŭ,N
+個人資料,六,liù ,N
+個人資料,七,qī ,N
+個人資料,八,bā ,N
+個人資料,九,jiŭ,N
+個人資料,十,shí ,N
+個人資料,兩,liăng ,N
+個人資料,時候,shíhòu ,N
+個人資料,百,băi ,N
+個人資料,半,bàn ,N
+個人資料,千,qiān ,N
+個人資料,爸爸/爸,bàba/bà,N
+個人資料,媽媽/媽,māma/mā,N
+個人資料,哥哥/哥,gēge/gē,N
+個人資料,弟弟/弟,dìdi/dì,N
+個人資料,姊姊/姐姐/姊/姐,jiějie/jiě,N
+個人資料,妹妹/妹,mèimei/mèi,N
+個人資料,小孩(子),xiăohái(zi) ,N
+個人資料,的,de ,Ptc
+個人資料,第,dì ,Det
+個人資料,分,fēn,M
+個人資料,點,diăn,M
+個人資料,個,ge,M
+個人資料,歲,suì ,M
+個人資料,年,nián ,M
+個人資料,住,zhù ,V
+個人資料,來,lái ,V
+個人資料,是,shì ,Vst
+個人資料,姓,xìng ,Vst
+個人資料,覺得,juéde,Vst
+個人資料,喜歡,xĭhuān ,Vst
+個人資料,打電話,dădiànhuà ,Vi
+個人資料,漂亮,piàolìang,Vs
+個人資料,高,gāo ,Vs
+個人資料,老,lăo ,Vs
+個人資料,好,hăo ,Adv
+個人資料,很,hěn ,Adv
+個人資料,真,zhēn ,Adv
+工作,電腦,diànnăo ,N
+工作,老師,lăoshī ,N
+工作,買,măi ,V
+工作,忙,máng ,Vs
+教育,學生,xuéshēng ,N
+教育,大學,dàxué ,N
+教育,學校,xuéxiào ,N
+教育,中文,zhōngwén ,N
+教育,同學,tóngxué ,N
+教育,字,zì ,N
+教育,筆,bĭ,N
+教育,學,xué ,V
+教育,問,wèn ,V
+教育,說,shuō ,V
+教育,寫,xiě ,V
+教育,聽,tīng ,V
+教育,對,duì ,Vs
+教育,能,néng ,Vaux
+教育,可以,kěyĭ,Vaux
+教育,上課,shàngkè ,V-sep
+教育,知道,zhīdào ,Vst
+房屋與家庭、環境,電視(機),diànshì(jī) ,N
+房屋與家庭、環境,水,shuĭ,N
+日常生活,久,jiŭ,Vs-pred
+閒暇時間、娛樂,早,zăo ,Vs
+閒暇時間、娛樂,再,zài ,Adv
+閒暇時間、娛樂,書,shū ,N
+閒暇時間、娛樂,電影,diànyĭng ,N
+閒暇時間、娛樂,以前,yĭqián ,N
+閒暇時間、娛樂,以後,yĭhòu ,N
+閒暇時間、娛樂,走,zŏu ,V
+閒暇時間、娛樂,等,děng ,V
+閒暇時間、娛樂,看,kàn ,V
+閒暇時間、娛樂,就,jiù ,Adv
+與他人的關係,什麼/甚麼,shénme,N
+與他人的關係,朋友,péngyŏu ,N
+與他人的關係,東西,dōngxi ,N
+與他人的關係,吧,ba ,Ptc
+與他人的關係,呢,ne ,Ptc
+與他人的關係,嗎,ma,Ptc
+與他人的關係,找,zhăo ,V
+與他人的關係,做,zuò ,V
+與他人的關係,再見,zàijiàn ,Vi
+與他人的關係,怎麼樣,zěnmeyàng ,Vs
+與他人的關係,叫,jiào ,Vst / V
+與他人的關係,謝謝,xièxie,Vst
+與他人的關係,對不起,duìbùqĭ,nan
+與他人的關係,請問,qĭngwèn ,nan
+旅行,這,zhè ,Det
+旅行,那,nà ,Det
+旅行,公共汽車/公車,gōnggòngqìchē/gōngchē ,N
+旅行,車(子),chē(zi) ,N
+旅行,到,dào ,V
+旅行,去,qù ,V
+旅行,回,huí ,V
+旅行,坐,zuò ,Vi
+旅行,這裡/這裏/這兒,zhèlĭ/zhèr ,N
+旅行,那裡/那裏/那兒,nàlĭ/nàr ,N
+旅行,哪裡/哪裏/哪兒,nălĭ/năr ,N
+旅行,開車,kāichē ,V-sep
+購物,錢,qián ,N
+購物,多少,duōshăo ,N
+購物,給,gěi ,V
+購物,貴,guì ,Vs
+購物,便宜,piányí ,Vs
+購物,大,dà ,Vs
+購物,小,xiăo ,Vs
+購物,難,nán ,Vs
+購物,容易,róngyì ,Vs
+購物,有,yŏu ,Vst
+購物,想,xiăng ,Vst
+飲食,幾,jĭ,Det
+飲食,塊,kuài ,M
+飲食,位,wèi ,M
+飲食,飯,fàn ,N
+飲食,吃,chī ,V
+飲食,請,qĭng ,V
+其他,也,yě ,Adv
+其他,不,bù,Adv
+其他,沒,méi ,Adv
+其他,都,dōu ,Adv
+其他,只,zhĭ,Adv
+其他,可是,kěshì ,Conj
+其他,還是,háishì ,Conj
+其他,了,le,Ptc
+其他,得,de,Ptc
+其他,過,guò ,Ptc
+其他,沒有,méiyŏu,Ptc
+
+
+Sheet: 準備級二級(Novice 2)
+"任務領域
+Context","詞彙
+Vocabulary","漢語拼音
+Pinyin","詞類
+Parts of Speech"
+個人資料,男,nán ,N
+個人資料,女,nǚ ,N
+個人資料,孩子,háizi,N
+個人資料,小姐,xiăojiě ,N
+個人資料,先生,xiānshēng ,N
+個人資料,太太,tàitai ,N
+個人資料,女兒,nǚér ,N
+個人資料,兒子,érzi,N
+個人資料,大家,dàjiā ,N
+個人資料,路,lù ,N
+個人資料,手機,shŏujī ,N
+個人資料,明年,míngnián ,N
+個人資料,去年,qùnián ,N
+個人資料,生日,shēngrì ,N
+個人資料,月,yuè ,N
+個人資料,日,rì ,N
+個人資料,星期,xīngqí,N
+個人資料,星期天/星期日,xīngqítiān/xīngqírì ,N
+個人資料,禮拜天,lĭbàitiān ,N
+個人資料,週末/周末,zhōumò ,N
+個人資料,號,hào ,M
+個人資料,天,tiān ,N / M
+個人資料,從,cóng ,Prep
+個人資料,在,zài ,Prep / Vst
+個人資料,愛,ài ,Vst
+個人資料,快樂,kuàilè ,Vs
+個人資料,太,tài ,Adv
+個人資料,公園,gōngyuán ,N
+個人資料,國家,guójiā ,N
+個人資料,分鐘,fēnzhōng,M
+個人資料,家人,jiārén ,N
+個人資料,胖,pàng ,Vs
+個人資料,矮,ăi ,Vs
+個人資料,瘦,shòu ,Vs
+個人資料,萬,wàn ,N
+個人資料,鐘頭,zhōngtóu ,N
+個人資料,晚,wăn ,N
+個人資料,前天,qiántiān ,N
+個人資料,後天,hòutiān ,N
+個人資料,前年,qiánnián ,N
+個人資料,後年,hòunián ,N
+個人資料,自己,zìjĭ,N
+個人資料,它,tā,N
+個人資料,它們,tāmen ,N
+個人資料,最,zuì ,Adv
+個人資料,怕,pà ,Vst
+個人資料,美,měi ,Vs
+個人資料,應該/應,yīnggāi /yīng,Vaux
+個人資料,真的,zhēnde ,Adv
+個人資料,非常,fēicháng ,Adv
+工作,工作,gōngzuò ,N
+工作,醫生/醫師,yīshēng/yīshī ,N
+教育,一點/一點兒/一點點,yīdiăn/yīdiănr/yīdiăndiăn,Det
+教育,一些,yīxiē ,Det
+教育,本,běn ,M
+教育,張,zhāng ,M
+教育,英文,yīngwén ,N
+教育,紙,zhĭ,N
+教育,問題,wèntí ,N
+教育,意思,yìsi ,N
+教育,餐廳/飯館,cāntīng/fànguăn,N
+教育,畫/畫兒,huà/huàr,V / N
+教育,讀,dú ,V
+教育,會,huì ,Vaux
+教育,為什麼,wèishénme ,Vs
+教育,下課,xiàkè ,V-sep
+教育,說話,shuōhuà ,V-sep
+教育,考試,kăoshì ,V-sep / N
+教育,懂,dŏng ,Vst
+教育,念/唸,niàn ,V
+教育,課,kè ,N
+教育,教,jiāo,V
+教育,告訴,gàosù ,V
+教育,錯,cuò ,Vp
+教育,功課,gōngkè ,N
+教育,教室,jiàoshì ,N
+教育,句子,jùzi ,N
+教育,休息,xiūxí ,Vi
+房屋與家庭、環境,房(子),fáng(zi) ,N
+房屋與家庭、環境,房間,fángjiān ,N
+房屋與家庭、環境,樓,lóu ,M
+房屋與家庭、環境,門,mén ,N
+房屋與家庭、環境,門口,ménkŏu ,N
+房屋與家庭、環境,桌(子),zhuō(zi) ,N
+房屋與家庭、環境,椅(子),yĭ(zi),N
+房屋與家庭、環境,床,chuáng ,N
+房屋與家庭、環境,開,kāi ,V
+房屋與家庭、環境,低,dī,Vs
+房屋與家庭、環境,不錯,bùcuò ,Vs
+房屋與家庭、環境,天氣,tiānqì ,N
+房屋與家庭、環境,空氣,kōngqì ,N
+房屋與家庭、環境,冷,lěng ,Vs
+房屋與家庭、環境,熱,rè ,Vs
+房屋與家庭、環境,雨,yŭ,N
+房屋與家庭、環境,下雨,xiàyŭ,V-sep
+房屋與家庭、環境,風,fēng ,N
+房屋與家庭、環境,山,shān ,N
+房屋與家庭、環境,花/花兒,huā/huār,N
+房屋與家庭、環境,枝,zhī ,M
+房屋與家庭、環境,魚,yú ,N
+房屋與家庭、環境,雞,jī ,N
+房屋與家庭、環境,牛,niú ,N
+房屋與家庭、環境,豬,zhū ,N
+日常生活,咖啡,kāfēi ,N
+日常生活,茶,chá ,N
+日常生活,用,yòng ,V
+日常生活,穿,chuān ,V
+日常生活,起床,qĭchuáng ,Vp
+日常生活,方便,fāngbiàn ,Vs
+日常生活,睡覺,shuìjiào ,V-sep
+日常生活,起來,qĭlái ,Vp
+閒暇時間、娛樂,先,xiān ,Adv
+閒暇時間、娛樂,常常/常,chángcháng/cháng,Adv
+閒暇時間、娛樂,每,měi ,Det
+閒暇時間、娛樂,打,dă ,V
+閒暇時間、娛樂,玩,wán,V
+閒暇時間、娛樂,運動,yùndòng ,Vi / N
+閒暇時間、娛樂,走路,zŏulù ,V-sep
+閒暇時間、娛樂,唱歌,chànggē ,V-sep
+閒暇時間、娛樂,跳,tiào ,Vi
+閒暇時間、娛樂,還,hái ,Adv
+閒暇時間、娛樂,唱,chàng ,V
+閒暇時間、娛樂,歌,gē,N
+閒暇時間、娛樂,跳舞,tiàowŭ,V-sep
+閒暇時間、娛樂,又,yòu ,Adv
+閒暇時間、娛樂,球,qiú,N
+與他人的關係,介紹,jièshào ,V
+與他人的關係,沒關係(˙ㄒㄧ),méiguānxi ,Vs
+與他人的關係,事/事兒,shì/shìr ,N
+與他人的關係,怎麼,zěnme ,Adv
+旅行,哪,nă ,Det
+旅行,裡面/裏面,lĭmiàn ,N
+旅行,上(面),shàng(miàn),N
+旅行,下(面),xià(miàn) ,N
+旅行,外(面),wài(miàn),N
+旅行,外頭(˙ㄊㄡ),wàitou ,N
+旅行,前(面),qián(miàn),N
+旅行,後(面),hòu(miàn),N
+旅行,左(邊),zuŏ(biān),N
+旅行,右(邊),yòu(biān),N
+旅行,旁(邊),páng(biān),N
+旅行,裡/裏,lĭ,N
+旅行,中,zhōng ,N
+旅行,地方,dìfāng ,N
+旅行,附近,fùjìn ,N
+旅行,帶,dài ,V
+旅行,拿,ná ,V
+旅行,站,zhàn ,Vi
+旅行,快,kuài ,Vs
+旅行,慢,màn ,Vs
+旅行,計程車,jìchéngchē ,N
+旅行,火車,huŏchē ,N
+旅行,飛機,fēijī ,N
+旅行,輛,liàng ,M
+旅行,出,chū ,V
+旅行,進,jìn ,V
+旅行,外國,wàiguó ,N
+健康及身體照護,手,shŏu ,N
+健康及身體照護,腳,jiăo ,N
+健康及身體照護,身體,shēntĭ,N
+健康及身體照護,眼睛,yănjīng ,N
+健康及身體照護,鼻(子),bí(zi),N
+健康及身體照護,藥,yào ,N
+健康及身體照護,累,lèi ,Vs
+健康及身體照護,頭,tóu ,N
+健康及身體照護,耳朵,ěrduo,N
+健康及身體照護,感冒,gănmào ,Vp
+健康及身體照護,生病,shēngbìng ,Vp-sep
+健康及身體照護,餓,è ,Vs
+健康及身體照護,痛,tòng ,Vs
+健康及身體照護,嘴巴/嘴,zuĭba/zuĭ,N
+健康及身體照護,病,bìng ,N
+健康及身體照護,看病,kànbìng ,V-sep
+購物,元,yuán ,M
+購物,鞋(子),xié(zi),N
+購物,衣服/衣,yīfú/yī,N
+購物,比,bĭ,Prep
+購物,要,yào ,V / Vaux
+購物,長,cháng ,Vs
+購物,新,xīn ,Vs
+購物,一樣,yīyàng ,Vs
+購物,見,jiàn ,Vpt
+購物,看見,kànjiɑn,V
+購物,聽見,tīngjiàn ,Vpt
+購物,店,diàn ,N
+購物,短,duăn ,Vs
+購物,飽,băo ,Vs
+購物,舊,jiù ,Vs
+購物,像,xiàng ,Vst
+購物,一共/共,yīgòng /gòng,Adv
+飲食,夠,gòu ,Vs-pred
+飲食,筷(子),kuài(zi) ,N
+飲食,件,jiàn ,M
+飲食,杯,bēi ,M
+飲食,杯(子),bēi(zi) ,N
+飲食,菜,cài ,N
+飲食,肉,ròu ,N
+飲食,酒,jiŭ,N
+飲食,喝,hē ,V
+飲食,少,shăo ,Vs-pred
+飲食,多,duō ,Vs-pred / Adv
+飲食,小吃,xiăochī ,N
+飲食,牛奶,niúnăi ,N
+飲食,蛋,dàn ,N
+飲食,餃(子),jiăo(zi) ,N
+飲食,麵,miàn ,N
+飲食,湯,tāng ,N
+飲食,包子,bāozi ,N
+飲食,蛋糕,dàngāo ,N
+飲食,麵包,miànbāo ,N
+飲食,水果,shuĭguŏ ,N
+飲食,香蕉,xiāngjiāo ,N
+飲食,食物,shíwù ,N
+飲食,飲料,yĭnliào ,N
+飲食,果汁,guŏzhī ,N
+飲食,甜,tián ,Vs
+飲食,菜單,càidān ,N
+飲食,巧克力,qiăokèlì ,N
+飲食,碗,wăn ,N / M
+飲食,冰,bīng ,N
+其他,一起,yīqĭ,Adv
+其他,因為,yīnwèi ,Conj
+其他,和,hé ,Conj
+其他,所以,suŏyĭ,Conj
+其他,跟,gēn ,Conj
+其他,一定,yīdìng ,Adv
+其他,可能,kěnéng ,Vaux
+其他,邊/邊兒,biān/biānr ,N
+其他,別,bié ,Adv
+其他,馬上,măshàng ,Adv
+其他,然後,ránhòu ,Adv
+其他,得,děi,Vpt
+其他,著,zhe ,Ptc
+其他,有點/有一點/有一點兒,yŏudiăn/yŏuyīdiăn/yŏuyīdiănr ,Adv
+
+
+Sheet: 入門級(Level 1)
+"任務領域
+Context","詞彙
+Vocabulary","漢語拼音
+Pinyin","詞類
+Parts of Speech"
+個人資料,零,líng ,N
+個人資料,爺爺,yéye,N
+個人資料,奶奶,năinai ,N
+個人資料,家庭,jiātíng ,N
+個人資料,別人,biérén ,N
+個人資料,大人,dàrén ,N
+個人資料,老人,lăorén ,N
+個人資料,年輕,niánqīng ,Vs
+個人資料,男生,nánshēng ,N
+個人資料,女生,nǚshēng ,N
+個人資料,號碼,hàomă ,N
+個人資料,在,zài ,Adv
+個人資料,哪,na,Ptc
+個人資料,地址,dìzhĭ,N
+個人資料,市,shì,N
+個人資料,名,míng ,M
+個人資料,城市/城,chéngshì/chéng,N
+個人資料,街,jiē ,N
+個人資料,電子郵件,diàn​zĭ​yóu​jiàn,N
+個人資料,禮拜,lĭbài ,N
+個人資料,從前,cóngqián ,N
+個人資料,剛剛/剛,gānggāng/gāng,Adv
+個人資料,一會兒/一會,yīhuĭr/yīhuĭ,N
+個人資料,結婚,jiéhūn ,Vp-sep
+個人資料,春天/春,chūntiān/chūn ,N
+個人資料,夏天/夏,xiàtiān/xià ,N
+個人資料,秋天/秋,qiūtiān/qiū ,N
+個人資料,冬天/冬,dōngtiān/dōng ,N
+個人資料,笑,xiào ,Vi
+個人資料,哭,kū ,Vi
+個人資料,高興,gāoxìng ,Vs
+個人資料,緊張,jĭnzhāng ,Vs
+個人資料,可愛,kěài ,Vs
+個人資料,生氣,shēngqì ,Vs-sep
+個人資料,難過,nánguò ,Vs
+個人資料,聰明,cōngmíng ,Vs
+個人資料,相信,xiāngxìn ,Vst
+個人資料,經驗,jīngyàn ,N
+個人資料,辛苦,xīnkŭ,Vs
+個人資料,願意,yuànyì ,Vaux
+個人資料,習慣,xíguàn ,N / Vs
+個人資料,當然,dāngrán ,Adv
+個人資料,更,gèng ,Adv
+工作,醫院,yīyuàn ,N
+工作,公司,gōngsī ,N
+工作,辦公室,bàngōngshì ,N
+工作,工人,gōngrén ,N
+工作,護士,hùshì ,N
+工作,司機,sījī ,N
+工作,老闆/老板,lăobăn,N
+工作,上班,shàngbān ,V-sep
+工作,下班,xiàbān ,V-sep
+工作,能力,nénglì ,N
+工作,努力,nǔlì ,Vs
+工作,準備,zhǔnbèi ,V
+工作,打算,dăsuàn ,Vaux
+工作,計畫/計劃,jìhuà,V / N
+工作,機會,jīhuì ,N
+工作,如果,rúguŏ ,Conj
+教育,小學,xiăoxué ,N
+教育,高中,gāozhōng ,N
+教育,上學,shàngxué ,V-sep
+教育,開學,kāixué ,Vp
+教育,班,bān ,M / N
+教育,年級,niánjí ,N
+教育,作業,zuòyè ,N
+教育,成績,chéngjī ,N
+教育,語言,yǔyán ,N
+教育,華語/華文,huáyǔ/huáwén ,N
+教育,黑板,hēibăn ,N
+教育,課本,kèběn ,N
+教育,字典,zìdiăn ,N
+教育,注意,zhùyì ,Vst
+教育,讀書,dúshū ,V-sep
+教育,回答,huídá,V/N
+教育,答,dá,V
+教育,句,jù ,M
+教育,圖,tú ,N
+教育,部分(˙ㄈㄣ)/部份(˙ㄈㄣ),bùfen,Det / N
+教育,想法,xiăngfă ,N
+教育,學習,xuéxí ,V
+教育,練習,liànxí ,V / N
+教育,參加,cānjiā ,V
+教育,文化,wénhuà ,N
+教育,認為,rènwéi ,V
+教育,清楚,qīngchŭ,Vs
+教育,決定,juédìng ,N / Vp
+教育,記得,jìde,Vst
+教育,忘,wàng ,Vp
+教育,棒,bàng,Vs
+教育,行,xíng,Vs
+教育,行,háng ,M
+教育,講,jiăng ,V
+教育,加,jiā,V
+教育,算,suàn ,V
+教育,交,jiāo ,V
+教育,借,jiè ,V
+教育,還,huán,V
+教育,辦法,bànfă ,N
+教育,方法,fāngfă ,N
+教育,有用,yŏuyòng ,Vs
+教育,進步,jìnbù ,Vp
+教育,圖書館,túshūguăn ,N
+教育,洗手間/廁所,xĭshŏujiān/cèsuŏ,N
+教育,宿舍,sùshè,N
+房屋與家庭、環境,屋(子),wū(zi) ,N
+房屋與家庭、環境,間,jiān ,M
+房屋與家庭、環境,大樓,dàlóu ,N
+房屋與家庭、環境,樓上,lóushàng ,N
+房屋與家庭、環境,樓下,lóuxià ,N
+房屋與家庭、環境,樓梯,lóutī ,N
+房屋與家庭、環境,電梯,diàntī ,N
+房屋與家庭、環境,廚房,chúfáng ,N
+房屋與家庭、環境,客廳,kètīng ,N
+房屋與家庭、環境,窗(子)/窗戶(˙ㄏㄨ),chuāng(zi )/chuānghu,N
+房屋與家庭、環境,家具,jiājù ,N
+房屋與家庭、環境,沙發,shāfā ,N
+房屋與家庭、環境,盒/盒(子),hé/hézi,M / N
+房屋與家庭、環境,關,guān ,V
+房屋與家庭、環境,燈,dēng ,N
+房屋與家庭、環境,冷氣(機),lěngqì(jī) ,N
+房屋與家庭、環境,冰箱,bīngxiāng ,N
+房屋與家庭、環境,台,tái ,M
+房屋與家庭、環境,電,diàn ,N
+房屋與家庭、環境,乾淨,gānjìng ,Vs
+房屋與家庭、環境,房租,fángzū ,N
+房屋與家庭、環境,租,zū ,V
+房屋與家庭、環境,世界,shìjiè ,N
+房屋與家庭、環境,火,huŏ ,N
+房屋與家庭、環境,雪,xuě ,N
+房屋與家庭、環境,下雪,xiàxuě ,V-sep
+房屋與家庭、環境,地,dì ,N
+房屋與家庭、環境,河,hé ,N
+房屋與家庭、環境,湖,hú ,N
+房屋與家庭、環境,馬,mă ,N
+房屋與家庭、環境,鳥,niăo,N
+房屋與家庭、環境,貓,māo ,N
+房屋與家庭、環境,狗,gŏu ,N
+房屋與家庭、環境,海,hăi ,N
+房屋與家庭、環境,草,căo ,N
+房屋與家庭、環境,樹,shù ,N
+房屋與家庭、環境,隻,zhī ,M
+房屋與家庭、環境,長,zhăng,Vs
+房屋與家庭、環境,太陽,tàiyáng ,N
+日常生活,洗,xĭ,V
+日常生活,洗澡,xĭzăo ,V-sep
+日常生活,有空/有空兒,yŏukòng/yŏukòngr,Vs
+日常生活,發現,fāxiàn ,Vp / N
+日常生活,餐,cān ,N
+日常生活,搬,bān ,V
+日常生活,掛,guà ,V
+日常生活,脫,tuō ,V
+閒暇時間、娛樂,過年,guònián ,Vi
+閒暇時間、娛樂,新年,xīnnián ,N
+閒暇時間、娛樂,游泳,yóuyŏng ,V-sep
+閒暇時間、娛樂,跑/跑步,păo/păobù ,Vi
+閒暇時間、娛樂,踢,tī ,V
+閒暇時間、娛樂,足球,zúqiú ,N
+閒暇時間、娛樂,籃球,lánqiú ,N
+閒暇時間、娛樂,網球,wăngqiú ,N
+閒暇時間、娛樂,棒球,bàngqiú ,N
+閒暇時間、娛樂,比賽,bĭsài ,Vi / N
+閒暇時間、娛樂,開始,kāishĭ,Vp
+閒暇時間、娛樂,騎,qí ,V
+閒暇時間、娛樂,腳踏車/自行車,jiăotàchē/zìxíngchē ,N
+閒暇時間、娛樂,上網,shàngwăng ,V-sep
+閒暇時間、娛樂,網路,wănglù ,N
+閒暇時間、娛樂,網站,wăngzhàn ,N
+閒暇時間、娛樂,報紙,bàozhĭ,N
+閒暇時間、娛樂,次,cì ,M
+閒暇時間、娛樂,電影院,diànyĭngyuàn ,N
+閒暇時間、娛樂,部,bù ,M
+閒暇時間、娛樂,場,chăng ,M
+閒暇時間、娛樂,音樂,yīnyuè ,N
+閒暇時間、娛樂,票,piào ,N
+閒暇時間、娛樂,活動,huódòng ,N
+閒暇時間、娛樂,故事(˙ㄕ),gùshi,N
+閒暇時間、娛樂,聊天/聊天兒,liáotiān/liáotiānr,V-sep
+閒暇時間、娛樂,有時候(˙ㄏㄡ)/有時,yŏushíhou/yŏushí ,Adv
+閒暇時間、娛樂,平常,píngcháng ,N
+閒暇時間、娛樂,總是,zŏngshì ,Adv
+閒暇時間、娛樂,已經,yĭjīng ,Adv
+閒暇時間、娛樂,後來,hòulái ,N
+閒暇時間、娛樂,各,gè ,Det
+閒暇時間、娛樂,變,biàn ,V
+閒暇時間、娛樂,才,cái ,Adv
+與他人的關係,客人,kèrén ,N
+與他人的關係,客氣(˙ㄑㄧ),kèqi,Vs
+與他人的關係,不客氣,bùkèqì ,nan
+與他人的關係,不好意思,bùhăoyìsi ,nan
+與他人的關係,喂(ㄨㄟˊ),wéi,Ptc
+與他人的關係,喂,wèi,Ptc
+與他人的關係,麻煩(˙ㄈㄢ),máfan ,N
+與他人的關係,禮物,lĭwù ,N
+與他人的關係,歡迎,huānyíng ,Vst
+與他人的關係,寄,jì ,V
+與他人的關係,接,jiē ,V
+與他人的關係,郵局,yóujú ,N
+與他人的關係,銀行,yínháng ,N
+與他人的關係,壞,huài ,Vp
+與他人的關係,幫忙,bāngmáng ,V-sep
+與他人的關係,幫助,bāngzhù ,V
+與他人的關係,小朋友,xiăopéngyŏu ,N
+與他人的關係,信,xìn ,N
+與他人的關係,信封,xìnfēng ,N
+與他人的關係,認識,rènshì,Vpt
+與他人的關係,最近,zuìjìn ,Adv
+與他人的關係,聽說,tīngshuō ,V
+與他人的關係,見面,jiànmiàn ,V-sep
+與他人的關係,事情,shìqíng ,N
+與他人的關係,幫,bāng ,V
+與他人的關係,錢包,qiánbāo ,N
+與他人的關係,拉,lā ,V
+與他人的關係,啊,ā ,Ptc
+與他人的關係,怎麼辦,zěnmebàn ,nan
+旅行,車站,chēzhàn ,N
+旅行,汽車,qìchē ,N
+旅行,飛機場/機場,fēijīchăng/jīchăng ,N
+旅行,馬路,mălù ,N
+旅行,路口,lùkŏu ,N
+旅行,十字路口,shízìlùkŏu ,N
+旅行,對面,duìmiàn ,N
+旅行,旅行,lǚxíng ,Vi / N
+旅行,飯店,fàndiàn ,N
+旅行,旅館,lǚguăn ,N
+旅行,袋子,dàizi ,N
+旅行,參觀,cānguān ,V
+旅行,地圖,dìtú ,N
+旅行,照相機/相機,zhàoxiàngjī/xiàngjī,N
+旅行,照相,zhàoxiàng ,V-sep
+旅行,照片/相片/相片兒,zhàopiàn/xiàngpiàn/xiàngpiànr,N
+旅行,風景,fēngjĭng ,N
+旅行,南/南部,nán/nánbù ,N
+旅行,西/西部,xī/ xībù ,N
+旅行,北/北部,běi/běibù ,N
+旅行,東/東部,dōng/dōngbù,N
+旅行,中間,zhōngjiān ,N
+旅行,離,lí ,Prep
+旅行,離開,líkāi ,Vp
+旅行,經過,jīngguò ,V
+旅行,往,wăng ,Prep
+旅行,送,sòng ,V
+旅行,放,fàng ,V
+旅行,近,jìn ,Vs
+旅行,遠,yuăn ,Vs
+旅行,向,xiàng ,Prep
+旅行,轉,zhuăn ,V
+旅行,掉,diào ,Vpt
+旅行,一直,yīzhí ,Adv
+旅行,最後,zuìhòu ,N
+健康及身體照護,病人,bìngrén ,N
+健康及身體照護,頭髮/髮,tóufă/fă ,N
+健康及身體照護,手指(頭)/指頭,shŏuzhĭ(tou)/zhĭtou,N
+健康及身體照護,肚(子),dù(zi) ,N
+健康及身體照護,臉,liăn ,N
+健康及身體照護,心,xīn ,N
+健康及身體照護,健康,jiànkāng ,Vs / N
+健康及身體照護,渴,kě ,Vs
+健康及身體照護,舒服(˙ㄈㄨ),shūfu,Vs
+健康及身體照護,眼鏡,yănjìng ,N
+購物,賣,mài ,V
+購物,付,fù ,V
+購物,希望,xīwàng ,Vst
+購物,書店,shūdiàn ,N
+購物,商店,shāngdiàn ,N
+購物,市場,shìchăng ,N
+購物,超級市場/超市,chāojíshìchăng/chāoshì ,N
+購物,信用卡,xìnyòngkă ,N
+購物,重要,zhòngyào ,Vs
+購物,顏色,yánsè ,N
+購物,黃色,huángsè ,N
+購物,白色,báisè ,N
+購物,手錶/手表/錶/表,shŏubiăo/biăo,N
+購物,襪(子),wà(zi) ,N
+購物,雙,shuāng ,M
+購物,裙(子),qún(zi) ,N
+購物,褲(子),kù(zi) ,N
+購物,大衣,dàyī ,N
+購物,帽(子),mào(zi) ,N
+購物,皮包,píbāo ,N
+購物,外套,wàitào ,N
+購物,小心,xiăoxīn ,Vs
+購物,比較/較,bĭjiào/jiào,Adv
+購物,差不多,chabùduō ,Vs / Adv
+購物,戴,dài ,V
+購物,試,shì ,V
+購物,輕,qīng ,Vs
+購物,重,zhòng ,Vs
+購物,樣子,yàngzi,N
+購物,特別,tèbié ,Vs
+購物,簡單,jiăndān ,Vs
+購物,其他/其它,qítā,Det
+購物,聲音/聲,shēngyīn ,N
+購物,好像,hăoxiàng ,Adv
+購物,奇怪,qíguài ,Vs
+飲食,三明治,sānmíngzhì ,N
+飲食,漢堡,hànbăo ,N
+飲食,蘋果,píngguŏ ,N
+飲食,西瓜,xīguā ,N
+飲食,啤酒,píjiŭ,N
+飲食,紅茶,hóngchá ,N
+飲食,點心,diănxīn ,N
+飲食,冰淇淋,bīngqílín ,N
+飲食,青菜,qīngcài ,N
+飲食,糖,táng ,N
+飲食,叉(子),chā(zi),N
+飲食,刀(子),dāo(zi),N
+飲食,湯匙,tāngchí ,N
+飲食,盤/盤(子),pán(zi) ,M / N
+飲食,片,piàn ,M
+飲食,瓶/瓶(子),píng(zi),M / N
+飲食,支,zhī ,M
+飲食,份,fèn ,M
+飲食,道,dào ,M
+飲食,一半/一半兒,yībàn/yībànr,Det
+飲食,味道,wèidào ,N
+飲食,酸,suān ,Vs
+飲食,苦,kŭ,Vs
+飲食,鹹,xián ,Vs
+飲食,辣,là ,Vs
+飲食,香,xiāng ,Vs
+飲食,條,tiáo ,M
+飲食,種,zhŏng ,M
+飲食,包,bāo ,M
+飲食,全部,quánbù ,Det
+飲食,所有,suŏyŏu ,Det
+飲食,需要,xūyào ,Vst
+飲食,烤,kăo ,V
+其他,過,guò ,V
+其他,但是/但,dànshì/dàn,Conj
+其他,或是,huòshì ,Conj
+其他,要是,yàoshì ,Conj
+其他,把,bă ,Ptc
+其他,被,bèi ,Ptc
+其他,讓,ràng ,Ptc
+其他,雖然,suīrán ,Conj
+其他,那麼,nàme,Adv
+其他,這麼,zhème,Adv
+其他,本來,běnlái ,Adv
+其他,啦,la,Ptc
+其他,呀,yā ,Ptc
+其他,以為,yĭwéi ,V
+其他,有的,yŏude ,Det
+其他,替,tì ,Prep
+其他,一下(子)/一下子兒,yīxià(zi)/yīxiàzir,N
+其他,不過,bùguò ,Adv / Conj
+其他,地,de,Ptc
+
+
+Sheet: 基礎級(Level 2)
+"任務領域
+Context","詞彙
+Vocabulary","漢語拼音
+Pinyin","詞類
+Parts of Speech"
+個人資料,出生,chūshēng ,Vp
+個人資料,不同,bùtóng ,Vs
+個人資料,住址,zhùzhĭ,N
+個人資料,母語,mǔyǔ,N
+個人資料,表,biăo ,N
+個人資料,鐘,zhōng,M
+個人資料,鐘/時鐘,zhōng/shízhōng,N
+個人資料,傳真,chuánzhēn ,N
+個人資料,白天(˙ㄊㄧㄢ),báitian ,N
+個人資料,半夜,bànyè ,N
+個人資料,夜晚,yèwăn ,N
+個人資料,日子,rìzi,N
+個人資料,夜,yè ,N
+個人資料,春季,chūnjì ,N
+個人資料,時,shí ,N
+個人資料,不久,bùjiŭ,N
+個人資料,剛才,gāngcái ,Adv
+個人資料,早點,zăodiăn ,Adv
+個人資料,正好,zhènghăo ,Adv / Vs
+個人資料,年紀,niánjì ,N
+個人資料,男人,nánrén ,N
+個人資料,女人,nǚrén ,N
+個人資料,父親,fùqīn ,N
+個人資料,母親,mǔqīn ,N
+個人資料,父母,fùmŭ ,N
+個人資料,外公,wàigōng ,N
+個人資料,外婆,wàipó ,N
+個人資料,伯伯(˙ㄅㄛ)/伯,bóbo/bó ,N
+個人資料,伯父,bófù ,N
+個人資料,伯母,bómŭ ,N
+個人資料,叔叔(˙ㄕㄨ)/叔,shúshu/shú,N
+個人資料,姑姑(˙ㄍㄨ),gūgu,N
+個人資料,孫女,sūnnǚ ,N
+個人資料,孫子,sūnzi ,N
+個人資料,關係,guānxì ,N
+個人資料,害怕,hàipà,Vs
+個人資料,開心,kāixīn ,Vs
+個人資料,擔心,dānxīn ,Vst
+個人資料,傷心,shāngxīn ,Vs-sep
+個人資料,美麗,měilì ,Vs
+個人資料,帥,shuài ,Vs
+個人資料,笨,bèn ,Vs
+個人資料,認真,rènzhēn ,Vs
+個人資料,敢,găn ,Vaux
+個人資料,急,jí ,Vs
+個人資料,禮貌,lĭmào ,N
+個人資料,害羞,hàixiū ,Vs
+個人資料,關心,guānxīn ,Vst
+個人資料,心情,xīnqíng ,N
+個人資料,幸福,xìngfú ,Vs
+個人資料,差,cha,Vs-pred
+個人資料,兄弟,xiōngdì ,N
+個人資料,阿姨,āyí,N
+個人資料,身邊,shēnbiān ,N
+個人資料,身高,shēngāo ,N
+個人資料,長大,zhăngdà ,Vp
+工作,經理,jīnglĭ,N
+工作,教書,jiāoshū ,V-sep
+工作,開會,kāihuì ,V-sep
+工作,加班,jiābān ,V-sep
+工作,危險,wéixiăn ,Vs
+工作,安全,ānquán ,Vs / N
+工作,成功,chénggōng ,Vs
+工作,報告,bàogào ,V / N
+工作,資料,zīliào ,N
+工作,管理,guănlĭ,V
+工作,做法/作法,zuòfă ,N
+工作,看法,kànfă,N
+工作,辦,bàn ,V
+工作,打工,dăgōng ,V-sep
+工作,選,xuăn ,V
+工作,嚴重,yánzhòng ,Vs
+工作,正式,zhèngshì ,Vs
+教育,查,chá ,V
+教育,考,kăo ,V
+教育,例如,lìrú ,Prep
+教育,例(子),lì(zi) ,N
+教育,題目,tímù ,N
+教育,題,tí ,M
+教育,答案,dáàn ,N
+教育,念書/唸書,niànshū ,V-sep
+教育,歷史,lìshĭ,N
+教育,數學,shùxué ,N
+教育,書法,shūfă ,N
+教育,英語,yīngyǔ,N
+教育,作文,zuòwén ,N / Vi
+教育,漢字,hànzì ,N
+教育,詞,cí ,N
+教育,文法,wénfă ,N
+教育,加上,jiāshàng ,V
+教育,減,jiăn ,Vst
+教育,乘,chéng ,V
+教育,除,chú ,Prep / Vst / V
+教育,國小,guóxiăo ,N
+教育,中學,zhōngxué ,N
+教育,學院,xuéyuàn ,N
+教育,大學生,dàxuéshēng ,N
+教育,教授,jiàoshòu ,N
+教育,放假,fàngjià,V-sep
+教育,春假,chūnjià ,N
+教育,暑假,shŭjià ,N
+教育,寒假,hánjià ,N
+教育,假,jià ,N
+教育,畢業,bìyè ,Vp-sep
+教育,學期,xuéqí ,N
+教育,服務,fúwù ,V
+教育,室友,shìyŏu,N
+教育,操場,cāochăng ,N
+教育,校園,xiàoyuán ,N
+教育,位子,wèizi ,N
+教育,書桌,shūzhuō ,N
+教育,書包,shūbāo,N
+教育,書架,shūjià ,N
+教育,本子,běnzi,N
+教育,尺,chĭ,N
+教育,討論,tăolùn ,V
+教育,同意,tóngyì ,Vst
+教育,了解/瞭解,liăojiě ,Vst
+教育,無聊,wúliáo ,Vs
+教育,有趣,yŏuqù ,Vs
+教育,有意思(˙ㄙ),yŏuyìsi,Vs
+教育,原因,yuányīn ,N
+教育,遍,biàn ,M
+教育,改,găi ,V
+教育,忘記,wàngjì ,Vpt
+教育,程度,chéngdù ,N
+教育,趕快,gănkuài ,Adv
+教育,以上,yĭshàng ,N
+教育,以下,yĭxià ,N
+教育,意見,yìjiàn ,N
+教育,用功,yònggōng ,Vs
+教育,研究,yánjiù ,N / V
+教育,教育,jiàoyù ,N / V
+教育,選擇,xuănzé ,N / V
+教育,建議,jiànyì ,N / V
+教育,知識,zhīshì ,N
+房屋與家庭、環境,座,zuò ,M
+房屋與家庭、環境,臥室,wòshì ,N
+房屋與家庭、環境,臥房,wòfáng ,N
+房屋與家庭、環境,浴室,yùshì ,N
+房屋與家庭、環境,院(子),yuàn(zi),N
+房屋與家庭、環境,書房,shūfáng ,N
+房屋與家庭、環境,洗衣機,xĭyījī ,N
+房屋與家庭、環境,餐桌,cānzhuō,N
+房屋與家庭、環境,打開,dăkāi ,Vp
+房屋與家庭、環境,箱/箱(子),xiāng /xiāng(zi),M / N
+房屋與家庭、環境,層,céng ,M
+房屋與家庭、環境,櫃(子),guì(zi) ,N
+房屋與家庭、環境,大門,dàmén ,N
+房屋與家庭、環境,鄰居,línjū ,N
+房屋與家庭、環境,熱鬧(˙ㄋㄠ),rènao ,Vs
+房屋與家庭、環境,吵,chăo ,Vs
+房屋與家庭、環境,亂,luàn,Vs
+房屋與家庭、環境,房東,fángdōng ,N
+房屋與家庭、環境,房屋,fángwū ,N
+房屋與家庭、環境,搬家,bānjiā ,V-sep
+房屋與家庭、環境,開水,kāishuĭ,N
+房屋與家庭、環境,鄉下,xiāngxià ,N
+房屋與家庭、環境,傘,săn,N
+房屋與家庭、環境,朵,duŏ,M
+房屋與家庭、環境,蚊(子),wén(zi),N
+房屋與家庭、環境,自然,zìrán ,Vs
+房屋與家庭、環境,月亮,yuèliàng ,N
+房屋與家庭、環境,星星,xīngxing,N
+房屋與家庭、環境,環境,huánjìng ,N
+房屋與家庭、環境,晴天,qíngtiān ,N
+房屋與家庭、環境,暖和,nuănhuo ,Vs
+房屋與家庭、環境,涼快,liángkuài ,Vs
+房屋與家庭、環境,涼,liáng,Vs
+房屋與家庭、環境,乾,gān ,Vp
+房屋與家庭、環境,濕/溼 ,shī ,Vs
+房屋與家庭、環境,度,dù ,M
+房屋與家庭、環境,颱風,táifēng ,N
+房屋與家庭、環境,季節,jìjié ,N
+房屋與家庭、環境,環保,huánbăo ,N
+房屋與家庭、環境,垃圾,lèsè ,N
+房屋與家庭、環境,汙染,wūrăn,V
+房屋與家庭、環境,底,dĭ,N
+房屋與家庭、環境,底下(˙ㄒㄧㄚ),dĭxia ,N
+房屋與家庭、環境,內,nèi ,N
+房屋與家庭、環境,深,shēn ,Vs
+房屋與家庭、環境,淺,qiăn ,Vs
+日常生活,發生,fāshēng ,Vpt
+日常生活,照顧,zhàogù ,V
+日常生活,生活,shēnghuó ,N
+日常生活,日記,rìjì ,N
+日常生活,流,liú ,V
+日常生活,流汗,liúhàn ,V-sep
+日常生活,夢,mèng ,N
+日常生活,枕頭(˙ㄊㄡ),zhěntou ,N
+日常生活,鬧鐘,nàozhōng ,N
+日常生活,拖鞋,tuōxié ,N
+日常生活,毛巾,máojīn ,N
+日常生活,刷(子) / 刷,shuā(zi)/shuā ,N / V
+日常生活,肥皂,féizào ,N
+日常生活,牙膏,yágāo ,N
+日常生活,衛生紙,wèishēngzhĭ ,N
+日常生活,籃(子),lán(zi) ,N
+閒暇時間、娛樂,假日,jiàrì ,N
+閒暇時間、娛樂,結束,jiéshù ,Vp
+閒暇時間、娛樂,完,wán ,Vp
+閒暇時間、娛樂,散步,sànbù ,V-sep
+閒暇時間、娛樂,慢跑,mànpăo ,Vi
+閒暇時間、娛樂,野餐,yěcān ,Vi
+閒暇時間、娛樂,爬,pá ,Vi
+閒暇時間、娛樂,拍,pāi ,V
+閒暇時間、娛樂,抓,zhuā ,V
+閒暇時間、娛樂,座位,zuòwèi ,N
+閒暇時間、娛樂,新聞,xīnwén ,N
+閒暇時間、娛樂,體育,tĭyù ,N
+閒暇時間、娛樂,經常,jīngcháng ,Adv
+閒暇時間、娛樂,雜誌,zázhì ,N
+閒暇時間、娛樂,美術,měishù ,N
+閒暇時間、娛樂,畫家,huàjiā,N
+閒暇時間、娛樂,興趣,xìngqù ,N
+閒暇時間、娛樂,收,shōu ,V
+閒暇時間、娛樂,談,tán ,V
+閒暇時間、娛樂,聊,liáo ,V
+閒暇時間、娛樂,遲到,chídào ,Vp
+閒暇時間、娛樂,樂器,yuèqì ,N
+閒暇時間、娛樂,吉他,jítā ,N
+閒暇時間、娛樂,可怕,kěpà ,Vs
+閒暇時間、娛樂,輕鬆,qīngsōng  ,Vs
+閒暇時間、娛樂,情形,qíngxíng ,N
+閒暇時間、娛樂,消息,xiāoxí ,N
+閒暇時間、娛樂,看起來,kànqĭlái,Adv
+閒暇時間、娛樂,舞,wŭ ,N
+閒暇時間、娛樂,游,yóu ,Vi
+閒暇時間、娛樂,游泳池,yóuyŏngchí,N
+閒暇時間、娛樂,遊戲,yóuxì ,N / Vi
+閒暇時間、娛樂,茶館/茶館兒,cháguăn/cháguănr,N
+閒暇時間、娛樂,門票,ménpiào ,N
+與他人的關係,陪,péi ,V
+與他人的關係,利用,lìyòng ,V
+與他人的關係,好處,hăochù ,N
+與他人的關係,壞處,huàichù ,N
+與他人的關係,目的,mùdì ,N
+與他人的關係,要求,yāoqiú ,N / V
+與他人的關係,合作,hézuò ,Vs
+與他人的關係,主人,zhǔrén ,N
+與他人的關係,請客,qĭngkè ,V-sep
+與他人的關係,約,yuē ,V
+與他人的關係,約會,yuēhuì ,N / Vi
+與他人的關係,派對,pàiduì,N
+與他人的關係,祝,zhù,V
+與他人的關係,留,liú,V
+與他人的關係,封,fēng,M
+與他人的關係,信箱,xìnxiāng ,N
+與他人的關係,郵票,yóupiào,N
+與他人的關係,回信,huíxìn ,V-sep
+與他人的關係,郵件,yóujiàn ,N
+與他人的關係,弄,nòng ,V
+與他人的關係,放心,fàngxīn ,Vs-sep
+與他人的關係,偷,tōu ,V
+與他人的關係,滿,măn ,Vp
+與他人的關係,丟,diū ,V
+與他人的關係,換,huàn ,V
+與他人的關係,一塊/一塊兒,yīkuài/yīkuàir,Adv
+與他人的關係,同時,tóngshí ,N
+與他人的關係,保護,băohù ,V
+與他人的關係,出門,chūmén ,V-sep
+與他人的關係,現代,xiàndài ,N / Vs
+與他人的關係,傳統,chuántŏng ,Vs
+與他人的關係,除夕,chúxì ,N
+與他人的關係,春節,chūnjié ,N
+與他人的關係,節日,jiérì ,N
+與他人的關係,帶來,dàilái ,V
+與他人的關係,當中,dāngzhōng ,N
+與他人的關係,法律,fălǜ,N
+與他人的關係,方面,fāngmiàn ,N
+與他人的關係,開玩笑,kāiwánxiào ,V-sep
+與他人的關係,可惜,kěxí ,Vs
+與他人的關係,老太太(˙ㄊㄞ),lăotàitai ,N
+與他人的關係,有名,yŏumíng ,Vs
+與他人的關係,自由,zìyóu ,N / Vs
+與他人的關係,社會,shèhuì ,N
+旅行,時差,shíchā,N
+旅行,市區,shìqū ,N
+旅行,溫泉,wēnquán ,N
+旅行,公路,gōnglù ,N
+旅行,速度,sùdù ,N
+旅行,到處,dàochù ,Adv
+旅行,地點,dìdiăn ,N
+旅行,巴士,bāshì ,N
+旅行,加油,jiāyóu ,Vi
+旅行,摩托車/機車,mótuōchē/jīchē,N
+旅行,船/船兒,chuán/chuánr,N
+旅行,地鐵,dìtiě ,N
+旅行,捷運,jiéyùn,N
+旅行,停車場,tíngchēchăng ,N
+旅行,月台,yuètái ,N
+旅行,搭,dā ,V
+旅行,飛,fēi ,Vi
+旅行,下,xià ,V
+旅行,上,shàng ,V
+旅行,這些,zhèxiē ,Det
+旅行,那些,nàxiē ,Det
+旅行,東方,dōngfāng ,N
+旅行,非洲,fēizhōu,N
+旅行,美洲,měizhōu,N
+旅行,歐洲,ōuzhōu,N
+旅行,亞洲,yàzhōu,N
+旅行,大陸,dàlù ,N
+旅行,動,dòng ,Vp
+旅行,起,qĭ,Ptc
+旅行,停,tíng ,Vp
+旅行,中心,zhōngxīn ,N
+旅行,簽證,qiānzhèng ,N
+旅行,行李,xínglĭ,N
+旅行,背包,bēibāo ,N
+旅行,鎖,suŏ ,N / V
+旅行,入口,rùkŏu,N
+旅行,出口,chūkŏu ,N
+旅行,油,yóu ,N
+旅行,鑰匙,yàoshi ,N
+旅行,方向,fāngxiàng ,N
+旅行,交通,jiāotōng ,N
+旅行,標準,biāozhŭn ,N / Vs
+旅行,拍照,pāizhào,V-sep
+健康及身體照護,腿,tuĭ,N
+健康及身體照護,背,bèi ,N
+健康及身體照護,脖(子),bó(zi) ,N
+健康及身體照護,汗,hàn ,N
+健康及身體照護,臉色,liănsè ,N
+健康及身體照護,救護車,jiùhùchē,N
+健康及身體照護,咳嗽,késòu ,Vi
+健康及身體照護,發燒,fāshāo ,Vp-sep
+健康及身體照護,頭痛,tóutòng  ,Vs
+健康及身體照護,疼,téng ,Vs
+健康及身體照護,保險,băoxiăn ,N
+健康及身體照護,掛號,guàhào ,V-sep
+健康及身體照護,牙刷,yáshuā ,N
+健康及身體照護,藥房,yàofáng ,N
+健康及身體照護,救命,jiùmìng,V-sep
+健康及身體照護,影響,yĭngxiăng ,N / V
+健康及身體照護,感覺,gănjué ,N / Vst
+健康及身體照護,精神,jīngshén ,N
+健康及身體照護,正常,zhèngcháng ,Vs
+購物,花,huā ,V
+購物,有錢,yŏuqián ,Vs
+購物,生意,shēngyì ,N
+購物,商人,shāngrén ,N
+購物,老闆娘/老板娘,lăobănniáng,N
+購物,店員,diànyuán ,N
+購物,訂,dìng ,V
+購物,訂位,dìngwèi ,V-sep
+購物,得到,dédào ,Vpt
+購物,困難,kùnnán ,N / Vs
+購物,百貨公司,băihuògōngsī,N
+購物,夜市,yèshì ,N
+購物,逛,guàng ,V
+購物,逛街,guàngjiē ,V-sep
+購物,排隊,páiduì  ,V-sep
+購物,客滿,kèmăn ,Vp
+購物,刷卡,shuākă ,V-sep
+購物,提,tí,V
+購物,流行,liúxíng ,Vs
+購物,藍色,lánsè ,N
+購物,綠色,lǜsè ,N
+購物,紅色,hóngsè ,N
+購物,黑色,hēisè ,N
+購物,毛衣,máoyī ,N
+購物,雨衣,yŭyī ,N
+購物,內衣,nèiyī ,N
+購物,上衣,shàngyī ,N
+購物,皮鞋,píxié ,N
+購物,手套,shŏutào,N
+購物,口袋,kŏudài ,N
+購物,小費,xiăofèi ,N
+購物,打折,dăzhé ,V-sep
+購物,零錢,língqián ,N
+購物,零用錢,língyòngqián ,N
+購物,存,cún ,V
+購物,毛,máo ,M
+購物,高級,gāojí ,Vs
+購物,一般,yībān ,Vs
+購物,合適,héshì ,Vs
+購物,適合,shìhé ,Vst
+購物,圓,yuán ,Vs
+購物,光,guāng ,Vp
+購物,死,sĭ,Vp
+購物,髒,zāng ,Vs
+購物,破,pò,Vp
+購物,袋,dài ,M
+購物,套,tào ,M
+飲食,沙拉,shālā ,N
+飲食,牛排,niúpái ,N
+飲食,海鮮,hăixiān  ,N
+飲食,火腿,huŏtuĭ ,N
+飲食,熱狗,règŏu,N
+飲食,饅頭,mántou ,N
+飲食,米,mĭ,N
+飲食,豆腐(˙ㄈㄨ),dòufu,N
+飲食,橘(子),jú(zi ),N
+飲食,葡萄(˙ㄊㄠ),pútao ,N
+飲食,芒果,mángguŏ ,N
+飲食,烏龍茶,wūlóngchá ,N
+飲食,豆漿,dòujiāng ,N
+飲食,可樂,kělè,N
+飲食,奶茶,năichá ,N
+飲食,汽水,qìshuĭ,N
+飲食,冰塊/冰塊兒,bīngkuài/bīngkuàir,N
+飲食,甜點,tiándiăn ,N
+飲食,餅乾,bĭnggān ,N
+飲食,鹽,yán ,N
+飲食,味/味兒,wèi/wèir,N
+飲食,聞,wén ,V
+飲食,臭,chòu ,Vs
+飲食,口,kŏu ,M
+飲食,罐,guàn ,M
+飲食,顆,kē ,M
+飲食,任何,rènhé ,Det
+飲食,許多,xǔduō ,Det
+飲食,新鮮(˙ㄒㄧㄢ),xīnxian ,Vs
+飲食,熟,shóu,Vs
+飲食,炒,chăo ,V
+飲食,炸,zhá ,V
+飲食,嚐/嘗,cháng ,V
+飲食,裝,zhuāng ,V
+其他,不用,bùyòng ,Adv
+其他,不但,bùdàn ,Conj
+其他,不必,bùbì ,Vaux
+其他,不得了,bùdéliăo ,Vs
+其他,不管,bùguăn ,Conj
+其他,只好,zhĭhăo ,Adv
+其他,或,huò ,Conj
+其他,可能,kěnéng ,N
+其他,而且,érqiě ,Conj
+其他,原來,yuánlái ,Adv
+其他,也許,yěxŭ,Adv
+其他,必須,bìxū ,Adv
+其他,多麼,duōme ,Adv
+其他,這樣,zhèyàng,Vs
+其他,那樣,nàyàng,Adv / Vs
+其他,等/等等,děng/děngděng,Ptc
+其他,別的,biéde,Det
+其他,除了,chúle ,Prep
+其他,從來,cónglái ,Adv
+其他,大概,dàgài ,Adv
+其他,還好,háihăo  ,Adv
+其他,極,jí ,Adv
+其他,接著,jiēzhe ,Adv
+其他,結果,jiéguŏ ,Conj
+其他,立刻,lìkè ,Adv
+其他,沒想到,méixiăngdào ,nan
+其他,其實,qíshí ,Adv
+其他,其中,qízhōng ,Det
+其他,完全,wánquán ,Adv
+其他,相當,xiāngdāng ,Adv
+其他,一切,yīqiè,Det
+其他,已,yĭ ,Adv
+其他,尤其,yóuqí ,Adv
+其他,越,yuè ,Adv
+其他,整,zhěng ,Det
+其他,正,zhèng ,Adv
+其他,只要,zhĭyào ,Conj
+其他,最好,zuìhăo ,Adv
+其他,同樣,tóngyàng ,Adv / Vs-attr
+其他,空,kōng ,Vs
+其他,空,kòng ,Vs
+其他,連,lián ,Conj / Vst
+其他,倍,bèi ,N
+其他,包括,bāokuò ,Vst
+其他,步,bù ,M
+其他,當時,dāngshí ,N
+其他,等到,děngdào ,Prep
+其他,煩,fán ,Vs
+其他,剛好,gānghăo ,Vs
+其他,或者,huòzhě ,Conj
+其他,哇,wā ,Ptc
+其他,需,xū ,Vst
+其他,須,xū ,Adv
+其他,直接,zhíjiē ,Vs
+其他,總,zŏng ,Adv
+其他,泡,pào ,V
+其他,且,qiě ,Conj
+其他,比方,bĭfāng ,N
+其他,比方說,bĭfāngshūo,Vst
+其他,傳,chuán ,V
+其他,另,lìng ,Det
+其他,另外,lìngwài ,Conj / Det
+其他,左右,zuŏyòu ,N / V
+其他,當,dāng ,Prep
+其他,類,lèi ,M
+其他,樣,yàng ,M
+
+
+Sheet: 進階級(Level 3)
+"詞彙
+Vocabulary","漢語拼音
+Pinyin","詞類
+Parts of Speech"
+哎,āi ,Ptc
+唉,āi ,Ptc
+愛,ài ,N
+愛情,àiqíng ,N
+愛惜,àixí ,Vst
+愛心,àixīn ,N
+按,àn ,Prep
+安定,āndìng ,Vs
+安靜,ānjìng ,Vs
+安排,ānpái ,N / V
+安心,ānxīn ,Vs
+按照,ànzhào ,Prep
+把,bă ,M
+白,bái ,Vs
+白/白白,bái/báibái,Adv
+白菜,báicài ,N
+擺,băi ,V
+榜樣,băngyàng ,N
+班機,bānjī ,N
+辦理,bànlĭ,V
+半天,bàntiān ,N
+包,bāo ,V
+包含,bāohán ,Vst
+寶貝,băobèi,N
+寶貴,băoguì ,Vs
+保守,băoshŏu ,Vs
+保養,băoyăng ,V
+保證/証,băozhèng ,N / V
+抱,bào,V
+抱怨,bàoyuàn ,V
+報名,bàomíng ,V-sep
+把握,băwò ,V
+北方,běifāng ,N
+被動,bèidòng ,Vs
+背後,bèihòu ,N
+背景,bèijĭng ,N
+輩子,bèizi ,N
+本,běn ,Det
+本人,běnrén ,N
+逼,bī ,V
+筆,bĭ,M
+比,bĭ,V
+鞭炮,biānpào ,N
+變,biàn ,Vp
+變成,biànchéng ,Vpt
+變更,biàngēng ,V
+變化,biànhuà ,N / Vs
+便條,biàntiáo ,N
+表達,biăodá ,V
+表面,biăomiàn ,N
+表示,biăoshì ,V
+表現,biăoxiàn ,N / V
+表演,biăoyăn ,V / N
+畢竟,bìjìng ,Adv
+避免,bìmiăn ,V
+餅,bĭng ,N
+病,bìng ,Vp
+比如/比如說,bĭrú/bĭrúshuō,Prep
+必要,bìyào ,Vs
+播,bò ,V
+博士,bóshì ,N
+博物館,bówùguăn ,N
+布,bù ,N
+不見(了),bùjiàn(le),Vp
+不得不,bùdébù ,Adv
+不斷,bùduàn ,Adv / Vs
+不論,bùlùn ,Conj
+不滿,bùmăn ,Vs
+部門,bùmén ,N
+不如,bùrú ,conj
+不少,bùshăo ,Det / Vs
+不幸,bùxìng ,Vs
+不用說,bùyòngshuō ,Conj
+布/佈置,bùzhì ,V
+不足,bùzú ,Vs
+擦,cā,V
+猜,cāi,V
+材料,cáiliào ,N
+採用,căiyòng ,V
+餐,cān,M
+參考,cānkăo ,V
+草地,căodì,N
+草原,căoyuán ,N
+曾,céng ,Adv
+曾經,céngjīng ,Adv
+差點/差點兒/差一點兒,chādiăn/chādiănr/chāyīdiănr,Adv
+差別,chābié ,N
+嘗試/嚐試,chángshì ,V
+產品,chănpĭn ,N
+產生,chănshēng ,Vpt
+超過,chāoguò ,Vpt
+超級,chāojí ,Vs-attr
+吵架,chăojià ,V-sep
+差異,chāyì ,N
+車禍,chēhuò ,N
+趁,chèn ,Prep
+襯衫,chènshān ,N
+成,chéng ,Vpt
+成果,chéngguŏ ,N
+成就,chéngjiù ,N
+承認,chéngrèn ,V
+誠實,chéngshí ,Vs
+成熟,chéngshóu ,Vs
+成長,chéngzhăng ,Vs
+尺,chĭ,M
+吃喝玩樂,chīhēwánlè ,Vi
+蟲(子),chóng(zi),N
+充實,chōngshí ,Vs
+重新,chóngxīn ,Adv
+醜,chŏu,Vs
+抽,chōu ,V
+初,chū ,N
+串,chuàn ,M
+創造,chuàngzào ,V
+出版,chūbăn ,V
+出差,chūchāi ,V-sep
+出發,chūfā ,Vp
+出現,chūxiàn ,Vp
+出租,chūzū ,V
+處理,chŭlĭ,V
+廚師,chúshī ,N
+吹,chuī,V
+此,cĭ,Det
+刺激,cìjī ,N / Vs
+從不,cóngbù ,Adv
+從小,cóngxiăo ,Adv
+醋,cù ,N
+寸,cùn ,M
+存在,cúnzài ,Vi
+錯,cuò ,N
+錯誤,cuòwù ,N
+挫折,cuòzhé ,N
+達成,dáchéng ,Vpt
+打架,dăjià ,V-sep
+大多數,dàduōshù ,Det
+大方,dàfāng ,Vs
+大會,dàhuì ,N
+代表,dàibiăo ,N / V
+代替,dàitì ,V
+帶領,dàilĭng ,V
+單純,dānchún ,Vs
+淡,dàn ,Vs
+當場,dāngchăng ,Adv
+當地,dāngdì ,N
+當面,dāngmiàn ,Adv
+當年,dāngnián ,N
+當天,dàngtiān ,N
+當作/當做,dàngzuò ,Vst
+擔任,dānrèn ,V
+單身,dānshēn ,Vs
+島,dăo ,N
+倒,dăo ,V
+導演,dăoyăn ,N
+到,dào,Conj / Prep
+倒,dào ,Adv
+到底,dàodĭ,Adv / Vs-pred
+倒是,dàoshì ,Adv
+道德,dàodé ,N
+道教,Dàojiào,N
+道理,dàolĭ,N
+道歉,dàoqiàn ,V-sep
+答應,dāyìng ,V
+打掃,dăsăo ,V
+打聽,dătīng ,V
+大小,dàxiăo ,N
+大約,dàyuē ,Adv
+打仗,dăzhàng ,V-sep
+得,dé ,Vaux
+得意,déyì ,Vs
+等待,děngdài ,V
+燈光,dēngguāng ,N
+敵人,dírén ,N
+抵達,dĭdá ,V
+地板,dìbăn ,N
+地帶,dìdài ,N
+地理,dìlĭ ,N
+地球,dìqiú ,N
+地區,dìqū ,N
+地攤,dìtān ,N
+地位,dìwèi ,N
+地下,dìxià ,N
+地形,dìxíng ,N
+點,diăn,M / N / V
+電車,diànchē ,N
+電池,diànchí ,N
+電燈,diàndēng,N
+調查,diàochá ,V
+東北,dōngběi ,N
+東南,dōngnán ,N
+懂事,dŏngshì ,Vs
+動物園,dòngwùyuán ,N
+逗,dòu ,V
+都市,dūshì ,N
+毒品,dúpĭn ,N
+獨特,dútè ,Vs
+讀者,dúzhě ,N
+段,duàn ,M
+堆,duī ,M
+對,duì ,M / Prep / V
+對方,duìfāng ,N
+對話,duìhuà ,N
+對了,duìle,nan
+對象,duìxiàng ,N
+頓,dùn ,M
+多多(˙ㄉㄨㄛ)少少,duōduoshăoshăo ,Adv
+嗯(˙ㄣ),en ,Ptc
+而,ér ,Conj
+兒童,értóng ,N
+發,fā,V
+發表,fābiăo ,V
+發財,fācái ,Vp-sep
+發出,fāchū ,Vpt
+發達,fādá ,Vs
+發揮,fāhuī ,V
+發覺,fājué ,Vpt
+發明,fāmíng ,N / Vpt
+犯,fàn ,Vst
+反而,fănér ,Conj
+方式,fāngshì ,N
+房客,fángkè ,N
+訪問/訪,făngwèn ,V
+煩惱,fánnăo ,Vs
+範圍,fànwéi ,N
+翻譯/翻/譯,fānyì/fān/yì ,V
+反應,fănyìng ,N
+發票,fāpiào ,N
+發脾氣,fāpíqì ,Vi
+非,fēi ,Adv / Vst
+費用,fèiyòng ,N
+豐富,fēngfù ,Vs
+風格,fēnggé ,N
+風俗,fēngsú ,N
+分開,fēnkāi ,Vp
+佛教,Fójiào,N
+否則,fŏuzé ,Conj
+夫婦,fūfù ,N
+符合,fúhé ,Vst
+福利,fúlì ,N
+服裝,fúzhuāng ,N
+腐敗,fŭbài ,Vs
+付出,fùchū ,Vpt
+負擔,fùdān ,N / V
+複習,fùxí ,V
+負責,fùzé ,Vs
+該,gāi ,Vaux
+改變,găibiàn ,N / V
+改進,găijìn ,V
+改善,găishàn ,V
+改天,găitiān ,Adv
+蓋,gài ,V
+概念,gàiniàn ,N
+趕,găn ,V
+趕上,gănshàng ,Vpt
+感動,găndòng ,Vs
+感想,gănxiăng ,N
+感謝,gănxiè ,Vst
+感興趣,gănxìngqù ,Vs
+鋼琴,gāngqín ,N
+高速,gāosù ,Vs-attr
+搞,găo ,V
+個,ge,Ptc
+歌曲,gēqŭ  ,N
+歌星,gēxīng ,N
+隔壁,gébì ,N
+個人,gèrén ,N
+個子/個兒,gèzi/gèr,N
+給,gěi,Prep
+革命,gémìng ,Vi
+跟,gēn ,Prep / V
+根,gēn ,M / V
+根據/據,gēnjù/jù ,Prep
+更加,gèngjiā ,Adv
+各式各樣,gèshìgèyàng ,Vs-attr
+各位,gèwèi ,N
+工廠,gōngchăng ,N
+公尺,gōngchĭ,M
+公分,gōngfēn ,M
+功夫,gōngfu ,N
+公共,gōnggòng ,Vs-attr
+公斤,gōngjīn ,M
+工具,gōngjù ,N
+公克,gōngkè ,M
+公里,gōnglĭ,M
+功能,gōngnéng ,N
+恭喜,gōngxĭ,V
+工業,gōngyè ,N
+公寓,gōngyù ,N
+工作,gōngzuò,Vi
+共同,gòngtóng ,Vs-attr
+貢獻,gòngxiàn ,N / V
+溝通,gōutōng ,V
+夠,gòu ,Adv
+購買,gòumăi ,V
+姑娘（˙ㄋㄧㄤ）,gūniang,N
+古,gŭ ,Vs-attr
+古代,gŭdài ,N
+古蹟/跡,gŭjī ,N
+古老,gŭlăo ,Vs
+顧,gù ,V
+顧客,gùkè ,N
+故意,gùyì ,Vs
+刮,guā ,V
+乖,guāi,Vs
+怪,guài ,V / Vs
+關,guān ,Vp
+觀察,guānchá ,V
+觀點,guāndiăn ,N
+管,guăn ,V
+廣播,guăngbò ,N / Vi
+廣場,guăngchăng ,N
+廣告,guănggào ,N
+觀念,guānniàn ,N
+觀眾,guānzhòng ,N
+規矩,guījŭ ,N
+規模,guīmó ,N
+鬼,guĭ,N
+貴姓,guìxìng,nan
+國內,guónèi ,N
+國外,guówài ,N
+國王,guówáng ,N
+國語,guóyŭ ,N
+過去,guòqù,N / Vi
+過日子,guòrìzi ,Vi
+嗨,hāi ,Ptc
+還是,háishì ,Adv
+還要,háiyào  ,Adv
+海報,hăibào  ,N
+海灘,hăitān  ,N
+海洋,hăiyáng ,N
+害,hài ,V
+航空,hángkōng ,N
+漢語,hànyŭ,N
+好,hào ,Vs
+好好/好好兒,hăohăo/hăohăor,Adv
+好了,hăole ,Ptc
+和,hé ,Prep
+合,hé ,Adv
+合唱,héchàng ,V
+黑,hēi,Vs
+恨,hèn ,Vst
+恨不得,hènbùde,Vst
+紅,hóng,Vs
+紅包,hóngbāo,N
+紅豆,hóngdòu ,N
+紅綠燈,hónglǜdēng ,N
+厚,hòu ,Vs
+後,hòu ,Det / N
+忽然/忽,hūrán/hū,Adv
+糊塗,hútú ,Vs
+互相,hùxiāng ,Adv
+護照,hùzhào ,N
+黃,huáng,Vs
+花心,huāxīn,Vs
+花園,huāyuán ,N
+滑雪,huáxuě,V-sep
+話題,huàtí ,N
+化妝品,huàzhuāngpĭn ,N
+恢復,huīfù ,Vpt
+回,huí ,M
+回想,huíxiăng ,V
+會,huì ,N
+會場,huìchăng ,N
+會話,huìhuà ,N
+會議,huìyì ,N
+婚禮,hūnlĭ,N
+婚姻,hūnyīn ,N
+混亂,hùnluàn ,Vs
+活,huó ,Vs-attr
+活動,huódòng ,Vi
+或許,huòxŭ ,Adv
+基本,jīběn ,N / Vs
+基礎,jīchŭ  ,N
+激動,jīdòng ,Vs
+基督教,Jīdūjiào,N
+積極,jījí  ,Vs
+激烈,jīliè  ,Vs
+機器,jīqì,N
+及,jí ,Conj
+及時,jíshí ,Adv
+擠,jĭ,V / Vs
+記,jì ,Vst / V
+記錄,jìlù ,N / V
+紀念,jìniàn  ,N / Vst
+技巧,jìqiăo  ,N
+繼續,jìxù ,V
+記憶,jìyì ,N
+記者,jìzhě ,N
+家,jiā ,M
+假,jiă ,Vs
+架,jià ,M
+價格,jiàgé ,N
+肩,jiān ,N
+肩膀,jiānbăng ,N
+堅持,jiānchí ,Vs
+剪,jiăn ,V
+檢查,jiănchá ,V
+將來,jiānglái ,N
+獎學金,jiăngxuéjīn ,N
+降低,jiàngdī ,Vpt
+講話,jiănghuà ,V-sep
+講價,jiăngjià ,Vi
+講究,jiăngjiù ,Vs
+醬油,jiàngyóu ,N
+堅強,jiānqiáng ,Vs
+減輕,jiănqīng ,Vpt
+減少,jiănshăo ,Vpt
+簡直,jiănzhí ,Adv
+建立,jiànlì ,V
+建設,jiànshè ,N / V
+驕傲,jiāoào ,Vs
+交流,jiāoliú ,Vi
+郊區,jiāoqū ,N
+交友,jiāoyŏu ,Vi
+角度,jiăodù ,N
+教,jiào ,Vst
+教材,jiàocái ,N
+教導,jiàodăo ,V
+教法,jiàofă ,N
+教練,jiàoliàn ,N
+教師,jiàoshī ,N
+教堂,jiàotáng ,N
+教訓,jiàoxùn ,N
+加強,jiāqiáng ,V
+加入,jiārù ,Vpt
+家鄉,jiāxiāng ,N
+家長,jiāzhăng ,N
+假如,jiărú ,Conj
+假裝,jiăzhuāng ,V
+價錢,jiàqián ,N
+價值,jiàzhí ,N
+接觸,jiēchù ,V
+接受,jiēshòu ,V
+結,jié ,V
+節,jié ,M
+節目,jiémù ,N
+結局,jiéjú ,N
+解決,jiějué,V
+姊妹,jiěmèi ,N
+解釋,jiěshì ,V / N
+斤,jīn,M
+金(子),jīn(zi),N
+緊,jĭn ,Vs
+僅,jĭn ,Adv
+僅僅,jĭnjĭn,Adv
+盡,jìn ,V
+進,jìn ,V
+經,jīng ,V
+經費,jīngfèi ,N
+經過,jīngguò ,N / Prep
+驚訝,jīngyà  ,Vs
+經驗,jīngyàn ,Vpt
+警察,jĭngchá ,N
+儘管,jĭnguăn ,Conj
+進行,jìnxíng ,V
+進一步,jìnyībù  ,Adv
+酒吧,jiŭbā ,N
+救,jiù ,V
+就,jiù ,Prep
+就是,jiùshì ,Conj
+就算,jiùsuàn ,Conj
+舅舅(˙ㄐㄧㄡ) /舅,jiùjiu ,N
+舅媽,jiùmā,N
+居住,jūzhù ,Vi
+舉,jŭ,V
+舉辦,jŭbàn ,V
+舉手,jŭshŏu,V-sep
+舉行,jŭxíng ,V
+聚,jù ,Vi
+距,jù ,Prep
+拒絕,jùjué ,V
+距離,jùlí ,N
+劇本,jùběn ,N
+劇情,jùqíng ,N
+具有,jùyŏu ,Vst
+絕對,juéduì ,Adv
+角色,juésè,N
+軍隊,jūnduì ,N
+軍人,jūnrén ,N
+卡車,kăchē ,N
+開放,kāifàng ,V
+開花,kāihuā ,Vp-sep
+開朗,kāilăng ,Vs
+開始,kāishĭ,N
+看不起,kànbùqĭ,Vst
+棵,kē,M
+科,kē ,M
+科技,kējì ,N
+科學,kēxué ,Vs / N
+可,kě ,Adv / Vaux
+可靠,kěkào ,Vs
+可憐,kělián ,Vs
+渴望,kěwàng ,Vst
+可惡,kěwù ,Vs
+可以,kěyĭ,Vaux
+刻,kè,M / V
+克,kè ,M
+課程,kèchéng ,N
+課堂,kètáng ,N
+課文,kèwén,N
+克服,kèfú ,Vpt
+肯,kěn ,Vaux
+肯定,kěndìng ,Vs
+空間,kōngjiān ,N
+空軍,kōngjūn ,N
+恐怕,kŏngpà ,Adv
+口,kŏu ,N
+口味,kŏuwèi  ,N
+快,kuài,Adv
+寬,kuān ,Vs
+況且,kuàngqiě ,Conj
+誇張,kuāzhāng ,Vs
+擴大,kuòdà ,V
+拉肚子,lādùzi ,V-sep
+來,lái ,Adv / Ptc
+來不及,láibùjí ,Vs
+來得及,láidejí  ,Vs
+藍,lán ,Vs
+浪漫,làngmàn ,Vs
+老公,lăogōng ,N
+老虎/虎,lăohŭ/hŭ ,N
+老婆,lăopó,N
+老實,lăoshí,Vs
+老是,lăoshì ,Adv
+樂,lè ,Vs
+樂觀,lèguān ,Vs
+樂趣,lèqù ,N
+淚,lèi ,N
+冷淡,lěngdàn ,Vs
+力,lì ,N
+里,lĭ,M
+練,liàn ,V
+戀愛,liànài ,Vp
+亮,liàng,Vs
+良好,liánghăo ,Vs
+連絡/聯絡,liánluò ,V
+連續劇,liánxùjù ,N
+了不起,liăobùqĭ,Vs
+離婚,líhūn ,Vp-sep
+裡邊,lĭbiān,N
+厲害,lìhài,Vs
+理解,lĭjiě ,Vst
+理論,lĭlùn ,N
+禮堂,lĭtáng ,N
+力量,lìliàng ,N
+領,lĭng ,V
+領導,lĭngdăo ,V
+靈魂,línghún ,N
+領域,lĭngyù ,N
+令,lìng ,Vst
+留言,liú​yán,Vi
+流血,liúxiě ,V-sep
+留學,liúxué ,Vi
+留學生,liúxuéshēng ,N
+理想,lĭxiăng ,N / Vs
+利益,lìyì ,N
+旅客,lǚkè ,N
+旅遊,lǚyóu ,Vi / N
+綠,lǜ,Vs
+律師,lǜshī ,N
+錄,lù ,V
+錄取,lùqŭ  ,V
+錄音,lùyīn ,V-sep
+露營,lùyíng  ,V-sep
+龍,lóng ,N
+輪胎,lúntāi ,N
+嘛,ma ,Ptc
+麻煩,máfán,Vs
+罵,mà ,V
+滿,măn ,Det / Vs
+滿意,mănyì ,Vst
+滿足,mănzú  ,Vs
+慢慢,mànmàn,nan
+慢用,mànyòng ,Vi
+毛,máo ,N
+毛筆,máobĭ ,N
+毛病,máobìng ,N
+貿易,màoyì ,N
+馬桶,mătŏng ,N
+碼頭,mătou ,N
+螞蟻,măyĭ,N
+沒,méi,Ptc / Vp
+每,měi ,Adv
+玫瑰,méiguī,N
+美好,měihăo ,Vs
+沒什麼,méishénme ,Vs
+門,mén ,M
+迷人,mírén ,Vs
+密切,mìqiè ,Vs
+面,miàn ,M / N
+免費,miănfèi ,Vs
+面積,miànjī ,N
+面前,miànqián ,N
+麵條,miàntiáo ,N
+秒,miăo ,M
+描寫,miáoxiě ,V
+廟,miào ,N
+米飯,mĭfàn ,N
+米粉,mĭfěn ,N
+迷路,mílù ,Vp-sep
+秘密/祕密,mìmì ,N
+明白,míngbái ,Vpt
+名詞,míngcí ,N
+民國,mínguó ,N
+明顯,míngxiăn ,Vs
+明星,míngxīng ,N
+命,mìng ,N
+民族,mínzú ,N
+陌生,mòshēng ,Vs
+摸,mō ,V
+某,mŏu,Det
+木,mù ,N
+目前,mùqián ,N
+木頭,mùtou,N
+那,nà,Conj
+那麼,nàme,Conj
+奶,năi ,N
+耐心,nàixīn ,N
+南方,nánfāng ,N
+難怪,nánguài ,Adv
+難看,nánkàn ,Vs
+腦,năo ,N
+腦(子),năo(zi) ,N
+拿手,náshŏu ,Vs
+哪些,năxiē ,Det
+內容,nèiróng ,N
+能夠,nénggòu ,Vaux
+年,nián ,N
+年代,niándài ,N
+年齡,niánlíng ,N
+年年,niánnián ,Adv
+牛仔褲,niúzăikù ,N
+農業,nóngyè  ,N
+女士,nǚshì ,N
+喔,ō ,Ptc
+哦,ó ,Ptc
+排,pái ,V
+牌(子),pái(zi),N
+盼望,pànwàng ,Vst
+培養,péiyăng ,V
+配,pèi ,V
+配合,pèihé ,V
+碰,pèng ,V
+碰到,pèngdào ,Vpt
+碰上,pèngshàng ,Vpt
+批評,pīpíng ,V
+皮,pí ,N
+皮帶,pídài ,N
+皮膚,pífū ,N
+篇,piān ,M
+騙子,piànzi ,N
+坪,píng ,M
+平,píng ,Vs
+平安,píngān ,Vs
+平等,píngděng ,Vs
+平時,píngshí ,N
+平原,píngyuán ,N
+品質,pĭnzhí ,N
+破壞,pòhuài ,V
+普遍,pŭbiàn ,Vs
+期,qí,M
+起,qĭ,N / V
+氣,qì ,N / Det
+鉛筆,qiānbĭ,N
+簽名,qiānmíng ,V-sep
+謙虛,qiānxū ,Vs
+前,qián ,N / Det
+強盜,qiángdào ,N
+強調,qiángdiào ,V
+搶,qiăng ,V
+橋,qiáo ,N
+欺負,qīfù ,V
+其次,qícì ,Conj
+期間,qíjiān ,N
+起飛,qĭfēi ,Vp
+起來,qĭlái ,Ptc
+親,qīn,V
+親切,qīnqiè,Vs
+親手,qīnshŏu  ,Adv
+親眼,qīnyăn ,Adv
+親自,qīnzì ,Adv
+清,qīng ,Vs-pred
+青年,qīngnián ,N
+青少年,qīngshàonián  ,N
+晴,qíng ,Vs-pred
+情,qíng ,N
+情況,qĭngjià ,N
+情人,qíngrén  ,N
+請假,qĭngjià,V
+請教,qĭngjiào,V
+請求,qĭngqiú ,V
+慶祝,qìngzhù ,V
+窮,qióng ,Vs
+求,qiú ,V
+球場,qiúchăng ,N
+球賽,qiúsài ,N
+球員,qiúyuán ,N
+氣溫,qìwēn ,N
+企業,qìyè ,N
+去,qù ,Adv / Ptc
+去世,qùshì ,Vp
+全,quán ,Det
+全球,quánqiú ,N
+全身,quánshēn ,N
+取代,qŭdài ,V
+缺點,quēdiăn ,N
+卻,què ,Adv
+確定,quèdìng ,Vs
+確認,quèrèn ,V
+讓,ràng,V
+忍,rěn ,Vs
+認,rèn ,V
+認得,rènde ,Vst
+扔,rēng ,Vpt
+仍,réng ,Adv
+仍然,réngrán ,Adv
+人家,rénjiā ,N
+人間,rénjiān ,N
+人口,rénkŏu ,N
+人類,rénlèi ,N
+人們,rénmen ,N
+人民,rénmín ,N
+人人,rénrén ,N
+人數,rénshù ,N
+人物,rénwù ,N
+忍耐,rěnnài ,Vst
+任務,rènwù ,N
+熱水,rèshuĭ,N
+日出,rìchū ,Vi
+日期,rìqí ,N
+如,rú ,Conj / Prep
+如此,rúcĭ,Vs
+如下,rúxià ,Vs
+如意,rúyì ,Vs
+弱,ruò ,Vs
+森林,sēnlín ,N
+失戀,shīliàn ,Vp
+失去,shīqù ,Vpt
+獅(子),shī(zi) ,N
+時代,shídài ,N
+十分,shífēn ,Adv
+實話,shíhuà ,N
+實際,shíjì ,Vs
+時刻,shíkè ,N
+實力,shílì ,N
+石頭(˙ㄊㄡ) /石,shítou/shí,N
+實行,shíxíng ,V
+石油,shíyóu ,N
+實在,shízài ,Vs
+使得,shĭde ,Vst
+使用,shĭyòng ,V
+事業,shìyè ,N
+事實,shìshí ,N
+適應,shìyìng ,Vst
+市長,shìzhăng ,N
+殺,shā ,V
+晒,shài ,V
+傷害,shānghài ,V
+商品,shāngpĭn ,N
+商業,shāngyè ,N
+上,shàng ,Det
+上當,shàngdàng ,Vp
+上帝,shàngdì ,N
+上街,shàngjiē ,Vi
+山區,shānqū ,N
+燒,shāo ,V
+少,shăo ,Adv
+蛇,shé ,N
+設備,shèbèi ,N
+設計,shèjì ,N / V
+升,shēng ,V
+聲,shēng ,M
+生,shēng ,V
+生產,shēngchăn ,V
+聲調,shēngdiào ,N
+生動,shēngdòng ,Vs
+生活,shēnghuó,Vi
+生命,shēngmìng ,N
+生字,shēngzì ,N
+深入,shēnrù ,Vs
+身上,shēnshàng ,N
+省,shěng ,Vst
+省錢,shěngqián ,Vs-sep
+剩,shèng ,Vst
+剩下,shèngxià,Vpt
+甚至,shènzhì ,Adv
+收穫,shōuhuò ,N
+收音機,shōuyīnjī ,N
+熟悉,shoúxī ,Vst
+手續,shŏuxù  ,N
+首,shŏu,M
+受得了,shòudeliao  ,Vst
+受傷,shòushāng  ,Vp-sep
+輸,shū ,Vp
+蔬菜,shūcài ,N
+舒適,shūshì ,Vs
+數,shŭ,V
+數字,shùzì ,N
+雙,shuāng ,Vs-attr
+刷牙,shuāyá,V-sep
+水餃,shuĭjiăo ,N
+水平,shuĭpíng ,N
+睡著,shuìzháo ,Vp
+水準,shuĭzhŭn ,N
+樹木,shùmù ,N
+順便,shùnbiàn ,Adv
+順利,shùnlì ,Vs
+說法,shuōfă ,N
+說明,shuōmíng ,N / V
+說起來,shuōqĭlái ,Adv
+思考,sīkăo ,V
+思想,sīxiăng ,N
+似乎/似,sìhū/sì  ,Adv
+寺廟,sìmiào ,N
+算了,suànle ,Vs
+隨便,suíbiàn,Vs
+隨時,suíshí ,Adv
+所,suŏ ,M / Ptc
+所謂,suŏwèi  ,Vs-attr
+抬,tái ,V
+態度,tàidù ,N
+堂,táng,N / M
+躺,tăng ,V
+談話,tánhuà ,V-sep
+討厭,tăoyàn,Vst
+特地,tèdì ,Adv
+特色,tèsè ,N
+特殊,tèshū ,Vs
+田,tián ,N
+填,tián ,V
+天堂,tiāntáng ,N
+天天,tiāntiān,Adv
+天下,tiānxià ,N
+條件,tiáojiàn ,N
+挑戰,tiăozhàn ,V
+題材,tícái ,N
+提到,tídào ,Vpt
+提高,tígāo ,V
+提供,tígōng ,V
+體會,tĭhuì ,Vst
+體力,tĭlì ,N
+體貼,tĭtiē ,Vst
+體重,tĭzhòng ,N
+貼,tiē ,V
+鐵,tiě ,N
+鐵路,tiělù ,N
+聽力,tīnglì ,N
+聽起來,tīngqĭlái ,Adv
+聽眾,tīngzhòng ,N
+挺,tĭng ,Adv
+通,tōng ,Vs-pred
+通過,tōngguò ,Vpt
+通知,tōngzhī ,V / N
+同,tóng ,Det / Prep
+同情,tóngqíng  ,Vst
+同事,tóngshì  ,N
+痛苦,tòngkŭ,Vs
+頭,tóu ,Det
+投,tóu ,V
+投資,tóuzī  ,V
+土,tŭ,N
+團體,tuántĭ,N
+團圓,tuányuán ,Vs
+土地,tŭdì ,N
+推,tuī,V
+推薦,tuījiàn ,V
+推銷,tuīxiāo ,V
+退步,tuìbù ,Vp
+退休,tuìxiū ,Vp
+突然,túrán  ,Adv
+兔(子),tù(zi) ,N
+外邊,wàibiān ,N
+外文,wàiwén ,N
+外語,wàiyŭ,N
+外祖父,wàizŭfù ,N
+外祖母,wàizŭmŭ ,N
+完成,wánchéng ,Vpt
+玩具,wánjù ,N
+晚,wăn ,Vs
+萬一,wànyī ,Adv
+網,wăng ,N
+往往,wăngwăng  ,Adv
+娃娃(˙ㄨㄚ),wáwa ,N
+維持,wéichí ,V
+微笑,wéixiào ,Vi
+偉大,wěidà ,Vs
+為,wèi ,Prep
+未來,wèilái ,N
+位置,wèizhì ,N
+溫度,wēndù ,N
+溫暖,wēnnuăn ,Vs
+溫柔,wēnróu ,Vs
+文件,wénjiàn ,N
+文學,wénxué ,N
+文章/文,wénzhāng/wén  ,N
+文字,wénzì ,N
+穩定,wěndìng ,Vs
+問好,wènhăo ,Vi
+問候,wènhòu ,V
+握手,wòshŏu ,V-sep
+無,wú ,Vs-attr
+無法,wúfă ,Adv
+無論如何,wúlùnrúhé ,Conj
+無窮,wúqióng ,Vs
+無所謂,wúsuŏwèi ,Vs
+誤會,wùhuì ,N
+物價,wùjià ,N
+西北,xīběi ,N
+西餐,xīcān ,N
+西方,xīfāng ,N
+西南,xīnán ,N
+吸毒,xīdú ,V-sep
+犧牲,xīshēng ,Vpt
+吸收,xīshōu ,V
+希望,xīwàng ,N
+吸引,xīyĭn ,Vst
+喜愛,xĭài ,Vst
+細,xì ,Vs
+細心,xìxīn  ,Vs
+戲,xì ,N
+戲劇,xìjù ,N
+系統,xìtŏng  ,N
+下,xià ,Det / M
+嚇,xià ,Vs-pred
+下來,xiàlái ,Ptc
+線,xiàn ,N
+相對,xiāngduì ,Vs-attr
+相反,xiāngfăn ,Vs
+相關,xiāngguān ,Vs
+香水,xiāngshuĭ,N
+相同,xiāngtóng ,Vs
+詳細,xiángxì ,Vs
+響,xiăng ,Vp
+想到,xiăngdào ,Vpt
+想像,xiăngxiàng ,N / Vst
+項,xiàng ,M
+相聲,xiàngshēng,N
+限,xiàn ,Vst
+現實,xiànshí ,N / Vs
+現象,xiànxiàng ,N
+限制,xiànzhì ,N
+小說,xiăoshuō ,N
+小偷,xiăotōu ,N
+小組,xiăozŭ ,N
+效果,xiàoguŏ,N
+笑話,xiàohuà,N
+孝順,xiàoshùn ,Vs / Vst
+校長,xiàozhăng ,N
+嚇一跳,xiàyītiào ,Vp
+協助,xiézhù ,V
+血,xiě ,N
+謝,xiè ,V
+心得,xīndé ,N
+心理,xīnlĭ ,N
+心意,xīnyì ,N
+欣賞,xīnshăng ,Vst
+新生,xīnshēng ,N
+信,xìn ,Vst
+信心,xìnxīn ,N
+興奮,xīngfèn ,Vs
+行動,xíngdòng ,N
+形容,xíngróng ,V
+行為,xíngwéi ,N
+醒,xĭng ,Vp
+醒來,xĭnglái ,Vp
+姓,xìng ,N
+性別,xìngbié ,N
+性格,xìnggé ,N
+幸好,xìnghăo ,Adv
+幸虧,xìngkuī ,Adv
+幸運,xìngyùn ,Vs
+兇/凶,xiōng ,Vs
+熊貓,xióngmāo ,N
+修,xiū ,V
+修改,xiūgăi ,V
+修理,xiūlĭ  ,V
+需求,xūqiú  ,N
+需要,xūyào ,N
+選舉,xuănjŭ ,N
+學費,xuéfèi ,N
+學會,xuéhuì ,Vpt
+學問,xuéwèn ,N
+尋找,xúnzhăo ,V
+訓練,xùnliàn ,V
+押金,yājīn ,N
+鴨(子),yā(zi) ,N
+牙,yá ,N
+牙齒,yáchĭ,N
+演,yăn ,V
+演出,yănchū ,V
+羊,yáng ,N
+陽光,yángguāng ,N
+養,yăng ,V
+樣樣,yàngyàng ,Det
+煙火,yānhuŏ ,N
+眼光,yănguāng ,N
+演講,yănjiăng ,Vi
+眼淚,yănlèi ,N
+演員,yănyuán ,N
+邀請,yāoqĭng ,V
+咬,yăo ,V
+要,yào ,Vst
+要不然,yàobùrán ,Conj
+要不是,yàobúshì ,Conj
+要緊,yàojĭn ,Vs
+也好,yěhăo ,nan
+頁,yè ,M
+夜裡/裏,yèlĭ/lĭ,N
+一般來說,yībānláishuō ,nan
+一點/一點兒,yīdiăn/yīdiănr,Adv
+一方面,yīfāngmiàn ,Conj
+衣櫃,yīguì ,N
+依靠,yīkào ,V
+一連,yīlián ,Adv
+一生,yīshēng ,N
+一時,yīshí ,N
+一同,yītóng ,Adv
+一向,yīxiàng ,Adv
+一樣,yīyàng ,N
+以,yĭ ,Prep
+以及,yĭjí ,Conj
+以來,yĭlái ,N
+以免,yĭmiăn ,Conj
+藝術,yìshù ,N
+意外,yìwài ,N
+意義,yìyì ,N
+陰,yīn ,Vs
+因此,yīncĭ,Conj
+音響,yīnxiăng ,N
+引起,yĭnqĭ,V
+英俊,yīngjùn ,Vs
+贏,yíng ,Vp
+營養,yíngyăng ,N
+影片,yĭngpiàn ,N
+勇敢,yŏnggăn ,Vs
+擁有,yŏngyŏu ,Vst
+永遠,yŏngyuăn ,Adv
+用,yòng,Prep
+用法,yòngfă ,N
+用品,yòngpĭn ,N
+優點,yōudiăn ,N
+幽默,yōumò ,Vs
+優秀,yōuxiù ,Vs
+遊客,yóukè ,N
+由於,yóuyú ,Conj
+有效,yŏuxiào ,Vs
+友誼,yŏuyì ,N
+愉快,yúkuài ,Vs
+於是,yúshì ,Conj
+噢,yŭ,Ptc
+與,yŭ,Conj / Prep
+玉,yù ,N
+玉米,yùmĭ,N
+預備,yùbèi ,V
+遇到,yùdào ,Vpt
+預習,yùxí ,V
+圓,yuán ,N
+員工,yuángōng ,N
+原諒,yuánliàng ,Vst
+願望,yuànwàng ,N
+約,yuē ,Adv
+月餅,yuèbĭng  ,N
+閱讀,yuèdú ,V
+樂團,yuètuán ,N
+雲,yún ,N
+運氣,yùnqì ,N
+在,zài ,Vst
+在意,zàiyì ,Vst
+在於,zàiyú ,Vst
+早,zăo ,Adv
+早日,zăorì ,Adv
+早晚,zăowăn ,N
+造成,zàochéng ,Vpt
+噪音,zàoyīn ,N
+增加/增,zēngjiā/zēng,Vpt
+責任,zérèn ,N
+知,zhī ,Vst
+之後,zhīhòu ,N
+之間,zhījiān ,N
+之前,zhīqián,N
+直,zhí ,Vs
+直到,zhídào ,Prep
+值得,zhíde,Vst
+殖民地,zhímíndì ,N
+植物,zhíwù ,N
+職業,zhíyè ,N
+職員,zhíyuán ,N
+指,zhĭ,V
+只是,zhĭshì ,Conj
+只有,zhĭyŏu ,Adv / Conj
+制度,zhìdù ,N
+智慧,zhìhuì ,N
+至少,zhìshăo ,Adv
+至於,zhìyú ,Prep
+摘,zhāi ,V
+站,zhàn,N
+暫時,zhànshí ,Adv
+戰爭,zhànzhēng ,N
+掌握,zhăngwò ,V
+障礙,zhàngài ,N
+著(ㄓㄠ)急,zhāojí ,Vs
+招待,zhāodài ,V
+招牌,zhāopái ,N
+找錢,zhăoqián ,V-sep
+照,zhào ,V / Prep
+炸,zhà,V
+珍貴,zhēnguì ,Vs
+真理,zhēnlĭ,N
+真實,zhēnshí ,Vs
+真是,zhēnshì ,Adv
+真心,zhēnxīn ,Vs
+真正,zhēnzhèng ,Adv / Vs-attr
+整理,zhěnglĭ ,V
+整齊,zhěngqí ,Vs
+證明,zhèngmíng ,V
+正確,zhèngquè ,Vs
+證書,zhèngshū ,N
+政治,zhèngzhì ,N
+哲學,zhéxué ,N
+這樣子,zhèyàngzi ,Vs / Adv
+中部,zhōngbù ,N
+中餐,zhōngcān ,N
+終於,zhōngyú ,Adv
+種,zhòng,V
+重點,zhòngdiăn ,N
+重視,zhòngshì ,Vst
+周圍,zhōuwéi ,N
+煮,zhŭ,V
+主動,zhŭdòng ,Vs
+主婦,zhŭfù ,N
+主管,zhŭguăn ,N
+主任,zhŭrèn ,N
+主題,zhŭtí ,N
+主要,zhŭyào ,Adv / Vs-attr
+主意,zhŭyì ,N
+助,zhù ,V
+祝福,zhùfú ,N / V
+助理,zhùlĭ ,N
+著名,zhùmíng ,Vs
+狀態,zhuàngtài ,N
+專心,zhuānxīn ,Vs
+專業,zhuānyè ,Vs-attr
+追求,zhuīqiú ,V
+準時,zhŭnshí ,Vs
+著,zhuó ,V
+資源,zīyuán ,N
+仔細,zĭxì ,Vs
+自從,zìcóng ,Prep
+自動,zìdòng ,Vs
+自殺,zìshā ,Vi
+自信,zìxìn ,N
+自在,zìzài ,Vs
+宗教,zōngjiào ,N
+總而言之,zŏngéryánzhī ,Conj
+總算,zŏngsuàn ,Adv
+總統,zŏngtŏng ,N
+總之,zŏngzhī ,Conj
+走走,zŏuzŏu,Vi
+組,zŭ ,M
+祖父,zŭfù ,N
+祖母,zŭmŭ ,N
+祖先,zŭxiān ,N
+醉,zuì ,Vp
+最初,zuìchū ,N
+最多,zuìduō ,Adv
+最後,zuìhòu ,N
+最佳,zuìjiā ,Vs-attr
+尊敬,zūnjìng ,Vst
+作,zuò ,V
+做夢/作夢,zuòmèng ,V-sep
+作品,zuòpĭn ,N
+做人,zuòrén ,Vi
+做事,zuòshì ,Vi
+作者,zuòzhě ,N
+
+
+Sheet: 高階級(Level 4)
+"詞彙
+Vocabulary","漢語拼音
+Pinyin","詞類
+Parts of Speech"
+愛好,àihào ,N / Vst
+愛護,àihù ,Vst
+愛人,àirén ,N
+哎呀,āiyā ,Ptc
+哎喲,āiyāo ,Ptc
+癌症/癌,áizhèng/ái,N
+按,àn ,V
+暗,àn ,Vs
+案(子),àn(zi) ,N
+骯髒,āngzāng ,Vs
+按時,ànshí ,Adv
+安慰,ānwèi ,V
+暗中,ànzhōng ,Adv
+安裝,ānzhuāng ,V
+熬,áo ,V
+拔,bá ,V
+罷工,bàgōng ,Vi
+敗,bài ,Vp
+拜,bài ,V
+拜拜,bàibài,Vi
+拜訪,bàifăng ,V
+拜年,bàinián ,V-sep
+拜託,bàituō ,V
+擺脫,băituō ,V
+罷了,bàle ,Ptc
+拌,bàn ,V
+般,bān ,nan
+磅,bàng ,M
+棒,bàng ,M
+棒(子),bàng(zi) ,N
+辦公,bàngōng ,Vi
+傍晚,bāngwăn ,N
+半路,bànlù ,N
+辦事,bànshì ,Vi
+半數,bànshù ,Det
+扮演,bànyăn ,V
+搬運,bānyùn ,V
+班長,bānzhăng ,N
+抱,bào ,Vst
+報,bào ,V
+保,băo ,V
+寶,băo ,N
+寶寶,băobao,N
+保持,băochí,V
+報仇,bàochóu,V-sep
+保存,băocún,V
+報答,bàodá,Vpt
+報到,bàodào,Vi
+報導,bàodăo,V / N
+包裹,bāoguŏ,N
+報警,bàojĭng ,V-sep
+暴力,bàolì ,N /Vs
+保留,băoliú ,V
+抱歉,bàoqiàn,Vs
+報社,bàoshè ,N
+保衛,băowèi ,V
+暴躁,bàozào ,Vs
+爆炸,bàozhà ,Vp
+保障,băozhàng ,N / V
+包裝,bāozhuāng ,N / V
+把握,băwò ,N
+備,bèi ,V
+被(子),bèi(zi) ,N
+悲劇,bēijù ,N
+背面,bèimiàn ,N
+悲痛,bēitòng ,Vs
+背心,bèixīn ,N
+奔,bēn ,Vi
+本來,běnlái ,Vs-attr
+本領,běnlĭng,N
+奔跑,bēnpăo ,Vi
+本身,běnshēn ,N
+本土,běntŭ ,N
+笨重,bènzhòng ,Vs
+閉,bì ,Vi
+便,biàn ,Adv / N
+扁,biăn ,Vs
+編,biān ,V
+變動,biàndòng ,N / Vp
+便利,biànlì ,Vs
+表格,biăogé ,N
+表情,biăoqíng ,N
+標題,biāotí ,N
+表揚,biăoyáng ,V
+標誌,biāozhì ,N
+彼此,bĭcĭ ,N
+筆記,bĭjì ,N
+比較,bĭjiào ,N / V
+比例,bĭlì ,N
+並,bìng ,Adv / Conj
+丙,bĭng ,N
+冰,bīng ,Vs
+病毒,bìngdú ,N
+病房,bìngfáng ,N
+並且,bìngqiě ,Conj
+病情,bìngqíng ,N
+筆試,bĭshì ,N / Vi
+鼻涕,bítì ,N
+必須,bìxū ,Vs-attr
+必要,bìyào ,N
+薄,bó ,Vs
+撥,bō ,V
+菠菜,bōcài ,N
+波動,bōdòng ,Vi
+玻璃,bōlí,N
+薄弱,bóruò ,Vs
+捕,bŭ ,V
+補,bŭ ,V
+不安,bùān ,Vs
+補償,bŭcháng ,V
+不成,bùchéng ,Vs-pred
+補充,bŭchōng ,V
+不大,bùdà ,Adv
+不當,bùdàng ,Vs
+不到,bùdào ,Vst
+不得已,bùdéyĭ,Vs
+部隊,bùduì ,N
+不敢當,bùgăndāng ,Vs
+布告/佈告,bùgào,N
+布告欄/佈告欄,bùgàolán ,N
+不顧,bùgù ,Vst
+不見得,bùjiànde,Adv
+不僅,bùjĭn ,Conj
+補課,bŭkè ,V-sep
+不良,bùliáng,Vs
+不平,bùpíng ,Vs
+不然,bùrán ,Conj
+不如,bùrú ,Vst
+補習,bŭxí ,V-sep
+補習班,bŭxíbān,N
+不許,bùxŭ ,Adv
+不宜,bùyí ,Vs
+不由得,bùyóude ,Adv
+部長,bùzhăng ,N
+不止,bùzhĭ,Vs-pred
+補助,bŭzhù ,N / V
+踩,căi ,V
+採,căi ,V
+財產,cáichăn ,N
+財富,cáifù ,N
+採購,căigòu ,V
+才能,cáinéng ,N
+裁判,cáipàn ,N
+彩色,căisè ,Vs-attr
+裁員,cáiyuán ,Vpt
+蠶,cán ,N
+慘,căn ,Vs
+藏,cáng ,V
+倉庫,cāngkù ,N
+慚愧,cánkuì ,Vs
+參與,cānyù ,V
+操心,cāoxīn ,Vs
+操作,cāozuò ,V
+冊,cè ,M
+測量,cèliáng ,V
+策略,cèlüè ,N
+測試,cèshì ,V
+測驗,cèyàn ,N / V
+差,chā,N
+插,chā ,V
+差錯,chācuò ,N
+插花,chāhuā ,Vi
+茶會,cháhuì ,N
+拆,chāi ,V
+差距,chājù ,N
+產,chăn ,V
+長處,chángchù ,N
+場地,chăngdì ,N
+長度,chángdù ,N
+長方形,chángfāngxíng ,N
+場合,chănghé ,N
+長久,chángjiŭ ,Vs
+廠商,chăngshāng ,N
+嘗試/嚐試,chángshì ,N
+常識,chángshì ,N
+場所,chăngsuŏ ,N
+長途,chángtú ,Vs-attr
+產量,chănliàng ,N
+產業,chănyè ,N
+朝,cháo ,Prep
+抄,chāo ,V
+超出,chāochū ,Vpt
+潮流,cháoliú ,N
+吵鬧,chăonào ,Vi
+鈔票,chāopiào ,N
+超人,chāorén ,N
+潮溼/潮濕,cháoshī ,Vs
+超越,chāoyuè ,V
+超重,chāozhòng ,Vp
+插圖,chātú ,N
+茶葉,cháyè ,N
+扯,chě,V
+澈底/徹底,chèdĭ,Vs
+沉/沈,chén ,Vp
+成,chéng ,M / Vpt
+稱,chēng ,V
+撐,chēng ,V
+成本,chéngběn ,N
+成分/成份,chéngfèn ,N
+成交,chéngjiāo ,Vp
+乘客,chéngkè ,N
+誠懇,chéngkěn ,Vs
+成立,chénglì ,Vpt
+成人,chéngrén,N
+成天,chéngtiān ,Adv
+成為,chéngwéi ,Vpt
+呈現,chéngxiàn ,Vpt
+程序,chéngxù ,N
+誠意,chéngyì ,N
+成語,chéngyŭ ,N
+陳列,chénliè ,V
+車票,chēpiào ,N
+遲,chí ,Vp
+翅膀/翅,chìbăng/chì,N
+尺寸,chĭcùn ,N
+吃虧,chīkuī ,Vs
+持續,chíxù ,Vaux
+遲早,chízăo ,Adv
+重,chóng ,Adv
+沖,chōng ,V
+衝,chōng ,Vi
+崇拜,chóngbài ,Vst
+充分/充份,chōngfèn ,Vs
+崇高,chónggāo ,Vs
+充滿,chōngmăn ,Vpt
+衝突,chōngtú ,N
+充足,chōngzú ,Vs
+愁,chóu ,Vs / N
+抽屜,chōutì,N
+處,chù ,M
+處,chŭ ,V
+出,chū ,Vst
+初,chū ,Adv
+傳播,chuánbò ,V
+傳達,chuándá ,V
+傳單,chuándān ,N
+床,chuáng ,M
+幢,chuáng ,M
+闖,chuăng ,V
+床單,chuángdān ,N
+窗口,chuāngkŏu ,N
+創新,chuàngxīn ,V
+創作,chuàngzuò ,N /V
+傳染,chuánrăn ,V
+傳說,chuánshuō ,N / V
+傳送,chuánsòng ,V
+傳統,chuántŏng ,N
+傳真,chuánzhēn ,V
+初步,chūbù ,Adv / Vs-attr
+出產,chūchăn  ,Vst
+處處,chùchù ,Adv
+儲存,chúcún ,V
+處罰,chŭfá ,V
+除非,chúfēi ,Conj
+初級,chūjí ,Vs
+出境,chūjìng ,Vp
+出口,chūkŏu ,V /N
+純,chún ,Vs
+出色,chūsè ,Vs
+出身,chūshēn ,Vpt
+出事,chūshì ,Vp-sep
+出售,chūshòu ,V
+出席,chūxí ,V
+儲蓄,chúxù ,Vi
+出院,chūyuàn ,Vi
+刺,cì ,V
+詞典/辭典,cídiăn ,N
+詞彙,cíhuì ,N
+刺激,cìjī ,V
+次數,cìshù ,N
+此外,cĭwài ,Conj
+辭職,cízhí ,Vi
+從,cóng ,Adv
+從此,cóngcĭ,Adv
+從沒,cóngméi ,Adv
+從事,cóngshì ,Vst
+湊,còu ,V
+粗,cū ,Vs
+催,cuī ,V
+促進,cùjìn ,V
+存款,cúnkuăn ,N
+搓,cuō ,V
+錯過,cuòguò ,Vpt
+措施,cuòshī ,N
+錯字,cuòzì ,N
+粗心,cūxīn ,Vs
+打,dă ,M
+大半,dàbàn ,Det
+打扮,dăbàn ,Vi
+打包,dăbāo ,V
+大便,dàbiàn ,N
+大膽,dàdăn ,Vs
+達到,dádào ,Vpt
+大地,dàdì ,N
+大都,dàdōu ,Adv
+打斷,dăduàn ,Vpt
+大哥,dàgē ,N
+待,dài,V / Vi
+代,dài ,N / V
+帶(子),dài(zi) ,N
+代表,dàibiăo ,Vs
+帶動,dàidòng ,V
+大夫,dàifū,N
+代溝,dàigōu ,N
+待會/待會兒,dāihuì /dāihuìr,Adv
+代價,dàijià ,N
+貸款,dàikuăn ,N / V-sep
+代理,dàilĭ ,V
+帶路,dàilù ,Vi
+待遇,dàiyù ,N
+大街,dàjiē ,N
+大力,dàlì ,Adv
+大量,dàliàng ,Det
+單,dān ,Adv
+單(子),dān(zi) ,N
+大腦,dànăo ,N
+蛋白質,dànbáizhí ,N
+擔保,dānbăo ,V
+單調,dāndiào ,Vs
+當,dàng ,Vst
+擋,dăng ,V
+檔案,dăngàn ,N
+當初,dāngchū ,N
+當選,dāngxuăn ,Vpt
+當中,dāngzhōng ,N
+膽量,dănliàng ,N
+誕生,dànshēng ,Vp
+單位,dānwèi ,N
+耽誤,dānwù ,V
+膽小,dănxiăo,Vs
+到達,dàodá ,Vpt
+道路,dàolù ,N
+倒楣,dăoméi ,Vs
+到期,dàoqí ,Vp
+導演,dăoyăn ,V
+導遊,dăoyóu ,N
+大清早,dàqīngzăo ,N
+打擾,dărăo ,V
+大嫂,dàsăo ,N
+打算,dăsuàn ,N
+大腿,dàtuĭ ,N
+大型,dàxíng ,Vs-attr
+大意,dàyì ,Vs / N
+大有,dàyŏu ,Vst
+打招呼,dăzhāohū ,V-sep
+打針,dăzhēn ,V-sep
+大致,dàzhì ,Adv / Vs-attr
+大眾,dàzhòng ,N
+打字,dăzì ,V-sep
+大自然,dàzìrán ,N
+得分,défēn ,Vs-sep
+得獎,déjiăng ,V-sep
+得了,déle ,nan
+登,dēng ,V
+凳(子),dèng(zi) ,N
+等不及,děngbùjí ,Vi
+等級,děngjí ,N
+登記,dēngjì ,Vp
+登山,dēngshān ,V-sep
+等於,děngyú ,Vst
+得罪,dézuì ,Vpt
+抵,dĭ,V
+遞,dì ,V
+滴,dī ,M / V
+墊,diàn ,V
+電報,diànbào ,N
+電動,diàndòng ,Vs-attr
+典禮,diănlĭ ,N
+電器,diànqì ,N
+點燃,diănrán ,V
+電扇/電風扇,diànshàn/diànfēngshàn,N
+電視劇,diànshìjù ,N
+電視台/電視臺,diànshìtái,N
+電台/電臺,diàntái,N
+點頭,diăntóu ,V-sep
+電線,diànxiàn ,N
+典型,diănxíng ,Vs / N
+電子,diànzĭ,N
+吊,diào ,V
+釣,diào ,V
+雕刻,diāokè  ,N / V
+釣魚,diàoyú ,V-sep
+低潮,dīcháo,N
+跌,dié ,Vp
+跌倒,diédăo ,Vp
+抵抗,dĭkàng ,V
+地面,dìmiàn ,N
+頂,dĭng ,M
+丁,dīng ,N
+盯,dīng ,V
+訂購,dìnggòu ,V
+訂婚,dìnghūn ,V-sep
+定期,dìngqí ,Adv / Vs-attr
+的確,díquè ,Adv
+地毯,dìtăn ,N
+丟臉,diūliăn ,Vs-sep
+丟人,diūrén ,Vs
+地下,dìxià ,Vs-attr
+地震,dìzhèn ,Vp
+洞,dòng ,N
+凍,dòng ,Vs
+棟,dòng ,M
+動不動,dòngbùdòng ,Adv
+動詞,dòngcí ,N
+懂得,dŏngde ,Vst
+冬季,dōngjì ,N
+動人,dòngrén ,Vs
+動身,dòngshēn ,Vi
+動手,dòngshŏu ,Vi
+動作,dòngzuò ,N
+鬥爭,dòuzhēng ,Vi
+毒,dú ,N / Vs
+度,dù ,V
+賭,dŭ ,V
+斷,duàn ,Vp
+端,duān ,V
+鍛鍊,duànliàn ,V
+度過/渡過,dùguò ,V
+隊,duì ,M
+堆,duī ,V
+對岸,duìàn ,N
+對策,duìcè ,N
+對待,duìdài ,V
+對付,duìfù ,V
+對抗,duìkàng ,V
+對立,duìlì ,Vs
+對於,duìyú ,Prep
+隊員,duìyuán ,N
+獨立,dúlì ,Vs
+頓,dùn ,M
+噸,dùn ,M
+蹲,dūn ,Vi
+躲,duŏ,Vi
+奪,duó ,V
+多半/多半兒,duōbàn/duōbànr,Det
+多多,duōduō ,Adv
+多少,duōshăo ,Adv
+多數,duōshù ,Det
+多謝,duōxiè ,Vst
+獨自,dúzì ,Adv
+鵝,é,N
+惡劣,èliè,Vs
+而已,éryĭ,Ptc
+罰,fá ,V
+發,fā ,Vp
+發動,fādòng ,V
+發抖,fādŏu ,Vi
+反,făn ,V / Vst
+番,fān ,M
+翻,fān ,V
+犯錯,fàncuò ,V-sep
+反對,fănduì ,Vst
+犯法,fànfă ,V-sep
+反覆,fănfù ,Adv
+防,fáng ,V
+方,fāng ,Vs-attr
+方案,fāngàn ,N
+放大,fàngdà ,V
+放棄,fàngqì ,V
+防守,fángshŏu ,V
+放手,fàngshŏu ,Vi
+放鬆,fàngsōng ,Vs
+放學,fàngxué ,Vp-sep
+防止,fángzhĭ ,V
+返回,fănhuí ,V
+反抗,fănkàng ,V
+繁忙,fánmáng ,Vs
+反面,fănmiàn ,N
+煩惱,fánnăo ,N
+犯人,fànrén ,N
+繁榮,fánróng ,Vs
+反問,fănwèn ,V
+反映,fănyìng ,V
+反應,fănyìng ,Vi
+反正,fănzhèng ,Adv
+繁殖,fánzhí ,V
+犯罪,fànzuì ,V-sep
+發起,fāqĭ ,Vp
+發射,fāshè ,V
+髮型,făxíng ,N
+發行,fāxíng ,V
+發言,fāyán ,V-sep
+發炎,fāyán ,Vp
+發揚,fāyáng ,V
+發音,fāyīn ,Vi / N
+法院,făyuàn ,N
+發展,fāzhăn ,V / N
+法子,fázi ,N
+肥,féi ,Vs
+肺,fèi ,N
+費,fèi ,Vst
+非法,fēifă ,Vs-attr
+廢話,fèihuà ,N
+肥胖,féipàng ,Vs
+廢氣,fèiqì ,N
+廢水,fèishuĭ,N
+廢物,fèiwù ,N
+份/份兒,fèn/fènr,N
+粉筆,fěnbĭ ,N
+分別,fēnbié ,Adv / N /V
+分布/分佈,fēnbù ,Vs
+奮鬥,fèndòu ,Vi
+紛紛,fēnfēn ,Adv
+吩咐,fēnfù ,V
+逢,féng ,Vst
+縫,féng ,V
+封,fēng ,V
+瘋,fēng ,Vp
+諷刺,fèngcì ,V
+封建,fēngjiàn ,Vs-attr
+瘋狂,fēngkuáng ,Vs
+蜂蜜,fēngmì ,N
+分工,fēngōng ,Vi
+風氣,fēngqì ,N
+風趣,fēngqù ,Vs
+風險,fēngxiăn ,N
+瘋子,fēngzi ,N
+粉紅,fěnhóng ,Vs-attr
+分明,fēnmíng ,Vs-pred / Adv
+憤怒,fènnù ,Vs
+分配,fēnpèi ,V
+分散,fēnsàn ,Vs
+分手,fēnshŏu ,Vp
+分數,fēnshù ,N
+分析,fēnxī ,N / V
+分享,fēnxiăng ,V
+否定,fŏudìng ,V
+否認,fŏurèn ,V
+幅,fú,M
+扶,fú ,V
+服,fú ,V / Vst
+浮,fú ,Vi
+付,fù ,M
+赴,fù ,V
+副,fù ,M
+富,fù ,Vs-attr
+輔導,fŭdăo ,V
+符號,fúhào ,N
+附加,fùjiā ,Vpt
+婦女,fùnǚ ,N
+夫妻,fūqī ,N
+夫人,fūrén ,N
+富裕,fùyù ,Vs
+複雜,fùzá ,Vs
+複製,fùzhì ,V
+該,gāi ,Det
+蓋(子),gài(zi),N
+改革,găigé ,V
+改造,găizào ,V
+改正,găizhèng ,V
+幹,gàn ,V
+趕,găn ,Vs
+肝,gān ,N
+乾杯,gānbēi ,Vi
+幹部,gànbù ,N
+乾脆,gāncuì ,Vs
+感到,găndào ,Vpt
+感恩,gănēn ,Vs
+鋼,gāng ,N
+鋼筆,gāngbĭ,N
+港幣,găngbì ,N
+港口/港,găngkŏu/găng,N
+感激,gănjī ,Vst
+趕緊,gănjĭn ,Adv
+幹嘛,gànma,Adv / Vi
+感情,gănqíng ,N
+感染,gănrăn ,Vpt
+幹什麼,gànshénme ,nan
+感受,gănshòu ,N / Vst
+告,gào ,V
+高潮,gāocháo ,N
+告辭,gàocí ,Vi
+高大,gāodà ,Vs
+高度,gāodù ,N / Vs-attr
+高峰,gāofēng ,N
+高貴,gāoguì ,Vs
+高明,gāomíng ,Vs
+高手,gāoshŏu ,N
+高原,gāoyuán ,N
+隔,gé ,Vst / Prep
+各,gè ,Adv
+割,gē ,V
+擱,gē ,V
+個別,gèbié  ,Vs-attr
+歌唱,gēchàng ,Vi
+各行各業,gèhánggèyè ,N
+歌劇,gējù ,N
+革命,gémìng ,N
+根本,gēnběn ,Adv / N
+根據,gēnjù ,N
+歌手,gēshŏu,N
+個性,gèxìng ,N
+各自,gèzì ,N
+供,gōng ,V
+公布/公佈,gōngbù ,V
+工程,gōngchéng ,N
+工夫,gōngfu ,N
+公公,gōnggōng,N
+工會,gōnghuì ,N
+公開,gōngkāi ,Vs
+公立,gōnglì ,Vs-attr
+公平,gōngpíng ,Vs
+工錢,gōngqián ,N
+公式,gōngshì ,N
+共同,gòngtóng ,Adv
+供應,gōngyìng ,V
+公用,gōngyòng ,Vs-attr
+公元,gōngyuán ,N
+工資,gōngzī ,N
+構成,gòuchéng ,V
+構造,gòuzào ,N
+鼓,gŭ ,N
+掛號信,guàhàoxìn ,N
+怪,guài ,Adv
+怪不得,guàibùde ,Adv
+慣,guàn ,Vp / V
+關,guān ,M
+罐(子),guàn(zi) ,N
+管道,guăndào ,N
+官方,guānfāng ,N
+廣,guăng ,Vs
+光,guāng ,Adv / Vp
+廣大,guăngdà ,Vs
+廣泛,guăngfàn ,Vs
+廣告,guănggào ,Vi
+廣闊,guăngkuò ,Vs
+光亮,guāngliàng ,Vs
+光臨,guānglín ,V
+光明,guāngmíng ,Vs
+光榮,guāngróng ,Vs
+光是,guāngshì ,Adv
+觀光,guānguāng ,Vi / N
+光線,guāngxiàn ,N
+關鍵,guānjiàn ,N
+冠軍,guànjūn ,N
+慣例,guànlì ,N
+關上,guānshàng ,V
+罐頭,guàntou ,N
+關於,guānyú ,Prep
+官員,guānyuán ,N
+管制,guănzhì ,V
+瓜子,guāzĭ,N
+孤單,gūdān ,Vs
+古典,gŭdiăn ,Vs
+固定,gùdìng ,Vs
+跪,guì ,Vi
+規定,guīdìng ,N / V
+規畫/規劃,guīhuà ,N / V
+規律,guīlǜ ,N
+櫃臺/櫃台/櫃檯,guìtái ,N
+規則,guīzé ,N / Vs
+貴族,guìzú ,N
+估計,gūjì ,V
+鼓勵,gŭlì ,N / V
+滾,gŭn ,Vi
+裹,guŏ,V
+過,guò ,Adv
+鍋(子),guō(zi),N
+過程,guòchéng ,N
+過度,guòdù ,Vs
+過渡,guòdù ,Vi
+國會,guóhuì ,N
+國籍,guójí ,N
+國際,guójì ,N
+國立,guòjié ,V-sep
+過節,guólì ,Vs-attr
+過濾,guòlǜ,V
+過敏,guòmĭn ,Vs
+國旗,guóqí ,N
+過期,guòqí ,Vp
+果然,guŏrán ,Adv
+過世,guòshì ,Vp
+國中,guózhōng ,N
+骨頭/骨,gútou/gŭ,N
+顧問,gùwèn ,N
+鼓舞,gŭwŭ ,V
+故鄉,gùxiāng ,N
+姑丈,gūzhàng,N
+鼓掌,gŭzhăng ,Vi
+還不如,háibùrú ,Conj
+害處,hàichù ,N
+海關,hăiguān  ,N
+海軍,hăijūn  ,N
+海外,hăiwài  ,N
+海峽,hăixiá  ,N
+還有,háiyŏu  ,Conj
+含,hán ,V / Vst
+喊,hăn ,V
+行業,hángyè ,N
+寒冷,hánlěng  ,Vs
+含量,hánliàng  ,N
+耗,hào ,Vst
+好,hăo ,Conj
+好客,hàokè ,Vs
+好奇,hàoqí ,Vs
+毫無,háowú ,Vst
+好在,hăozài ,Adv
+號召,hàozhào ,V
+合,hé ,Vi / Vs
+何必,hébì ,Adv
+合不來,hébùlái ,Vs
+合成,héchéng ,Vst
+合得來,hédelái ,Vs
+合法,héfă ,Vs
+合格,hégé ,Vp
+和好,héhăo ,Vp
+合乎,héhū ,Vst
+嘿,hēi ,Ptc
+黑暗,hēiàn ,Vs
+黑夜,hēiyè ,N
+何況,hékuàng ,Conj
+合理,hélĭ ,Vs
+河流,héliú ,N
+恨,hèn ,N
+橫,héng ,Vs-attr
+痕跡,hénjī ,N
+和平,hépíng ,Vs
+和氣,héqì ,Vs
+合算,hésuàn ,Vs
+合約,héyuē ,N
+猴(子),hóu(zi) ,N
+後代,hòudài ,N
+後方,hòufāng ,N
+後果,hòuguŏ,N
+後悔,hòuhuĭ ,Vs
+喉嚨/喉,hóulóng/hóu ,N
+後頭,hòutou ,N
+後退,hòutuì ,Vi
+後院,hòuyuàn ,N
+戶,hù ,M
+呼,hū ,V
+鬍(子),hú(zi) ,N
+划,huá ,V
+滑,huá ,Vp / Vs
+化,huà ,Vst / Vp
+花草,huācăo ,N
+花費,huāfèi ,N / V
+壞蛋,huàidàn ,N
+懷念,huáiniàn ,Vst
+懷疑,huáiyí,Vst
+懷孕,huáiyùn ,Vi
+畫面,huàmiàn ,N
+慌,huāng ,Vs
+皇帝,huángdì ,N
+黃豆,huángdòu ,N
+黃昏,huánghūn ,N
+緩和,huănhé ,V
+歡呼,huānhū ,Vi
+歡樂,huānlè ,Vs
+緩慢,huănmàn ,Vs
+歡喜,huānxĭ ,Vs
+幻想,huànxiăng ,N / Vi
+花盆,huāpén ,N
+花瓶,huāpíng ,N
+華僑,huáqiáo ,N
+華人,huárén ,N
+花色,huāsè ,N
+花生,huāshēng ,N
+化學,huàxué ,N
+化妝,huàzhuāng ,Vi
+化裝,huàzhuāng ,Vi
+蝴蝶,húdié ,N
+互動,hùdòng,N
+灰,huī ,Vs-attr / N
+揮,huī ,V
+回電,huídiàn ,V-sep
+回教/伊斯蘭教,Huíjiào /Yīsīlánjiào,N
+匯款,huìkuăn ,V-sep
+灰色,huīsè ,N
+回收,huíshōu ,V
+回頭,huítóu ,V-sep
+灰心,huīxīn ,Vs
+回憶,huíyì ,Vst / N
+會員,huìyuán ,N
+忽略,hūlüè ,Vst
+混,hùn ,V
+昏倒,hūndăo ,Vp
+混合,hùnhé ,V
+昏迷,hūnmí ,Vp
+獲,huò ,Vst
+禍,huò ,N
+火柴,huŏchái ,N
+獲得,huòdé ,Vpt
+或多或少,huòduōhuòshăo ,Adv
+活該,huógāi ,Vs
+活力,huólì ,N
+活潑,huópō ,Vs
+貨物,huòwù ,N
+活躍,huóyuè ,Vs
+火災,huŏzāi ,N
+忽視,hūshì ,Vst
+戶外,hùwài ,N
+呼吸,hūxī ,Vi
+互助,hùzhù ,Vi
+級,jí ,M
+集,jí ,M / V
+夾,jiá ,V
+嫁,jià ,V
+甲,jiă ,N/M
+家電,jiādiàn ,N
+加工,jiāgōng ,V-sep
+建,jiàn ,V
+箭,jiàn ,N
+揀,jiăn ,V
+撿,jiăn ,V
+尖,jiān ,Vs
+兼,jiān ,V
+煎,jiān ,V
+剪刀,jiăndāo ,N
+堅定,jiāndìng ,Vs
+降,jiàng ,Vp
+江,jiāng ,N
+將,jiāng ,Adv
+降價,jiàngjià ,Vp-sep
+獎金,jiăngjīn ,N
+獎品,jiăngpĭn ,N
+建國,jiànguó ,Vi
+將要,jiāngyào ,Adv
+漸漸/漸,jiànjiàn ,Adv
+間接,jiànjiē ,Vs-attr
+堅決,jiānjué ,Vs
+鍵盤,jiànpán ,N
+健全,jiànquán ,Vs
+尖銳,jiānruì ,Vs
+監視,jiānshì ,V
+檢驗,jiănyàn ,V
+監獄,jiānyù ,N
+建築,jiànzhú ,N / V
+較,jiào ,Prep
+角,jiăo ,N
+繳,jiăo ,V
+澆,jiāo ,V
+腳步,jiăobù ,N
+交代,jiāodài ,V
+叫喊,jiàohăn ,V
+交換,jiāohuàn ,V
+教會,jiàohuì ,N
+交際,jiāojì ,Vi
+角落,jiăoluò ,N
+教授,jiàoshòu ,V
+郊外,jiāowài ,N
+交往,jiāowăng ,Vi
+教學,jiàoxué ,Vi
+教訓,jiàoxùn ,V
+交易,jiāoyì ,N / Vi
+假期,jiàqí ,N
+加上,jiāshàng ,Conj
+家事,jiāshì ,N
+駕駛/駕,jiàshĭ/jià,N / V
+加速,jiāsù ,V
+加以,jiāyĭ,Adv
+價值,jiàzhí ,Vst
+基本上,jīběnshàng  ,Adv
+疾病,jíbìng ,N
+嫉妒/忌妒,jídù/jìdù ,Vst
+結,jié ,N
+屆,jiè ,M
+解,jiě ,V
+接,jiē ,V
+解除,jiěchú ,V
+解答,jiědá ,V
+接待,jiēdài ,V
+接到,jiēdào ,Vpt
+街道,jiēdào ,N
+階段,jiēduàn ,N
+結構,jiégòu ,N
+結果,jiéguŏ ,N / Vp-sep
+結合,jiéhé ,Vpt
+接見,jiējiàn ,V
+接近,jiējìn ,V / Vs
+結論,jiélùn ,N
+節慶,jiéqìng ,N
+節省,jiéshěng ,Vst
+結算,jiésuàn ,Vi
+街頭,jiētóu ,N
+接下來,jiēxiàlái,Adv
+界線,jièxiàn ,N
+節約,jiéyuē ,Vst
+結帳,jiézhàng ,Vi
+截止,jiézhĭ ,Vp
+戒指,jièzhĭ ,N
+及格,jígé  ,Vp
+機構,jīgòu  ,N
+機關,jīguān  ,N
+集合,jíhé ,Vi
+幾乎,jīhū  ,Adv
+即將,jíjiāng  ,Adv
+計較,jìjiào  ,Vs
+基金,jījīn  ,N
+急忙,jímáng  ,Adv
+寂寞,jímò  ,Vs
+近,jìn,Vst
+浸,jìn ,V
+金額,jīné ,N
+靜,jìng ,Vs
+竟,jìng ,Adv
+鏡(子),jìng(zi),N
+敬愛,jìngài ,Vst
+精彩/精采,jīngcăi,Vs
+警告,jĭnggào  ,N / V
+淨化,jìnghuà ,Vpt
+經濟,jīngjì  ,N
+敬酒,jìngjiŭ ,V-sep
+京劇,jīngjù ,N
+敬禮,jìnglĭ,V-sep
+精力,jīnglì ,N
+經歷,jīnglì ,N / Vst
+竟然,jìngrán ,Adv
+驚人,jīngrén  ,Vs
+景色,jĭngsè ,N
+儘管,jĭnguăn ,Adv
+精細,jīngxì ,Vs
+經營,jīngyíng ,V
+競爭,jìngzhēng ,Vi
+今後,jīnhòu  ,N
+緊急,jĭnjí ,Vs
+進口,jìnkŏu  ,V
+近來,jìnlái  ,Adv
+盡力,jìnlì ,Vs
+盡量,jìnliàng,Adv
+儘量,jĭnliàng  ,Adv
+金錢,jīnqián  ,N
+金融,jīnróng ,N
+進入,jìnrù  ,V
+近視,jìnshì  ,Vs
+金屬,jīnshŭ ,N
+禁止,jìnzhĭ  ,V
+機票,jīpiào  ,N
+極其,jíqí  ,Adv
+既然,jìrán  ,Conj
+肌肉,jīròu  ,N
+即使,jíshĭ ,Conj
+技術,jìshù  ,N
+計算,jìsuàn  ,V
+酒會,jiŭhuì ,N
+救火,jiùhuŏ ,Vi
+究竟,jiùjìng ,Adv
+就是,jiùshì ,Adv
+就是說,jiùshìshuō ,Conj
+就業,jiùyè ,Vi
+糾正,jiūzhèng ,V
+機械,jīxiè  ,N
+記性,jìxìng ,N
+記憶,jìyì ,Vi
+集郵,jíyóu  ,Vi
+記載,jìzài ,V
+急診,jízhěn ,Vi
+集中,jízhōng  ,V / Vs
+記住,jìzhù ,Vpt
+局,jú ,M
+具,jù ,M / Vst
+卷,juăn ,M
+捲,juăn ,V
+捐,juān ,V
+捐款,juānkuăn ,N / V-sep
+具備,jùbèi ,Vst
+聚餐,jùcān ,V-sep
+劇場,jùchăng ,N
+巨大/巨,jùdà/jù,Vs
+決/絕,jué,Adv
+絕不,juébù ,Adv
+絕大部分,juédàbùfèn ,Det
+絕對,juéduì ,Vs-attr
+覺悟,juéwù ,Vp
+決心,juéxīn ,N / Vp
+鞠躬,júgōng ,Vi
+聚集,jùjí ,Vi
+俱樂部,jùlèbù ,N
+距離,jùlí ,Prep
+舉例,jŭlì ,V-sep
+劇烈,jùliè ,Vs
+居民,jūmín ,N
+軍,jūn ,N
+軍事,jūnshì ,N
+居然,jūrán ,Adv
+據說,jùshuō ,Conj
+具體,jùtĭ,Vs
+劇院,jùyuàn ,N
+卡,kă ,M / Vi
+開,kāi ,Vp
+開除,kāichú ,V
+開刀,kāidāo ,V-sep
+開動,kāidòng ,Vi
+開發,kāifā ,V
+開戶,kāihù ,V-sep
+開課,kāikè ,V-sep
+開明,kāimíng ,Vs
+開設,kāishè ,V
+開拓,kāituò ,V
+開演,kāiyăn ,Vp
+看,kàn ,Vst
+砍,kăn ,V
+看得起,kàndeqĭ,Vst
+抗議,kàngyì ,V
+看家,kānjiā ,Vi
+看看(˙ㄎㄢ),kànkan,nan
+看來,kànlái ,Adv
+看樣子,kànyàngzi ,Adv
+靠,kào,Prep
+考察,kăochá ,V
+靠近,kàojìn ,V
+考卷,kăojuàn ,N
+考慮,kăolǜ,V
+考取,kăoqŭ ,Vpt
+卡通,kătōng ,N
+客房,kèfáng ,N
+客觀,kèguān ,Vs
+客戶,kèhù ,N
+科目,kēmù ,N
+可是,kěshì ,Adv
+課外,kèwài ,Vs-attr
+可喜,kěxĭ,Vs
+可笑,kěxiào ,Vs
+空,kōng ,Adv / N
+空/空兒,kòng/kòngr,N
+恐怖,kŏngbù,Vs
+空前,kōngqián ,Vs-attr
+控制,kòngzhì  ,V
+空中,kōngzhōng ,N
+扣,kòu ,V
+口才,kŏucái,N
+口號,kŏuhào,N
+口紅,kŏuhóng,N
+口氣,kŏuqì  ,N
+口試,kŏushì  ,N / Vi
+口水,kŏushuĭ ,N
+口音,kŏuyīn  ,N
+口語,kŏuyŭ  ,N
+跨,kuà,V
+誇,kuā ,V
+會計,kuàijì ,N
+快速,kuàisù,Vs
+誇獎,kuājiăng ,V
+寬度,kuāndù ,N
+款式,kuănshì ,N
+喇叭,lăbā,N
+來,lái ,N
+來回,láihuí  ,V
+來臨,láilín  ,Vp
+來往,láiwăng  ,Vi
+來信,láixìn  ,N
+來源,láiyuán  ,N
+來自,láizì  ,Vpt
+辣椒,làjiāo ,N
+爛,làn ,Vs
+懶,lăn ,Vs
+懶得,lănde ,Vaux
+狼,láng ,N
+浪,làng ,N
+浪費,làngfèi ,Vst
+濫用,lànyòng ,V
+牢,láo ,Vs
+老,lăo ,Adv
+撈,lāo ,V
+老百姓,lăobăixìng ,N
+老大,lăodà ,N
+嘮叨,láodāo,Vi
+勞動,láodòng ,V
+勞工,láogōng ,N
+老家,lăojiā ,N
+勞力,láolì ,N
+老年,lăonián ,N
+牢騷,láosāo ,N
+老實說,lăoshíshuō ,nan
+蠟燭,làzhú  ,N
+類似,lèisì ,Vs
+類型,lèixíng ,N
+冷靜,lěngjìng ,Vs
+冷門,lěngmén ,Vs
+冷飲,lěngyĭn ,N
+樂意,lèyì ,Vs
+理,lĭ,V / Vst
+禮,lĭ,N
+立,lì ,V
+利,lì ,Vs
+粒,lì ,M
+梨(子),lí(zi),N
+連,lián ,Adv
+量,liáng ,V
+亮,liàng ,V
+倆,liăng ,N
+諒解,liàngjiě ,Vst
+糧食,liángshí ,N
+聯合,liánhé ,V
+聯合國,liánhéguó ,N
+連接,liánjiē ,Vst
+連忙,liánmáng ,Adv
+連續,liánxù ,Vs-attr
+了,liăo ,Vst
+立場,lìchăng ,N
+列,liè ,M
+裂,liè ,Vp
+立即,lìjí ,Adv
+淋,lín ,V
+臨,lín ,Vst
+凌晨,língchén ,N
+領帶,lĭngdài,N
+領導,lĭngdăo ,N
+靈活,línghuó ,Vs
+零件,língjiàn ,N
+零售,língshòu ,V
+領土,lĭngtŭ ,N
+零下,língxià ,Vs-attr
+領先,lĭngxiān ,Vpt
+領袖,lĭngxiù ,N
+臨時,línshí ,N
+禮品,lĭpĭn,N
+力氣,lìqì,N
+利潤,lìrùn ,N
+裡頭/裏頭,lĭtou,N
+溜,liū ,Vi
+溜冰,liūbīng ,V-sep
+流動,liúdòng ,Vi
+流利,liúlì ,Vs
+留念,liúniàn ,Vs
+例外,lìwài ,Vs
+利息,lìxí ,N
+理由,lĭyóu,N
+嘍,lóu ,Ptc
+摟,lŏu ,V
+露,lù ,V
+路燈,lùdēng  ,N
+綠豆,lǜdòu ,N
+略,lüè ,Vs
+陸軍,lùjūn  ,N
+論,lùn ,V / Prep
+輪(子),lún(zi) ,N
+輪船,lúnchuán ,N
+輪流,lúnliú ,Adv
+論文,lùnwén ,N
+落,luò ,Vi
+落後,luòhòu  ,Vpt
+落實,luòshí  ,V
+落伍,luòwŭ  ,Vs
+路線,lùxiàn  ,N
+旅行社,lǚxíngshè ,N
+陸續,lùxù  ,Adv
+錄用,lùyòng  ,V
+麻,má ,Vs
+馬虎(ㄏㄨ),măhū,Vs
+埋,mái ,V
+買單,măidān ,V-sep
+買賣,măimài ,V
+賣座,màizuò ,Vs
+滿,măn,Adv
+忙碌,mánglù ,Vs
+盲目,mángmù ,Vs
+漫畫,mànhuà ,N
+冒,mào ,V
+矛盾,máodùn ,Vs
+麻雀,máquè ,N
+煤,méi ,N
+美觀,měiguān ,Vs
+梅花,méihuā ,N
+魅力,mèilì ,N
+美妙,měimiào ,Vs
+美容院,měiróngyuàn ,N
+美食,měishí,N
+媒體,méitĭ,N
+猛,měng ,Vs
+夢到,mèngdào ,Vpt
+夢想,mèngxiăng ,N / V
+悶熱,mēnrè ,Vs
+門診,ménzhěn ,Vi
+迷,mí ,Vst
+密,mì ,Vs
+棉,mián ,N
+棉被,miánbèi ,N
+免得,miănde ,Vaux
+面對,miànduì ,V
+麵粉,miànfěn ,N
+棉花,miánhuā,N
+面臨,miànlín ,Vst
+面貌,miànmào ,N
+勉強,miănqiăng,Vs
+面談,miàntán ,Vi
+面子,miànzi ,N
+妙,miào ,Vs
+滅亡,mièwáng ,Vp
+蜜蜂/蜂,mìfēng/fēng,N
+迷糊,míhú,Vs
+名,míng ,Vst
+命,mìng ,V
+明白,míngbái ,Vs
+名稱,míngchēng ,N
+名單,míngdān ,N
+明亮,míngliàng ,Vs
+命令,mìnglìng ,N / V
+明明,míngmíng ,Adv
+名牌,míngpái ,N
+名片,míngpiàn ,N
+明確,míngquè ,Vs
+命運,mìngyùn ,N
+民間,mínjiān ,N
+民謠,mínyáo ,N
+民眾,mínzhòng ,N
+民主,mínzhŭ ,N / Vs
+迷失,míshī ,Vp
+秘書/祕書,mìshū ,N
+迷信,míxìn ,N / Vs
+抹,mŏ,V
+磨,mó ,V
+末,mò ,N
+模仿,mófăng ,V
+模糊,móhú ,Vs
+模型,móxíng ,N
+模樣,móyàng ,N
+目標,mùbiāo ,N
+目的地,mùdìdì ,N
+目錄,mùlù ,N
+奶粉,năifěn ,N
+耐心,nàixīn ,Adv
+耐用,nàiyòng ,Vs
+難道,nándào ,Adv
+難得,nándé ,Vs
+難受,nánshòu ,Vs
+男性,nánxìng,N
+難以,nányĭ,Adv
+鬧,nào ,V
+腦袋,năodài,N
+腦筋,năojīn ,N
+鬧區,nàoqū ,N
+哪怕,năpà ,Conj
+內部,nèibù ,N
+內地,nèidì,N
+內行,nèiháng ,Vs
+內科,nèikē ,N
+能幹,nénggàn ,Vs
+能源,néngyuán ,N
+泥,ní ,N
+膩,nì ,Vs
+黏/粘,nián ,V / Vs
+尿,niào ,N / Vi
+捏,niē ,V
+寧可,níngkě ,Vaux
+寧願,níngyuàn ,Vaux
+泥土,nítŭ ,N
+鈕扣,niŭkòu ,N
+濃,nóng ,Vs
+農場,nóngchăng ,N
+農產品,nóngchănpĭn  ,N
+農村,nóngcūn  ,N
+弄錯,nòngcuò ,Vp
+濃厚,nónghòu  ,Vs
+農民/農夫,nóngmín/nóngfū ,N
+農藥,nóngyào  ,N
+暖,nuăn,Vs / V
+暖氣,nuănqì  ,N
+女性,nǚxìng ,N
+偶而/偶爾,ŏuér,Adv
+偶然,ŏurán ,Vs
+排,pái ,M / V
+派,pài ,V
+排斥,páichì  ,V
+排列,páiliè ,V
+排球,páiqiú  ,N
+攀,pān ,V
+判斷,pànduàn ,V
+炮,pào ,N
+砲,pào ,N
+賠,péi ,V
+賠償,péicháng ,V
+佩服,pèifú ,Vst
+陪同,péitóng  ,V
+盆,pén ,M
+噴,pēn ,V
+捧,pěng ,V
+碰見,pèngjiàn ,Vpt
+膨脹,péngzhàng ,Vp
+皮,pí ,Vs
+匹,pī ,M
+批,pī ,M / V
+披,pī ,V
+騙,piàn ,V
+偏/偏偏,piān/piānpiān,Adv
+片面,piànmiàn ,Vs-attr
+偏食,piānshí ,Vs
+偏向,piānxiàng ,Vst
+片子,piànzi ,N
+飄,piāo ,Vi
+屁股,pìgǔ,N
+疲倦,píjuàn ,Vs
+疲勞,píláo ,Vs
+品德,pĭndé ,N
+憑,píng ,Prep
+平常,píngcháng ,Vs
+平衡,pínghéng ,Vst
+平靜,píngjìng ,Vs
+平均,píngjūn ,Vs
+乒乓球/桌球,pīngpāngqiú /zhuōqiú,N
+拼命,pīnmìng ,Vs
+聘請,pìnqĭng ,V
+貧窮/貧,pínqióng/pín,Vs
+批判,pīpàn ,V
+脾氣,píqì,N
+頗,pŏ,Adv
+破爛,pòlàn ,Vs
+破裂,pòliè ,Vp
+婆婆,pópo,N
+迫切,pòqiè ,Vs
+撲,pū ,V
+鋪,pū ,V
+瀑布,pùbù ,N
+普及,pŭjí ,Vs
+撲滅,pūmiè ,V
+普通,pŭtōng ,Vs
+普通話,pŭtōnghuà ,N
+期,qí,N
+起,qĭ,M / V
+其,qí ,N
+棋,qí ,N
+齊,qí ,Vs
+旗(子),qí(zi) ,N
+妻/妻子,qī/qīzĭ,N
+欠,qiàn ,V
+牽,qiān ,V
+遷,qiān ,V
+簽,qiān ,V
+簽訂,qiāndìng ,V
+前方,qiánfāng ,N
+強,qiáng ,Vs
+槍,qiāng ,N
+牆/牆壁,qiáng/qiángbì ,N
+強大,qiángdà ,Vs
+強度,qiángdù ,N
+搶救,qiăngjiù ,V
+強烈,qiángliè ,Vs
+強迫,qiăngpò ,V
+強人,qiángrén ,N
+前進,qiánjìn ,V
+前頭,qiántou ,N
+前途,qiántú ,N
+千萬,qiānwàn ,Adv
+前往,qiánwăng ,V
+歉意,qiànyì ,N
+前院,qiányuàn ,N
+簽約,qiānyuē ,V-sep
+簽字,qiānzì ,V-sep
+巧,qiăo,Vs
+瞧,qiáo ,V
+敲,qiāo ,V
+巧妙,qiăomiào ,Vs
+悄悄/悄,qiăoqiăo/qiăo,Adv
+器材,qìcái ,N
+起初,qĭchū ,Adv
+期待,qídài,Vst
+切,qiē ,V
+氣憤,qìfèn ,Vs
+氣氛,qìfēn ,N
+器官,qìguān ,N
+氣候,qìhòu ,N
+起火,qĭhuŏ,Vp
+親愛,qīnài ,Vs-attr
+青,qīng ,Vs
+清,qīng ,V
+清晨,qīngchén ,N
+清除,qīngchú ,V
+清淡,qīngdàn ,Vs
+輕傷,qīngshāng  ,N
+輕視,qīngshì ,Vst
+情書,qíngshū  ,N
+清晰,qīngxī  ,Vs
+傾向,qīngxiàng ,Vst
+清醒,qīngxĭng  ,Vs
+情緒,qíngxù ,N
+侵害,qīnhài ,V
+親口,qīnkŏu ,Adv
+勤勞,qínláo ,Vs
+親戚,qīnqī  ,N
+親人,qīnrén ,N
+侵入,qīnrù ,V
+寢室,qĭnshì ,N
+旗袍,qípáo ,N
+欺騙,qīpiàn ,V
+齊全,qíquán ,Vs
+歧視,qíshì ,Vst
+企圖,qìtú ,N / Vaux
+球隊,qiúduì ,N
+求婚,qiúhūn ,V-sep
+秋季,qiūjì ,N
+球鞋,qiúxié ,N
+期望,qíwàng ,Vst
+氣味,qìwèi ,N
+氣息,qìxí ,N
+期限,qíxiàn ,N
+氣象,qìxiàng ,N
+汽油,qìyóu ,N
+其餘,qíyú ,Det
+取,qŭ ,V
+娶,qŭ ,V
+勸,quàn ,V
+圈,quān ,M
+全家,quánjiā ,N
+權利,quánlì ,N
+全面,quánmiàn ,Adv / Vs-attr
+全體,quántĭ,N
+拳頭,quántou,N
+區別,qūbié ,N / V
+取得,qŭdé ,Vpt
+缺,quē ,Vst
+缺乏,quēfá ,Vst
+缺少,quēshăo ,Vst
+確實,quèshí ,Vs
+缺席,quēxí ,Vs
+群/羣(ㄑㄩㄣˊ),qún ,M
+群眾,qúnzhòng ,N
+取笑,qŭxiào ,V
+取消,qŭxiāo ,V
+區域,qūyù ,N
+曲折,qūzhé ,Vs
+染,răn ,V
+然而,ránér ,Conj
+讓步,ràngbù ,Vi
+燃料,ránliào ,N
+燃燒,ránshāo ,V
+繞,rào ,V
+惹,rě ,V / Vst
+熱愛,rèài ,Vst
+熱量,rèliàng ,N
+熱烈,rèliè ,Vs
+熱門,rèmén ,Vs
+任,rèn ,Vst
+忍不住,rěnbùzhù ,Vs
+人才,réncái ,N
+人格,réngé ,N
+人工,réngōng ,N
+人力,rénlì ,N
+人情味/人情味兒,rénqíngwèi/rénqíngwèir,N
+人權,rénquán ,N
+人生,rénshēng ,N
+人事,rénshì ,N
+忍受,rěnshòu ,Vst
+人體,réntĭ,N
+人心,rénxīn ,N
+忍心,rěnxīn ,Vs
+任性,rènxìng ,Vs
+人行道,rénxíngdào ,N
+人員,rényuán ,N
+熱情,rèqíng ,N / Vs
+熱心,rèxīn ,Vs
+日常,rìcháng ,Vs-attr
+日後,rìhòu ,N
+日用品,rìyòngpĭn ,N
+容,róng ,Vst / V
+融化,rónghuà ,Vp
+榮幸,róngxìng ,Vs
+如,rú ,Vst
+入,rù ,V
+軟,ruăn ,Vs
+如果說,rúguŏshuō,Conj
+如何,rúhé ,Adv / Vs
+如今,rújīn ,N
+入境,rùjìng,V
+如同,rútóng ,Vst
+入學,rùxué ,Vp
+塞,sāi,V
+塞車,sāichē ,Vs
+賽跑,sàipăo ,Vi
+散,sàn,V / Vp
+喪失,sàngshī ,Vpt
+三角形,sānjiăoxíng ,N
+掃,săo ,V
+艘,sāo ,M
+色彩,sècăi ,N
+色情,sèqíng ,N
+傻,shă ,Vs
+沙,shā ,N
+殺價,shājià ,V-sep
+沙漠,shāmò  ,N
+閃,shăn ,Vi / Vp
+山地,shāndì ,N
+上,shàng ,V
+傷,shāng ,N / Vs
+商標,shāngbiāo ,N
+商場,shāngchăng ,N
+上級,shàngjí ,N
+商量,shāngliáng,V
+傷腦筋,shāngnăojīn ,Vs
+上升,shàngshēng ,Vi
+上市,shàngshì ,Vp
+上述,shàngshù ,N
+上台/上臺,shàngtái ,V-sep
+上頭,shàngtou ,N
+上下,shàngxià ,N
+上游,shàngyóu ,N
+善於,shànyú ,Vst
+扇子,shànzi ,N
+稍,shāo ,Adv
+少年,shàonián ,N
+少女,shàonǚ ,N
+少數,shăoshù ,Det
+稍微,shāowéi ,Adv
+沙灘,shātān  ,N
+沙子,shāzi  ,N
+射,shè ,V
+捨不得,shěbùde,Vst
+捨得,shěde,Vst
+社交,shèjiāo ,N
+設立,shèlì ,V
+神,shén ,N
+伸,shēn ,V
+身材,shēncái ,N
+審查,shěnchá ,V
+身分,shēnfèn ,N
+身分證,shēnfènzhèng ,N
+勝,shèng ,Vp
+省,shěng ,Vs
+升,shēng ,Vp
+生,shēng ,Vs-attr
+繩(子),shéng(zi),N
+生詞,shēngcí,N
+生存,shēngcún ,Vs
+省得,shěngde ,Vaux
+升高,shēnggāo ,Vp
+升級,shēngjí ,Vp
+勝利,shènglì ,Vp
+生肖,shēngxiào ,N
+升學,shēngxué ,Vi
+生長,shēngzhăng ,Vs
+神話,shénhuà ,N
+神經,shénjīng ,N
+深刻,shēnkè ,Vs
+神秘/神祕,shénmì ,Vs
+神奇,shénqí ,Vs
+神氣,shénqì ,Vs
+深淺,shēnqiăn ,N
+申請,shēnqĭng ,V
+神聖,shénshèng ,Vs
+伸手,shēnshŏu,Vi
+神仙,shénxiān ,N
+深夜,shēnyè ,N
+慎重,shènzhòng ,Vs
+社區,shèqū,N
+舌頭/舌,shétou/shé,N
+社團,shètuán ,N
+攝影,shèyĭng ,Vi
+設置,shèzhì ,V
+使,shĭ,V
+世,shì ,N
+視,shì ,Prep
+詩,shī ,N
+失敗,shībài ,Vs
+時常,shícháng ,Adv
+適當,shìdàng ,Vs
+失掉,shīdiào ,Vpt
+是非,shìfēi ,N
+是否,shìfŏu ,Adv
+師父,shīfù,N
+師傅,shīfù ,N
+施工,shīgōng ,Vi
+時機,shíjī ,N
+世紀,shìjì ,N
+事件,shìjiàn ,N
+市立,shìlì ,Vs-attr
+勢力,shìlì ,N
+失眠,shīmián ,Vp
+市民,shìmín ,N
+師母,shīmŭ ,N
+食品,shípĭn ,N
+時期,shíqí ,N
+詩人,shīrén ,N
+時時,shíshí ,Adv
+實施,shíshī ,V
+事實上,shìshíshàng ,Adv
+失望,shīwàng ,Vs
+示威,shìwēi ,Vi
+事物,shìwù ,N
+實現,shíxiàn ,V
+事先,shìxiān ,Adv
+實驗,shíyàn ,N / Vi
+試驗,shìyàn ,V
+式樣,shìyàng ,N
+視野,shìyě ,N
+失業,shīyè ,Vp
+實用,shíyòng ,Vs
+適用,shìyòng ,Vst
+實在,shízài ,Adv
+始終,shĭzhōng ,Adv
+受,shòu ,Prep / Vst
+售,shòu ,V
+首,shŏu ,Det
+受不了,shòubùliăo  ,Vst
+受到,shòudào  ,Vpt
+手電筒,shŏudiàntŏng  ,N
+首都,shŏudū  ,N
+手段,shŏuduàn  ,N
+收費,shōufèi ,V-sep
+手工,shŏugōng  ,N
+收集,shōují ,V
+收據,shōujù ,N
+收看,shōukàn ,V
+壽命,shòumìng  ,N
+收入,shōurù ,N
+收拾,shōushí ,V
+手術,shŏushù  ,N
+首先,shŏuxiān  ,Adv
+束,shù ,M
+數,shù ,N
+屬,shŭ ,Vst
+鼠/老鼠,shŭ /lăoshŭ ,N
+耍,shuă ,V
+甩,shuăi ,V
+摔,shuāi ,V
+率領,shuàilĭng ,V
+衰退,shuāituì ,Vp
+雙胞胎,shuāngbāotāi ,N
+雙方,shuāngfāng ,N
+輸出,shūchū,V
+疏忽,shūhū ,Vp
+稅,shuì ,N
+水分/水份,shuĭfèn ,N
+說服,shuìfú ,V
+睡眠,shuìmián ,N
+水災,shuĭzāi ,N
+書籍,shūjí ,N
+熟練,shúliàn ,Vs
+數量,shùliàng ,N
+樹林,shùlín ,N
+數目,shùmù ,N
+順,shùn ,Prep / Vs
+順手,shùnshŏu ,Vs
+順序,shùnxù ,N
+說不定,shuōbùdìng ,Adv
+碩士,shuòshì ,N
+暑期,shŭqí ,N
+熟人,shúrén ,N
+輸入,shūrù ,V
+屬於,shŭyú ,Vst
+死,sĭ,Adv
+絲,sī ,N
+撕,sī ,V
+四處,sìchù ,Adv / N
+四方,sìfāng ,N
+四季,sìjì ,N
+私立,sīlì ,Vs-attr
+私人,sīrén ,N
+思索,sīsuŏ ,V
+死亡,sĭwáng ,Vp
+飼養,sìyăng ,V
+四周,sìzhōu ,N
+鬆,sōng ,Vs
+送行,sòngxíng ,Vi
+俗,sú ,Vs
+算起來,suànqĭlái,Adv
+算是,suànshì  ,Vst
+算帳,suànzhàng  ,V-sep
+俗話,súhuà  ,N
+俗話說,súhuàshuō ,nan
+隨,suí ,Vst
+碎,suì ,Vp
+隨手,suíshŏu,Adv
+歲數,suìshù,N
+隨意,suíyì  ,Vs
+隨著,suízhe ,Prep
+塑膠,sùjiāo ,N
+損失,sŭnshī ,N / Vpt
+縮,suō ,V
+縮短,suōduăn ,V
+縮水,suōshuĭ,Vp
+素食,sùshí ,N
+牠,tā,N
+踏,tà ,V
+塌,tā ,Vp
+太極拳,tàijíquán ,N
+太空,tàikōng ,N
+抬頭,táitóu ,V-sep
+彈,tán ,V
+探,tàn ,V
+趟,tàng ,M
+燙,tàng ,V / Vs
+湯圓,tāngyuán ,N
+談判,tánpàn ,Vi
+探親,tànqīn ,V-sep
+探討,tàntăo ,V
+攤位,tānwèi ,N
+毯子,tănzi ,N
+攤子,tānzi ,N
+套,tào,V
+逃,táo ,Vi
+討,tăo ,V
+掏,tāo ,V
+逃避,táobì ,V
+陶瓷,táocí ,N
+淘氣,táoqì ,Vs
+桃(子),táo(zi) ,N
+逃走,táozŏu ,Vp
+特別,tèbié ,Adv
+特點,tèdiăn ,N
+提,tí ,V
+天才,tiāncái ,N
+天空,tiānkōng ,N
+天然,tiānrán ,Vs
+天文,tiānwén ,N
+田野,tiányě ,N
+天真,tiānzhēn ,Vs
+天主教,tiānzhŭjiào,N
+調,tiáo ,V
+挑,tiāo ,V
+跳高,tiàogāo ,Vi
+挑選,tiāoxuăn ,V
+跳遠,tiàoyuăn ,Vi
+條約,tiáoyuē ,N
+調整,tiáozhěng ,V
+貼心,tiēxīn ,Vs
+挺,tĭng ,V / Vs
+停止,tíngzhĭ ,Vpt
+提起,tíqĭ,V
+提前,tíqián ,Vp
+體溫,tĭwēn ,N
+提醒,tíxĭng ,V
+體驗,tĭyàn ,V
+提早,tízăo ,Vp
+通,tōng,M / Vst
+同,tóng ,Adv / Vs
+銅,tóng ,N
+桶,tŏng ,M
+同胞,tóngbāo  ,N
+通常,tōngcháng  ,Adv
+通過,tōngguò ,V
+統計,tŏngjì  ,V
+痛快,tòngkuài,Vs
+通信,tōngxìn  ,V-sep
+通訊,tōngxùn  ,N
+統一,tŏngyī  ,Vs
+同志,tóngzhì  ,N
+統治,tŏngzhì  ,V
+頭,tóu,M
+透,tòu ,Vs
+偷/偷偷,tōu/tōutōu,Adv
+透過,tòuguò ,Prep
+頭腦,tóunăo ,N
+投票,tóupiào ,V-sep
+投入,tóurù  ,V
+投降,tóuxiáng  ,Vi
+投資,tóuzī  ,N
+吐,tŭ ,V
+禿,tū ,Vs
+團,tuán ,M
+團結,tuánjié ,Vs
+突出,túchū ,Vs
+圖畫,túhuà ,N
+退,tuì ,Vpt
+退出,tuìchū ,Vpt
+推動,tuīdòng ,V
+推翻,tuīfān ,V
+推廣,tuīguăng ,V
+退回,tuìhuí ,Vpt
+途徑,tújìng ,N
+吞,tūn ,V
+拖,tuō ,V
+妥當,tuŏdàng,Vs
+托兒所,tuōérsuŏ ,N
+脫離,tuōlí ,V
+妥善,tuŏshàn ,Vs
+妥協,tuŏxié ,Vi
+突破,túpò  ,N / V
+圖書,túshū  ,N
+圖章,túzhāng  ,N
+挖,wā ,V
+歪,wāi ,Vs
+外表,wàibiăo,N
+外部,wàibù ,N
+外出,wàichū ,Vi
+外地,wàidì ,N
+外觀,wàiguān ,N
+外行,wàiháng ,Vs
+外匯,wàihuì ,N
+外交,wàijiāo ,N
+外界,wàijiè ,N
+外科,wàikē ,N
+彎,wān ,Vs
+晚輩,wănbèi ,N
+完畢,wánbì ,Vp
+望,wàng ,V
+往,wăng ,V
+完美,wánměi,Vs
+完善,wánshàn ,Vs
+玩笑,wánxiào ,N
+彎腰,wānyāo ,V-sep
+完整,wánzhěng ,Vs
+瓦斯,wăsī ,N
+圍,wéi ,V
+未,wèi ,Adv
+尾巴/尾,wěibā/wěi,N
+違反,wéifăn ,Vst
+為何,wèihé ,Adv
+維護,wéihù ,V
+未婚,wèihūn ,Vs
+危機,wéijī ,N
+味精,wèijīng ,N
+為難,wéinán ,Vs
+委屈,wěiqū ,Vs
+衛生,wèishēng ,Vs
+維生素,wéishēngsù ,N
+維他命,wéitāmìng ,N
+委託,wěituō ,V
+慰問,wèiwèn ,V
+威脅,wēixié ,N / V
+衛星,wèixīng ,N
+唯一,wéiyī ,Vs-attr
+位於,wèiyú ,Vst
+委員,wěiyuán ,N
+吻,wěn ,N / V
+穩,wěn ,Vs
+溫,wēn ,Vs
+溫和,wēnhé ,Vs
+文具,wénjù ,N
+文憑,wénpíng ,N
+文物,wénwù ,N
+文藝,wényì ,N
+握,wò ,V
+勿,wù ,Adv
+誤,wù ,Adv / Vst
+霧,wù ,N
+舞蹈,wŭdào ,N
+誤點,wùdiăn ,Vp
+誤會,wùhuì ,Vst
+無可奈何,wúkěnàihé ,Vs
+物理,wùlĭ,N
+無論,wúlùn ,Conj
+武器,wŭqì ,N
+無情,wúqíng ,Vs
+無數,wúshù ,Det
+武術,wŭshù ,N
+舞台/舞臺,wŭtái ,N
+舞廳,wŭtīng ,N
+無限,wúxiàn ,Vs
+無意,wúyì ,Vs
+物質,wùzhí ,N
+系,xì,N
+吸,xī ,V
+瞎,xiā ,Vp
+蝦(子),xiā(zi),N
+下巴,xiàbā,N
+下降,xiàjiàng  ,Vp
+下來,xiàlái  ,N
+蝦米,xiāmĭ,N
+閒,xián ,Vs
+嫌,xián ,Vst
+現,xiàn ,Adv
+鮮,xiān ,Vs
+現場,xiànchăng ,N
+現成,xiànchéng ,Vs-attr
+顯得,xiănde ,Vs
+相,xiāng ,Adv
+巷(子),xiàng(zi),N
+象/大象,xiàng/dàxiàng ,N
+想不到,xiăngbùdào ,nan
+香腸,xiāngcháng ,N
+相處,xiāngchŭ ,Vi
+鄉村,xiāngcūn ,N
+相當,xiāngdāng ,Vs
+相互,xiānghù ,Adv
+向來,xiànglái ,Adv
+項目,xiàngmù ,N
+想念,xiăngniàn ,Vst
+相親,xiàngqīn ,V-sep
+相親相愛,xiāngqīnxiāngài ,Vs
+享受,xiăngshòu ,Vst
+相似,xiāngsì ,Vs
+響應,xiăngyìng ,V
+享有,xiăngyŏu ,Vst
+鮮花,xiānhuā ,N
+現金,xiànjīn ,N
+先進,xiānjìn ,Vs
+羨慕,xiànmù ,Vst
+鮮奶,xiānnăi ,N
+顯然,xiănrán ,Adv
+顯示,xiănshì ,V
+鮮血,xiānxiě ,N
+限制,xiànzhì ,V
+顯著,xiănzhù ,Vs
+消,xiāo ,Vp
+小便,xiăobiàn ,Vi
+校車,xiàochē ,N
+消除,xiāochú ,V
+曉得,xiăode ,Vst
+小販,xiăofàn ,N
+消費,xiāofèi ,N / V
+消化,xiāohuà ,V
+消極,xiāojí ,Vs
+效率,xiàolǜ,N
+銷路,xiāolù ,N
+小麥,xiăomài ,N
+消滅,xiāomiè ,Vpt
+小氣,xiăoqì ,Vs
+笑容,xiàoróng ,N
+消失,xiāoshī ,Vp
+銷售,xiāoshòu ,V
+小腿,xiăotuĭ,N
+消夜/宵夜,xiāoyè ,N
+校友,xiàoyŏu ,N
+小子,xiăozi ,N
+下棋,xiàqí  ,V-sep
+下去,xiàqù,Ptc
+下午茶,xiàwŭchá  ,N
+下游,xiàyóu  ,N
+細胞,xìbāo  ,N
+斜,xié ,Vs
+歇,xiē ,Vi
+血管,xiěguăn ,N
+血型,xiěxíng ,N
+血液,xiěyè ,N
+寫作,xiězuò ,Vi
+媳婦,xífù ,N
+細節,xìjié  ,N
+喜酒,xĭjiŭ ,N
+喜劇,xĭjù ,N
+細菌,xìjùn  ,N
+系列,xìliè  ,N
+行程,xíngchéng ,N
+形成,xíngchéng ,Vpt
+行動,xíngdòng ,Vi
+星光,xīngguāng ,N
+行人,xíngrén ,N
+形式,xíngshì ,N
+形象,xíngxiàng ,N
+性質,xìngzhí ,N
+形狀,xíngzhuàng ,N
+信號,xìnhào ,N
+新郎,xīnláng ,N
+心靈,xīnlíng ,N
+心目中,xīnmùzhōng ,N
+新娘,xīnniáng ,N
+信任,xìnrèn ,Vst
+心聲,xīnshēng ,N
+新式,xīnshì ,Vs-attr
+薪水,xīnshuĭ ,N
+心跳,xīntiào ,N
+新興,xīnxīng ,Vs-attr
+信仰,xìnyăng ,N / Vst
+信用,xìnyòng ,N
+心臟,xīnzàng ,N
+雄偉,xióngwěi ,Vs
+吸取,xīqŭ ,V
+吸食,xīshí ,V
+休假,xiūjià ,V-sep
+休閒,xiūxián  ,Vi
+修正,xiūzhèng  ,V
+細小,xìxiăo  ,Vs
+吸菸,xīyān ,V-sep
+西裝,xīzhuāng ,N
+許,xŭ ,V
+懸,xuán ,V
+宣布/宣佈,xuānbù,V
+宣傳,xuānchuán ,N / V
+選手,xuănshŏu ,N
+靴(子),xuē(zi),N
+雪花,xuěhuā ,N
+學會,xuéhuì ,N
+削減,xuèjiăn ,V
+學歷,xuélì ,N
+學術,xuéshù ,N
+學位,xuéwèi ,N
+學業,xuéyè ,N
+學者,xuézhě ,N
+尋,xún ,V
+循環,xúnhuán ,Vi
+迅速,xùnsù ,Vs
+許願,xŭyuàn  ,V-sep
+須知,xūzhī  ,N
+壓,yā ,V
+壓力,yālì ,N
+煙/菸,yān,N
+沿,yán ,Prep
+嚴,yán ,Vs
+鹽巴,yánbā ,N
+延長,yáncháng ,V
+演唱,yănchàng ,V
+癢,yăng ,Vs
+掩蓋,yăngài ,V
+嚴格,yángé ,Vs
+樣品,yàngpĭn ,N
+氧氣,yăngqì ,N
+宴會,yànhuì ,N
+研究所,yánjiùsuŏ,N
+嚴肅,yánsù ,Vs
+厭惡,yànwù ,Vs
+演奏,yănzòu ,V
+搖,yáo ,V
+喲,yāo ,Ptc
+腰,yāo ,N
+搖擺,yáobăi ,V
+要不,yàobù ,Conj
+藥方,yàofāng ,N
+要好,yàohăo ,Vs
+要命,yàomìng ,Vs
+藥水,yàoshuĭ ,N
+搖頭,yáotóu ,V-sep
+藥物,yàowù ,N
+壓迫,yāpò ,V
+野,yě ,Vs
+葉(子),yè(zi) ,M / N
+夜景,yèjĭng ,N
+野獸,yěshòu ,N
+業務,yèwù ,N
+野心,yěxīn ,N
+業餘,yèyú ,Vs-attr
+乙,yĭ,N
+以,yĭ,Conj
+移,yí ,V
+易,yì ,Vs
+億,yì ,N
+醫,yī ,V
+一般而言,yībānéryán ,Conj
+以便,yĭbiàn ,Conj
+一帶,yīdài ,N
+一旦,yīdàn ,Conj
+一大早,yīdàzăo ,N
+移動,yídòng ,V
+議會,yìhuì ,N
+已婚,yĭhūn,Vs
+依據,yījù ,N
+一口氣,yīkŏuqì ,Adv
+一面,yīmiàn ,Adv
+移民,yímín ,Vp
+銀,yín ,N
+印,yìn ,V
+飲,yĭn ,V
+因而,yīnér ,Conj
+引發,yĭnfā ,V
+硬,yìng ,Vs
+影(子),yĭng(zi) ,N
+影本,yĭngběn ,N
+應當,yīngdāng ,Adv
+贏得,yíngdé ,Vpt
+嬰兒,yīngér ,N
+應付,yìngfù ,V
+迎接,yíngjiē ,V
+英雄,yīngxióng ,N
+營養,yíngyăng ,Vs
+應邀,yìngyāo ,Vi
+營業,yíngyè ,Vi
+影印,yĭngyìn ,V
+應用,yìngyòng ,V
+飲食,yĭnshí ,N
+印刷,yìnshuā ,Vi
+因素,yīnsù ,N
+印象,yìnxiàng ,N
+印章,yìnzhāng ,N
+一旁,yīpáng ,N
+儀器,yíqì ,N
+一齊,yīqí ,Adv
+依然,yīrán ,Adv
+衣裳,yīshang ,N
+儀式,yíshì ,N
+意識,yìshì ,N
+一天到晚,yītiāndàowăn ,Adv
+意外,yìwài ,Vs
+以往,yĭwăng ,N
+疑問,yíwèn ,N
+義務,yìwù ,N
+醫學,yīxué ,N
+一一,yīyī ,Adv
+意願,yìyuàn,N
+一再,yīzài ,Adv
+意志,yìzhì ,N
+一致,yīzhì ,Vs
+擁抱,yŏngbào ,V
+用不著,yòngbùzháo,Adv
+用處,yòngchù,N
+用得著,yòngdezháo,Vs
+擁護,yŏnghù ,V
+擁擠,yŏngjĭ ,Vs
+用具,yòngjù ,N
+用力,yònglì ,Vs-sep
+勇氣,yŏngqì ,N
+用心,yòngxīn ,Vs-sep / N
+由,yóu ,Prep
+油,yóu ,Vs
+郵差,yóuchāi ,N
+有關,yŏuguān ,Prep / Vs
+友好,yŏuhăo ,Vs
+優惠,yōuhuì ,Vs
+有力,yŏulì ,Vs
+有利,yŏulì ,Vs
+優良,yōuliáng ,Vs
+優美,yōuměi ,Vs
+油膩,yóunì ,Vs
+有些,yŏuxiē ,Adv / Det
+遊行,yóuxíng ,Vi
+猶豫,yóuyù ,Vs
+憂鬱,yōuyù ,Vs
+優越,yōuyuè ,Vs
+遇,yù ,Vst
+願,yuàn ,Vst
+原本,yuánběn,Adv
+遠大,yuăndà ,Vs
+元旦,yuándàn ,N
+緣故,yuángù ,N
+原來,yuánlái ,Vs-attr
+原理,yuánlĭ ,N
+原料,yuánliào ,N
+圓滿,yuánmăn ,Vs
+原始,yuánshĭ ,Vs
+冤枉,yuānwăng ,Vs / Vst
+原先,yuánxiān ,Adv
+圓形,yuánxíng ,N
+原則,yuánzé ,N
+原則上,yuánzéshàng ,Adv
+原子筆,yuánzĭbĭ ,N
+預報,yùbào ,N
+語調,yŭdiào ,N
+預定,yùdìng ,V
+預訂,yùdìng ,V
+月分,yuèfèn ,N
+月光,yuèguāng ,N
+月球,yuèqiú ,N
+預計,yùjì ,Vaux
+遇見,yùjiàn ,Vpt
+娛樂,yúlè ,N
+暈,yūn ,Vs
+運輸,yùnshū ,V
+運送,yùnsòng ,V
+允許,yŭnxŭ ,V
+運用,yùnyòng ,V
+運轉,yùnzhuăn ,Vi
+與其,yŭqí ,Conj
+語氣,yŭqì ,N
+預算,yùsuàn ,N
+預先/預,yùxiān/yù,Adv
+語音,yŭyīn ,N
+砸,zá ,V
+雜,zá ,Vs
+載,zài ,V
+再度,zàidù ,Adv
+災害,zāihài ,N
+在乎,zàihū ,Vst
+災難,zāinàn ,N
+再三,zàisān ,Adv
+再說,zàishuō ,Conj
+贊成,zànchéng ,Vst
+葬禮,zànglĭ,N
+讚美,zànměi ,V
+咱們,zánmen ,N
+贊同,zàntóng ,Vst
+造,zào ,V
+糟,zāo ,Vs
+早晨,zăochén ,N
+遭到,zāodào ,Vpt
+糟糕,zāogāo ,Vs
+造句,zàojù ,V-sep
+遭受,zāoshòu ,Vst
+早晚,zăowăn ,Adv
+早已,zăoyĭ ,Adv
+遭遇,zāoyù ,N
+則,zé ,Adv / M
+怎,zěn ,Adv
+贈,zèng ,V
+贈品,zèngpĭn ,N
+贈送,zèngsòng ,V
+增長,zēngzhăng ,Vst
+窄,zhăi ,Vs
+占/佔,zhàn ,V / Vst
+戰場,zhànchăng ,N
+展出,zhănchū ,V
+漲,zhăng ,Vp
+張,zhāng ,V
+章,zhāng ,M
+長輩,zhăngbèi,N
+帳單,zhàngdān ,N
+丈夫,zhàngfū ,N
+漲價,zhăngjià ,Vp-sep
+張開,zhāngkāi ,V
+掌聲,zhăngshēng ,N
+展開,zhănkāi ,V
+展覽,zhănlăn ,N / V
+展示,zhănshì ,V
+占有/佔有,zhànyŏu ,Vst
+站住,zhànzhù ,Vi
+照,zhào ,Adv
+照常,zhàocháng ,Vs
+招呼,zhāohū,V
+召開,zhàokāi ,V
+招手,zhāoshŏu ,V-sep
+折,zhé ,V
+者,zhě ,N
+折合,zhéhé ,Vst
+折扣,zhékòu ,N
+折磨,zhémó ,V
+陣,zhèn ,M
+針,zhēn ,N
+震動,zhèndòng ,Vi
+針對,zhēnduì ,Prep
+正,zhèng ,Vs
+整,zhěng ,N / Vs
+爭,zhēng ,V
+睜,zhēng ,V
+政策,zhèngcè ,N
+政黨,zhèngdăng ,N
+正方形,zhèngfāngxíng ,N
+政府,zhèngfŭ ,N
+正規,zhèngguī ,Vs-attr
+證件,zhèngjiàn ,N
+整潔,zhěngjié ,Vs
+正經,zhèngjīng,Vs
+證據,zhèngjù ,N
+爭論,zhēnglùn ,V
+正面,zhèngmiàn ,N
+證明,zhèngmíng ,N
+徵求,zhēngqiú ,V
+爭取,zhēngqŭ ,V
+證實,zhèngshí ,Vpt
+整數,zhěngshù ,N
+整體,zhěngtĭ,N
+正月,zhēngyuè ,N
+症狀,zhèngzhuàng ,N
+偵探,zhēntàn ,N
+珍惜,zhēnxí ,Vst
+真心,zhēnxīn ,N
+珍珠,zhēnzhū ,N
+陣子,zhènzi ,N
+只,zhĭ,M
+止,zhĭ,Vs
+直,zhí ,Adv
+值,zhí ,Vst
+擲,zhí ,V
+治,zhì ,V
+至,zhì ,V
+之,zhī ,N / Ptc
+支持,zhīchí ,V
+指出,zhĭchū ,Vpt
+支出,zhīchū ,Vpt
+指導,zhĭdăo ,V
+制定/制訂,zhìdìng ,V
+指定,zhĭdìng ,V
+之間,zhījiān ,N
+之類,zhīlèi ,N
+支票,zhīpiào ,N
+志氣,zhìqì ,N
+只是,zhĭshì ,Adv
+指示,zhĭshì ,N / V
+職位,zhíwèi ,N
+直線,zhíxiàn ,Adv
+執行,zhíxíng ,V
+秩序,zhìxù ,N
+志願,zhìyuàn ,N
+支援,zhīyuán ,V
+製造/製,zhìzào/zhì,V
+指責,zhĭzé ,V
+紙張,zhĭzhāng ,N
+制止,zhìzhĭ,V
+製作,zhìzuò ,V
+中,zhòng ,Vp
+重,zhòng ,Vst
+腫,zhŏng ,Vs
+中,zhōng ,Vs-attr
+重大,zhòngdà ,Vs
+中毒,zhòngdú ,Vp-sep
+中級,zhōngjí ,N
+種類,zhŏnglèi ,N
+重量,zhòngliàng ,N
+中年,zhōngnián ,N
+重傷,zhòngshāng ,N / Vs
+中途,zhōngtú ,N
+重心,zhòngxīn ,N
+中央,zhōngyāng ,N
+中藥,zhōngyào ,N
+種子,zhŏngzĭ ,N
+種族,zhŏngzú ,N
+州,zhōu ,N
+周,zhōu ,M
+週,zhōu ,M
+粥,zhōu ,N
+周到,zhōudào ,Vs
+竹(子),zhú(zi),N
+賺,zhuàn ,V
+轉,zhuăn ,V / Vp
+轉變,zhuănbiàn ,Vpt
+轉播,zhuănbò ,V
+轉達,zhuăndá ,V
+壯,zhuàng ,Vs
+撞,zhuàng ,V
+轉告,zhuăngào ,V
+狀況,zhuàngkuàng ,N
+裝飾,zhuāngshì ,V
+轉機,zhuănjī ,Vi
+專家,zhuānjiā ,N
+專利,zhuānlì ,N
+專門,zhuānmén ,Vs
+專人,zhuānrén ,N
+轉身,zhuănshēn ,Vi
+轉向,zhuănxiàng ,V / Vi
+專業,zhuānyè ,N
+主辦,zhŭbàn ,V
+註冊,zhùcè ,V-sep
+主持,zhŭchí ,V
+主觀,zhŭguān ,Vs
+祝賀,zhùhè ,V
+住戶,zhùhù ,N
+追,zhuī ,V
+逐漸,zhújiàn ,Adv
+主角,zhŭjué,N
+准,zhŭn ,V
+準,zhŭn ,Vs
+准考證/准考証,zhŭnkăozhèng ,N
+準確,zhŭnquè ,Vs
+捉,zhuō ,V
+桌,zhuō ,M
+注射,zhùshè ,V
+主席,zhŭxí ,N
+住院,zhùyuàn ,V-sep
+住宅,zhùzhái ,N
+主張,zhŭzhāng ,N / V
+紫,zĭ ,Vs-attr
+資本,zīběn ,N
+資格,zīgé ,N
+資金,zījīn ,N
+自來水,zìláishuĭ,N
+字幕,zìmù ,N
+字母,zìmŭ ,N
+子女,zĭnǚ ,N
+自然,zìrán ,N
+自私,zìsī ,Vs
+自我,zìwŏ ,N
+自信,zìxìn ,Vs
+資訊,zīxùn ,N
+自願,zìyuàn ,Vs
+自主,zìzhŭ ,Vs
+總共,zŏnggòng ,Adv
+綜合,zònghé ,V / Vs-attr
+總理,zŏnglĭ ,N
+走道,zŏudào ,N
+走私,zŏusī ,V
+足,zú,Vs / Det
+組,zŭ ,V
+阻礙,zŭài ,V
+鑽,zuān ,V
+鑽石,zuànshí,N
+足夠,zúgòu,Vs
+祖國,zŭguó ,N
+罪,zuì ,N
+最少,zuìshăo ,Adv
+遵守,zūnshŏu ,Vst
+尊重,zūnzhòng ,Vst
+作家,zuòjiā ,N
+做客/作客,zuòkè ,Vi
+作為,zuòwéi ,Vst / N
+作用,zuòyòng ,N
+足以,zúyĭ ,Vaux
+阻止,zŭzhĭ,V
+組織,zŭzhī ,N / V
+
+
+Sheet: 流利級(Level 5)
+"詞彙
+Vocabulary","漢語拼音
+Pinyin","詞類
+Parts of Speech"
+挨,āi ,Vst
+欸,ăi,Ptc
+愛戴,àidài ,Vst
+愛國,àiguó ,Vs
+愛滋病,àizībìng ,N
+安頓,āndùn ,V
+安撫,ānfŭ ,V
+安寧,ānníng ,Vs
+安詳,ānxiáng ,Vs
+安置,ānzhì ,V
+暗暗,ànàn ,Adv
+案件,ànjiàn ,N
+案情,ànqíng ,N
+按摩,ànmó ,V
+昂貴,ángguì ,Vs
+奧妙,àomiào ,Vs
+懊惱,àonăo ,Vs
+八卦,bāguà ,N
+八字,bāzì ,N
+把持,băchí ,V
+把手,băshŏu ,N
+白皮書,báipíshū ,N
+拜會,bàihuì ,V
+頒發/頒,bānfā/bān ,V
+頒獎,bānjiăng ,V-sep
+辦案,bànàn ,V-sep
+半島,bàndăo ,N
+半導體,bàndăotĭ,N
+幫,bāng ,M
+綁,băng ,V
+包袱,bāofú,N
+包圍,bāowéi ,V
+寶貝,băobèi ,Vst
+寶石,băoshí ,N
+飽和,băohé ,Vs
+飽滿,băomăn ,Vs
+保安,băoān ,N
+保管,băoguăn ,V
+保齡球,băolíngqiú ,N
+保姆,băomŭ ,N
+保全,băoquán ,Vs-attr
+保險,băoxiăn ,Vs
+保佑,băoyòu ,V
+保重,băozhòng ,Vi
+報案,bàoàn ,V-sep
+報表,bàobiăo ,N
+報酬,bàochóu ,N
+報復,bàofù ,V
+報關,bàoguān ,V-sep
+報價,bàojià ,N
+報刊,bàokān ,N
+報應,bàoyìng ,N
+報章,bàozhāng,N
+暴雨,bàoyŭ ,N
+爆發,bàofā ,Vpt
+抱負,bàofù ,N
+碑,bēi ,N
+悲哀,bēiāi ,Vs
+悲觀,bēiguān ,Vs
+貝殼,bèiké ,N
+倍數,bèishù ,N
+背誦,bèisòng ,V
+奔騰,bēnténg ,Vi
+本,běn ,Adv
+本事,běnshì ,N
+本位,běnwèi ,N
+本性,běnxìng ,N
+本質,běnzhí,N
+崩潰,bēngkuì ,Vp
+甭,béng ,Adv
+敝,bì,Det
+必,bì ,Adv
+編輯,biānjí ,N / V
+編寫,biānxiě ,V
+編織,biānzhī ,V
+編制,biānzhì ,N
+編製,biānzhì ,V
+邊界,biānjiè ,N
+邊緣,biānyuán ,N
+貶,biăn ,Vp
+貶值,biănzhí ,Vp
+匾額,biăné ,N
+辨認,biànrèn ,V
+辨識,biànshì ,V
+辯,biàn ,V
+辯護,biànhù ,Vi
+辯論,biànlùn ,Vi
+變革,biàngé ,N
+變遷,biànqiān ,Vs
+變通,biàntōng ,Vi
+變形,biànxíng ,Vp
+標籤,biāoqiān ,N
+標語,biāoyŭ ,N
+表白,biăobái ,Vi
+表明,biăomíng ,Vi
+鼻孔,bíkŏng ,N
+筆錄,bĭlù ,N
+筆友,bĭyŏu,N
+比率,bĭlǜ ,N
+比擬,bĭnĭ,V
+比喻,bĭyù,N
+比重,bĭzhòng ,N
+必備,bìbèi ,Vs-attr
+必定,bìdìng ,Adv
+必然,bìrán ,Adv
+閉幕,bìmù ,Vp
+閉塞,bìsè ,Vs
+避難,bìnàn,Vi
+避孕,bìyùn ,V-sep
+畢生,bìshēng ,N
+幣值,bìzhí ,N
+憋,biē ,V
+別,bié ,V
+別墅,biéshù ,N
+兵,bīng ,N
+賓館,bīnguăn ,N
+柄,bĭng ,N
+並列,bìngliè ,Vst
+並重,bìngzhòng ,Vs
+併發,bìngfā ,Vpt
+病床,bìngchuáng ,N
+病菌,bìngjùn ,N
+病患,bìnghuàn,N
+波,bō ,M
+波及,bōjí  ,Vst
+波浪,bōlàng ,N
+剝,bō ,V
+剝削,bōxuè ,V
+搏鬥,bódòu ,Vi
+播出,bòchū ,V
+補給,bǔjĭ,V
+補救,bŭjiù ,V
+哺乳動物,bŭrŭdòngwù ,N
+不便,bùbiàn ,Vs
+不得,bùdé,Adv
+不等,bùděng,N
+不動產,bùdòngchăn ,N
+不法,bùfă ,Vs-attr
+不凡,bùfán ,Vs
+不妨,bùfáng ,Adv
+不公,bùgōng ,Vs
+不及,bùjí ,Vs-pred
+不禁,bùjīn,Vaux
+不堪,bùkān,Vs
+不力,bùlì ,Vs-pred
+不料,bùliào ,Adv
+不免,bùmiăn ,Adv
+不容,bùróng ,Adv
+不時,bùshí ,Adv
+不惜,bùxí ,Vs
+不下,bùxià ,Adv
+不肖,bùxiào ,Vs-attr
+不懈,bùxiè ,Vs
+不再,bùzài ,Vs-pred
+不致,bùzhì ,Adv
+不知不覺,bùzhībùjué,Adv
+不至於/不致於,bùzhìyú ,Adv
+部落,bùluò ,N
+部署,bùshù ,V
+步調,bùdiào ,N
+步驟,bùzòu,N
+猜測,cāicè ,V
+猜忌,cāijì ,Vst
+猜想,cāixiăng ,V
+裁縫,cáiféng ,N
+裁減,cáijiăn ,V
+財團,cáituán ,N
+財政,cáizhèng ,N
+才智,cáizhì ,N
+採訪,căifăng ,V
+採光,căiguāng ,N
+採納,căinà ,V
+採取,căiqŭ ,V
+彩繪,căihuì ,V
+餐具,cānjù ,N
+參謀,cānmóu ,N
+殘暴,cánbào ,Vs
+殘酷,cánkù ,Vs
+殘殺,cánshā ,V
+慘重,cănzhòng ,Vs
+燦爛,cànlàn ,Vs
+蒼白,cāngbái ,Vs
+蒼蠅,cāngyíng,N
+操縱,cāozòng ,V
+草案,căoàn ,N
+草叢,căocóng ,N
+草率,căoshuài ,Vs
+草藥,căoyào ,N
+測,cè ,V
+策畫/策劃,cèhuà ,V
+差額,chāé ,N
+插曲,chāqŭ ,N
+插嘴,chāzuĭ,V-sep
+茶具,chájù ,N
+察覺,chájué ,Vpt
+查明,chámíng ,V
+蟬,chán,N
+饞,chán ,Vs
+潺潺,chánchán ,Vs
+猖獗,chāngjué ,Vs
+腸(子),cháng(zi) ,N
+長遠,chángyuăn ,Vs
+場次,chăngcì ,N
+場面,chăngmiàn ,N
+倡導,chàngdăo ,V
+唱腔,chàngqiāng ,N
+暢銷,chàngxiāo ,Vs
+產物,chănwù ,N
+產值,chănzhí ,N
+超速,chāosù ,Vp
+超脫,chāotuō ,Vst
+抄襲,chāoxí ,V
+吵嘴,chăozuĭ,Vi
+車輛,chēliàng ,N
+車廂,chēxiāng ,N
+撤回,chèhuí ,V
+撤銷,chèxiāo ,V
+沉默/沈默,chénmò ,Vs
+沉思,chénsī ,Vi
+沉重/沈重,chénzhòng ,Vs
+塵土,chéntŭ ,N
+呈,chéng ,Vst
+乘,chéng ,Vst
+承包,chéngbāo ,V
+承擔,chéngdān,V
+承諾,chéngnuò ,N
+成敗,chéngbài ,N
+成見,chéngjiàn ,N
+成就,chéngjiù ,V
+成品,chéngpĭn ,N
+成全,chéngquán ,V
+成效,chéngxiào ,N
+成衣,chéngyī ,N
+成員,chéngyuán ,N
+成長,chéngzhăng,N
+稱號,chēnghào ,N
+稱呼,chēnghū ,V
+撐腰,chēngyāo ,Vi
+程式,chéngshì ,N
+呈獻,chéngxiàn ,V
+誠心,chéngxīn ,N
+誠心誠意,chéngxīnchéngyì  ,Vs
+誠摯,chéngzhì ,Vs
+稱,chèng ,V
+吃驚,chījīng ,Vs
+吃苦,chīkŭ ,Vs
+吃力,chīlì ,Vs
+持,chí ,V
+持久,chíjiŭ ,Vs
+持平,chípíng ,Vs
+池(子),chí(zi),N
+遲鈍,chídùn ,Vs
+充斥,chōngchì ,Vst
+充裕,chōngyù ,Vs
+沖淡,chōngdàn ,V
+沖天,chōngtiān ,Vs
+衝動,chōngdòng ,Vs
+衝擊,chōngjí ,V
+憧憬,chōngjĭng ,Vst
+重疊,chóngdié ,Vs
+崇尚,chóngshàng ,Vst
+寵愛,chŏngài ,Vst
+寵物,chŏngwù,N
+抽查,chōuchá ,V
+抽空,chōukòng  ,Vi
+抽象,chōuxiàng ,Vs
+抽樣,chōuyàng ,V-sep
+仇,chóu ,N
+仇恨,chóuhèn ,N
+稠密,chóumì ,Vs
+出超,chūchāo ,Vs
+出錯,chūcuò ,Vp-sep
+出發點,chūfādiăn ,N
+出局,chūjú ,Vp
+出力,chūlì ,V-sep
+出路,chūlù ,N
+出馬,chūmă ,Vi
+出賣,chūmài ,V
+出面,chūmiàn ,Vi
+出名,chūmíng ,Vs
+出品,chūpĭn ,N
+出示,chūshì ,V
+出手,chūshŏu ,Vi
+出頭,chūtóu ,Vp
+出土,chūtŭ ,Vp
+出息(˙ㄒㄧ),chūxi ,N
+出血,chūxiě ,Vp
+初期,chūqí ,N
+儲備,chúbèi ,V
+除此之外,chúcĭzhīwài,Conj
+鋤頭,chútou,N
+處,chŭ ,Vi
+處方,chŭfāng ,N
+處分,chŭfèn ,N / V
+處境,chŭjìng ,N
+處事,chŭshì ,Vi
+處於,chŭyú ,Vst
+處女,chŭnǚ ,N
+穿梭,chuānsuō ,Vi
+傳,chuán ,V
+傳遞,chuándì ,V
+傳奇,chuánqí ,N / Vs
+傳神,chuánshén ,Vs
+傳授,chuánshòu ,V
+船隻,chuánzhī ,N
+喘,chuăn ,V
+創傷,chuāngshāng ,N
+創,chuàng ,V
+創辦,chuàngbàn ,V
+創立,chuànglì ,V
+創業,chuàngyè ,V-sep
+吹牛,chuīniú ,V-sep
+垂,chuí ,V
+垂直,chuízhí ,Vs
+辭,cí ,V
+辭行,cíxíng ,Vi
+慈善,císhàn ,Vs
+此刻,cĭkè ,N
+次,cì ,Det
+次要,cìyào ,Vs-attr
+伺候,cìhòu,V
+刺殺,cìshā ,V
+匆忙,cōngmáng ,Vs
+從容,cōngróng,Vs
+從而,cóngér ,Conj
+湊巧,còuqiăo ,Vs
+粗糙,cūcāo ,Vs
+粗魯,cūlŭ ,Vs
+促,cù ,V
+促成,cùchéng ,Vpt
+促使,cùshĭ,Vst
+促銷,cùxiāo ,V
+簇擁,cùyŏng ,V
+摧殘,cuīcán ,V
+摧毀,cuīhuĭ,V
+催眠,cuīmián ,V
+脆弱,cuìruò ,Vs
+存貨,cúnhuò ,N
+磋商,cuōshāng ,Vi
+撮合,cuòhé ,V
+搭配,dāpèi ,V
+達,dá ,Vst
+答覆,dáfù ,V
+打,dă ,Prep
+打鬥,dădòu ,Vi
+打賭,dădŭ ,V-sep
+打發,dăfā ,V
+打擊,dăjí ,V
+打量,dăliàng ,V
+打獵,dăliè ,V-sep
+打牌,dăpái ,V-sep
+打手,dăshŏu ,N
+打烊,dăyáng ,Vp
+大道,dàdào ,N
+大隊,dàduì ,N
+大使,dàshĭ,N
+大選,dàxuăn ,N
+大洋洲,dàyángzhōu,N
+呆,dāi ,Vs
+歹徒,dăitú ,N
+逮捕,dăibŭ,V
+代課,dàikè ,V-sep
+怠慢,dàimàn ,Vst
+擔,dān,V
+擔當,dāndāng ,V
+擔負,dānfù ,V
+單獨,dāndú ,Adv
+單價,dānjià ,N
+單據,dānjù ,N
+單親,dānqīn ,Vs-attr
+單行道,dānxíngdào ,N
+膽,dăn ,N
+膽固醇,dăngùchún ,N
+但,dàn ,Adv
+淡季,dànjì,N
+淡水,dànshuĭ,N
+刀,dāo ,M
+導師,dăoshī ,N
+導致,dăozhì ,Vst
+島嶼,dăoyŭ ,N
+道,dào ,Vi
+道別,dàobié ,Vi
+道地,dàodì ,Vs
+道士,dàoshì ,N
+道義,dàoyì ,N
+到頭來,dàotóulái ,Adv
+倒數,dàoshŭ ,Vi
+當,dāng ,Det
+當兵,dāngbīng ,V-sep
+當代,dāngdài ,N
+當局,dāngjú ,N
+當前,dāngqián ,N
+當心,dāngxīn ,Vs
+黨派,dăngpài ,N
+黨員,dăngyuán ,N
+得以,déyĭ,Adv
+登場,dēngchăng ,Vi
+登陸,dēnglù ,Vi
+燈火,dēnghuŏ ,N
+燈籠,dēnglóng,N
+等候,děnghòu ,Vst
+等價,děngjià ,Vs
+瞪,dèng ,V
+嘀咕,dígū,Vi
+底片,dĭpiàn ,N
+抵押,dĭyā ,V
+抵制,dĭzhì ,V
+地表,dìbiăo ,N
+地步,dìbù ,N
+地勢,dìshì ,N
+地域,dìyù ,N
+地獄,dìyù ,N
+地質,dìzhí ,N
+地主,dìzhŭ ,N
+締結,dìjié ,V
+締造,dìzào ,V
+弟兄,dìxiōng,N
+顛覆,diānfù ,V
+典雅,diănyă ,Vs
+點子,diănzi ,N
+奠定,diàndìng ,Vpt
+惦記,diànjì ,Vst
+電工,diàngōng ,N
+電力,diànlì ,N
+電流,diànliú ,N
+電壓,diànyā ,N
+凋零,diāolíng ,Vs
+調,diào,V
+調查,diàochá,N
+調度,diàodù ,Vi
+吊橋,diàoqiáo,N
+疊,dié ,V
+頂,dĭng ,Adv / V
+定額,dìngé ,N
+定義,dìngyì ,N
+釘,dìng ,V
+丟棄,diūqì ,V
+凍結,dòngjié ,V
+洞穴,dòngxuè ,N
+動產,dòngchăn,N
+動機,dòngjī ,N
+動靜,dòngjìng ,N
+動力,dònglì ,N
+動亂,dòngluàn ,Vs
+動脈,dòngmài ,N
+動態,dòngtài ,N
+動向,dòngxiàng ,N
+動員,dòngyuán ,V
+抖,dŏu ,V
+陡,dŏu ,Vs
+逗留,dòuliú ,Vi
+鬥志,dòuzhì ,N
+督促,dūcù ,V
+獨創,dúchuàng ,V
+獨到,dúdào ,Vs
+獨占/獨佔,dúzhàn ,V
+讀物,dúwù ,N
+堵,dŭ ,V
+堵塞,dŭsè ,Vst
+賭博,dŭbó ,Vi
+賭場,dŭchăng ,N
+渡,dù ,V
+度量衡,dùliànghéng ,N
+端正,duānzhèng ,Vs
+短缺,duănquē ,Vs
+短暫,duănzhàn ,Vs
+斷絕,duànjué ,V
+堆積,duījī ,V
+隊伍,duìwŭ ,N
+兌現,duìxiàn ,V
+對比,duìbĭ,N
+對照,duìzhào ,Vst
+對峙,duìzhì ,Vs
+頓,dùn ,Adv / Vi
+頓時,dùnshí ,Adv
+多寡,duōguă ,N
+多虧,duōkuī ,Adv
+多媒體,duōméitĭ,N
+多元,duōyuán ,Vs
+奪魁,duókuí ,Vp
+躲避,duŏbì ,V
+墮胎,duòtāi ,V-sep
+額外,éwài ,Vs-attr
+惡,è ,Vs-attr
+惡化,èhuà ,Vp
+惡性,èxìng ,Vs-attr
+惡意,èyì ,N
+恩愛,ēnài ,Vs
+恩情,ēnqíng ,N
+恩人,ēnrén ,N
+恩怨,ēnyuàn ,N
+而是,érshì,Conj
+而言,éryán,nan
+兒女,érnǚ ,N
+耳光,ěrguāng ,N
+發,fā ,M
+發電,fādiàn ,Vi
+發瘋,fāfēng ,Vp
+發掘,fājué,V
+發誓,fāshì ,V-sep
+發育,fāyù ,Vs
+發作,fāzuò,Vp
+法定,fădìng ,Vs-attr
+法官,făguān ,N
+法令,fălìng ,N
+法人,fărén ,N
+法則,făzé ,N
+法制,făzhì ,N
+法治,făzhì ,N
+翻臉,fānliăn ,Vp
+翻身,fānshēn ,V-sep
+翻新,fānxīn ,V
+繁多,fánduō ,Vs
+繁體,fántĭ,N
+藩籬,fánlí ,N
+凡/凡是,fán/fánshì,Conj
+返,făn ,V
+反擊,fănjí ,V
+反射,fănshè ,Vi
+反省,fănxĭng ,Vi
+反之,fănzhī ,Conj
+犯規,fànguī ,V-sep
+販毒,fàndú ,Vi
+販賣,fànmài ,V
+方位,fāngwèi ,N
+方向盤,fāngxiàngpán ,N
+方針,fāngzhēn ,N
+方正,fāngzhèng ,Vs
+妨礙,fángài ,V
+防備,fángbèi ,V
+防範,fángfàn ,V
+防水,fángshuĭ,Vs
+防衛,fángwèi ,V
+防禦,fángyù ,V
+防治,fángzhì ,V
+仿冒,făngmào ,V
+仿造,făngzào ,V
+紡織,făngzhī ,Vi
+放蕩,fàngdàng ,Vs
+放寬,fàngkuān ,V
+放款,fàngkuăn ,Vi
+放任,fàngrèn ,Vst
+放映,fàngyìng ,V
+放逐,fàngzhú ,Vi
+非凡,fēifán ,Vs
+飛彈,fēidàn ,N
+飛快,fēikuài ,Adv
+飛翔,fēixiáng ,Vi
+飛行,fēixíng ,Vi
+肥料,féiliào ,N
+廢,fèi ,V
+廢除,fèichú ,V
+廢棄,fèiqì ,V
+廢墟,fèixū ,N
+廢止,fèizhĭ,V
+費力,fèilì ,Vs
+沸騰,fèiténg ,Vp
+肺炎,fèiyán ,N
+分貝,fēnbèi ,M
+分辨,fēnbiàn ,V
+分寸,fēncùn ,N
+分擔,fēndān ,V
+分發,fēnfā ,Vi
+分割,fēngē ,V
+分化,fēnhuà ,Vpt
+分級,fēnjí ,V-sep
+分家,fēnjiā ,V-sep
+分解,fēnjiě ,V
+分離,fēnlí ,Vs
+分裂,fēnliè ,Vp
+分泌,fēnmì ,V
+分子,fēnzĭ,N
+墳墓/墳/墓,fénmù/fén/mù,N
+粉刷,fěnshuā ,V
+分量,fènliàng ,N
+糞,fèn,N
+封閉,fēngbì ,Vs
+封鎖,fēngsuŏ ,V
+封條,fēngtiáo ,N
+風暴,fēngbào ,N
+風潮,fēngcháo ,N
+風光,fēngguāng ,N / Vs
+風化,fēnghuà ,Vp
+風力,fēnglì ,N
+風尚,fēngshàng ,N
+風水,fēngshuĭ,N
+風行,fēngxíng,Vs
+鋒面,fēngmiàn ,N
+豐盛,fēngshèng ,Vs
+豐收,fēngshōu ,Vs
+縫,fèng ,N
+奉獻,fèngxiàn ,V
+奉養,fèngyàng ,V
+佛經,fójīng ,N
+佛像,fóxiàng ,N
+否決,fŏujué ,V
+膚淺,fūqiăn ,Vs
+敷衍,fūyăn ,V
+俘虜,fúlŭ ,N / V
+浮動,fúdòng ,Vi
+服從,fúcóng ,V
+服飾,fúshì ,N
+服務,fúwù,N
+服刑,fúxíng ,V-sep
+幅度,fúdù ,N
+福氣,fúqì ,N
+輻射,fúshè ,N
+斧頭/斧,fŭtou/fŭ ,N
+撫養,fŭyăng ,V
+撫育,fŭyù ,V
+腐爛,fŭlàn ,Vp
+腐蝕,fŭshí ,Vst
+腐朽,fŭxiŭ ,Vp
+付款,fùkuăn ,V-sep
+負,fù ,Vst
+負面,fùmiàn,N
+富貴,fùguì ,N
+富有,fùyŏu ,Vst
+婦人,fùrén ,N
+附上,fùshàng ,Vpt
+復甦,fùsū ,Vp
+復原,fùyuán ,Vp
+賦予,fùyŭ ,V
+該死,gāisĭ,Vs
+改編,găibiān ,V
+改觀,găiguān ,Vp
+改良,găiliáng ,V
+改選,găixuăn ,V
+鈣,gài ,N
+概,gài ,Adv
+概括,gàiguā ,Vst
+概況,gàikuàng ,N
+蓋章,gàizhāng ,V-sep
+尷尬,gāngà,Vs
+干擾,gānrăo ,V
+干涉,gānshè ,V
+乾燥,gānzào ,Vs
+感觸,gănchù ,N
+感性,gănxìng,Vs
+趕忙,gănmáng ,Adv
+綱領,gānglĭng ,N
+剛強,gāngqiáng ,Vs
+鋼鐵,gāngtiě ,N
+崗位,găngwèi ,N
+高見,gāojiàn ,N
+高壓,gāoyā ,N
+告別,gàobié ,V
+告狀,gàozhuàng ,V-sep
+胳膊,gēbó,N
+歌頌,gēsòng ,V
+疙瘩,gēda,N
+鴿(子),gē(zi) ,N
+隔閡,géhé ,N
+隔天,gétiān,N
+格局,géjú ,N
+格式,géshì ,N
+格外,géwài ,Adv
+革新,géxīn ,V
+各界,gèjiè ,N
+個數,gèshù,N
+個體,gètĭ,N
+給予,gěiyŭ ,V
+跟進,gēnjìn ,Vi
+跟前,gēnqián ,N
+根源,gēnyuán ,N
+耕地,gēngdì ,N
+更動,gēngdòng ,V
+弓,gōng ,N
+工地,gōngdì ,N
+工讀,gōngdú ,Vi
+工藝品,gōngyìpĭn ,N
+公安,gōngān ,N
+公費,gōngfèi ,N
+公會,gōnghuì ,N
+公民,gōngmín ,N
+公認,gōngrèn ,V
+公事,gōngshì ,N
+公文,gōngwén ,N
+公務,gōngwù ,N
+公務員,gōngwùyuán ,N
+公益,gōngyì ,N
+公債,gōngzhài ,N
+功勞,gōngláo ,N
+功利,gōnglì ,Vs
+攻,gōng ,V
+攻讀,gōngdú ,V
+攻擊,gōngjí ,V
+供給,gōnjĭ,V
+宮殿,gōngdiàn ,N
+恭敬,gōngjìng ,Vs
+恭維,gōngwéi ,V
+鞏固,gŏnggù ,Vs
+共產,gòngchăn ,Vs-attr
+共和國,gònghéguó ,N
+共鳴,gòngmíng ,N
+供養,gòngyàng ,V
+勾結,gōujié ,V
+溝,gōu,N
+購,gòu ,V
+構想,gòuxiăng ,N
+孤獨,gūdú ,Vs
+孤兒,gūér ,N
+孤立,gūlì ,Vs
+辜負,gūfù ,Vst
+估價,gūjià ,V-sep
+古怪,gŭguài ,Vs
+古籍,gŭjí ,N
+古物,gŭwù ,N
+股,gŭ ,M
+股市,gŭshì ,N
+鼓吹,gŭchuī ,V
+鼓動,gŭdòng ,V
+故,gù ,Conj
+雇/僱,gù ,V
+雇用/僱用,gùyòng ,V
+固然,gùrán ,Conj
+固體,gùtĭ,N
+固有,gùyŏu ,Vs-attr
+固執,gùzhí ,Vs
+顧全,gùquán ,V
+蝸牛,guāniú ,N
+寡婦,guăfù ,N
+拐,guăi ,V
+官,guān ,N
+官司,guānsī,N
+棺材/棺,guāncái/guān,N
+觀,guàn ,V
+觀測,guāncè ,V
+觀感,guāngăn ,N
+觀看,guānkàn,V
+觀摩,guānmó ,V
+觀望,guānwàng ,Vi
+關稅,guānshuì ,N
+關切,guānqiè  ,Vst
+關懷,guānhuái ,Vst
+關頭,guāntóu ,N
+關係,guānxì,Vst
+關照,guānzhào ,Vst
+管教,guănjiào ,V
+管理,guănlĭ,N
+管線,guănxiàn ,N
+管(子),guăn(zi) ,N
+貫徹,guànchè ,Vst
+灌,guàn ,V
+灌溉,guàngài ,V
+灌輸,guànshū ,V
+光顧,guānggù ,V
+光滑,guānghuá ,Vs
+光輝,guānghuī ,N
+光芒,guāngmáng ,N
+規範,guīfàn ,N
+規格,guīgé ,N
+規矩,guījŭ ,Vs
+歸,guī ,V / Vst
+歸還,guīhuán ,V
+歸納,guīnà ,V
+軌道,guĭdào ,N
+鬼怪,guĭguài ,N
+貴,guì,Det
+貴賓,guìbīn ,N
+棍(子),gùn(zi) ,N
+國產,guóchăn ,Vs-attr
+國防,guófáng ,N
+國境,guójìng ,N
+國君,guójūn ,N
+國民,guómín,N
+國營,guóyíng ,Vs-attr
+果斷,guŏduàn ,Vs
+果實,guŏshí ,N
+果樹,guŏshù,N
+果真,guŏzhēn ,Adv
+過關,guòguān ,V-sep
+過量,guòliàng ,Vs
+過目,guòmù ,Vi
+過人,guòrén ,Vs
+過失,guòshī ,N
+過癮,guòyĭn ,Vs
+過重,guòzhòng ,Vs
+海拔,hăibá ,N
+海面,hăimiàn ,N
+海嘯,hăixiào,N
+海運,hăiyùn ,N
+害蟲,hàichóng ,N
+行號,hánghào ,N
+行列,hángliè ,N
+航空信,hángkōngxìn ,N
+航行,hángxíng ,Vi
+毫不,háobù ,Adv
+好比,hăobĭ,Vst
+好手,hăoshŏu ,N
+好受,hăoshòu ,Vs
+號,hào ,Vst
+號子/證券行,hàozi /zhèngquànháng,N
+合併,hébìng ,V
+合同,hétóng,N
+合意,héyì ,Vs
+何,hé ,Det
+何在,hézài ,Vs
+和解,héjiě ,Vi
+和睦,hémù ,Vs
+和諧,héxié ,Vs
+核定,hédìng ,V
+核對,héduì ,V
+核算,hésuàn ,V
+核准,hézhŭn ,V
+核子,hézĭ,N
+黑名單,hēimíngdān ,N
+黑社會,hēishèhuì ,N
+狠,hěn ,Vs
+狠心,hěnxīn ,Vs
+哼,hēng ,Ptc / Vi
+橫,héng ,Vi
+衡量,héngliáng,V
+轟動,hōngdòng ,Vs
+轟轟烈烈,hōnghōnglièliè ,Vs
+紅利,hónglì ,N
+紅燒,hóngshāo ,V
+洪水,hóngshuĭ,N
+宏偉,hóngwěi ,Vs
+哄,hŏng ,V
+後輩,hòubèi,N
+候選人,hòuxuănrén ,N
+呼籲,hūyù ,Vi
+壺,hú ,M
+胡亂,húluàn ,Adv
+狐疑,húyí ,Vs
+戶口,hùkŏu ,N
+互補,hùbŭ ,Vs
+互惠,hùhuì ,Vs
+護,hù ,V
+花瓣,huābàn ,N
+花朵,huāduŏ ,N
+花卉,huāhuì ,N
+花紋,huāwén ,N
+花樣,huāyàng ,N
+划不來,huábùlái ,Vs
+划得來,huádelái ,Vs
+華裔,huáyì ,N
+化工,huàgōng ,N
+化石,huàshí ,N
+話劇,huàjù ,N
+畫展,huàzhăn ,N
+劃時代,huàshídài ,Vs-attr
+懷,huái ,Vst
+歡送,huānsòng ,V
+幻象,huànxiàng ,N
+換取,huànqŭ ,V
+患,huàn ,Vst
+患者,huànzhě ,N
+荒唐,huāngtáng ,Vs
+慌張,huāngzhāng ,Vs
+惶恐,huángkŏng ,Vs
+恍惚,huănghū ,Vs
+灰塵,huīchén ,N
+輝煌,huīhuáng ,Vs
+回合,huíhé ,N
+回絕,huíjué ,V
+回升,huíshēng ,Vp
+迴響/回響,huíxiăng ,N
+毀,huĭ,V
+毀損,huĭsŭn ,V
+悔恨,huĭhèn ,Vs
+匯,huì ,V
+匯票,huìpiào ,N
+會見,huìjiàn ,V
+會談,huìtán ,Vi
+會意,huìyì ,Vp
+繪畫,huìhuà ,N
+賄賂,huìlù ,V
+彗星,huìxīng ,N
+昏,hūn ,Vs
+渾身,húnshēn ,N
+混,hùn ,Vs
+混淆,hùnyáo ,Vs
+混濁,hùnzhuó ,Vs
+活/活兒,huó/huór,N
+活期,huóqí ,Vs-attr
+火箭,huŏjiàn ,N
+火力,huŏlì ,N
+火焰,huŏyàn ,N
+火藥,huŏyào ,N
+伙伴/夥伴,huŏbàn ,N
+貨幣,huòbì ,N
+貨品,huòpĭn ,N
+豁達,huòdá ,Vs
+積,jī,Vst
+基層,jīcéng ,N
+基地,jīdì ,N
+基督,Jīdū,N
+基因,jīyīn ,N
+機動,jīdòng ,Vs-attr
+機警,jījĭng ,Vs
+機率,jīlǜ,N
+機密,jīmì ,N
+機器人,jīqìrén ,N
+機制,jīzhì ,N
+肌膚,jīfū ,N
+飢餓/饑餓,jīè ,Vs
+畸形,jīxíng,Vs
+激增,jīzēng ,Vs
+及早,jízăo ,Adv
+吉利,jílì ,Vs
+吉祥,jíxiáng ,Vs
+汲取,jíqŭ ,V
+即,jí ,Vst
+即日,jírì ,N
+即時,jíshí ,Adv
+極端,jíduān ,N / Vs
+極力,jílì ,Adv
+極為,jíwéi,Adv
+集合,jíhé  ,N
+集結,jíjié ,V
+集權,jíquán ,Vs
+集體,jítĭ,Adv
+集團,jítuán ,N
+急救,jíjiù ,Vi
+急躁,jízào ,Vs
+籍貫,jíguàn ,N
+擊,jí ,V
+擊落,jíluò ,V
+計,jì ,Vst
+暨,jì ,Conj
+繼承,jìchéng ,Vpt
+季風,jìfēng ,N
+劑量,jìliàng ,N
+紀律,jìlǜ,N
+技能,jìnéng ,N
+技藝,jìyì ,N
+祭祀,jìsì ,V
+傢伙,jiāhuŏ ,N
+家家戶戶,jiājiāhùhù ,N
+家屬,jiāshŭ ,N
+佳節,jiājié ,N
+佳人,jiārén ,N
+加緊,jiājĭn ,V
+加快,jiākuài ,V
+加薪,jiāxīn ,V-sep
+加重,jiāzhòng ,V
+枷鎖,jiāsuŏ ,N
+夾雜,jiázá ,Vpt
+假,jiă ,Prep
+假若,jiăruò ,Conj
+假使,jiăshĭ,Conj
+假象,jiăxiàng ,N
+架/架(子),jià/jià(zi),V / N
+架構,jiàgòu ,N
+監督,jiāndū ,V
+尖端,jiānduān ,Vs-attr
+堅固,jiāngù ,Vs
+堅忍,jiānrěn ,Vs
+堅信,jiānxìn ,Vst
+堅硬,jiānyìng ,Vs
+兼職,jiānzhí ,Vi
+艱鉅,jiānjù ,Vs
+艱苦,jiānkŭ ,Vs
+艱難,jiānnán ,Vs
+簡便,jiănbiàn ,Vs
+簡稱,jiănchēng ,Vst
+簡化,jiănhuà ,Vpt
+簡體,jiăntĭ,N
+檢討,jiăntăo ,V
+賤,jiàn ,Vs
+濺,jiàn ,V
+見解,jiànjiě ,N
+見識,jiànshì ,V
+見證,jiànzhèng,V
+建造,jiànzào ,V
+健身,jiànshēn ,Vi
+健身房,jiànshēnfáng ,N
+健壯,jiànzhuàng ,Vs
+將,jiāng ,Prep
+將軍,jiāngjūn ,N
+獎勵,jiănglì ,V
+獎賞,jiăngshăng ,N
+獎狀,jiăngzhuàng ,N
+講理,jiănglĭ,Vs
+講習,jiăngxí ,N
+講義,jiăngyì ,N
+講座,jiăngzuò ,N
+交錯,jiāocuò ,Vs
+交貨,jiāohuò ,V-sep
+交集,jiāojí ,N
+交情,jiāoqíng ,N
+交涉,jiāoshè ,Vi
+交談,jiāotán ,Vi
+焦急,jiāojí ,Vs
+腳本,jiăoběn ,N
+攪和(ㄏㄨㄛˋ),jiăohuò,Vi
+轎車,jiàochē ,N
+叫好,jiàohăo ,Vi
+教官,jiàoguān ,N
+教化,jiàohuà ,V
+教誨,jiàohuĭ,N
+教徒,jiàotú ,N
+教學,jiàoxué,N
+教員,jiàoyuán ,N
+較量,jiàoliàng ,Vi
+皆,jiē ,Adv
+階層,jiēcéng ,N
+階級,jiējí ,N
+街坊,jiēfāng,N
+接管,jiēguăn ,V
+接連,jiēlián ,Adv
+接納,jiēnà ,V
+接洽,jiēqià ,V
+揭幕,jiēmù ,Vp
+揭曉,jiēxiăo ,V
+截,jié ,M / V
+潔白,jiébái ,Vs
+節儉,jiéjiăn ,Vs
+竭力,jiélì ,Adv
+結實(˙ㄕ),jiéshi ,Vs
+結業,jiéyè ,Vp
+結緣,jiéyuán ,Vi
+解答,jiědá ,N
+解放,jiěfàng ,V
+解渴,jiěkě ,Vs
+解剖,jiěpŏu,V
+解說,jiěshuō ,V
+解體,jiětĭ,Vp
+解脫,jiětuō ,V
+解約,jiěyuē ,Vp-sep
+屆,jiè,Vst
+屆時,jièshí ,Adv
+戒,jiè ,V
+戒備,jièbèi ,Vi
+借貸,jièdài ,V
+藉口,jièkŏu ,N
+介入,jièrù ,V
+金魚,jīnyú ,N
+津貼,jīntiē ,N
+緊湊,jĭncòu ,Vs
+緊密,jĭnmì ,Vs
+緊縮,jĭnsuō ,Vi
+謹慎,jĭnshèn ,Vs
+近,jìn ,Det
+勁/勁兒,jìn/jìnr,N
+進場,jìnchăng,Vi
+進度,jìndù ,N
+進而,jìnér ,Conj
+進攻,jìngōng ,V
+進化,jìnhuà ,Vp
+進軍,jìnjūn ,V
+進修,jìnxiū ,V
+進展,jìnzhăn ,Vi
+晉級,jìnjí ,Vp
+禁令,jìnlìng ,N
+精,jīng ,Vs
+精光,jīngguāng ,Vs
+精華,jīnghuá ,N
+精明,jīngmíng ,Vs
+精髓,jīngsuĭ,N
+精緻,jīngzhì ,Vs
+經典,jīngdiăn ,N
+經濟,jīngjì ,Vs
+經書,jīngshū ,N
+驚惶,jīnghuáng ,Vs
+驚奇,jīngqí ,Vs
+驚喜,jīngxĭ,Vs
+驚險,jīngxiăn ,Vs
+鯨魚,jīngyú ,N
+井,jĭng ,N
+警報,jĭngbào ,N
+警覺,jĭngjué ,Vs
+警惕,jĭngtì ,V
+警衛,jĭngwèi ,N
+景觀,jĭngguān ,N
+景氣,jĭngqì ,N
+景物,jĭngwù ,N
+景象,jĭngxiàng ,N
+淨,jìng ,Adv
+敬,jìng ,V
+敬佩,jìngpèi ,Vst
+境地,jìngdì ,N
+靜脈,jìngmài,N
+靜態,jìngtài,N
+競賽,jìngsài ,Vi
+競選,jìngxuăn ,V
+競爭,jìngzhēng,N
+揪,jiū ,V
+糾紛,jiūfēn ,N
+酒店,jiŭdiàn ,N
+酒館,jiŭguăn ,N
+酒精,jiŭjīng ,N
+就,jiù ,Vst
+就緒,jiùxù ,Vs
+救濟,jiùjì ,V
+救援,jiùyuán ,V
+居,jū ,Vst
+局部,júbù ,Det
+局面,júmiàn ,N
+沮喪,jŭsàng,Vs
+舉止,jŭzhĭ,N
+舉重,jŭzhòng ,N
+巨人,jùrén ,N
+拒,jù ,V
+據悉,jùxī ,Conj
+俱全,jùquán ,Vs-pred
+捐獻,juānxiàn ,V
+捐贈,juānzèng ,V
+決賽,juésài ,N
+決議,juéyì ,N
+抉擇,juézé ,N
+絕大多數,juédàduōshù ,Det
+絕跡,juéjī ,Vp
+均,jūn ,Adv
+均衡,jūnhéng ,Vs
+均勻,jūnyún ,Vs
+軍備,jūnbèi ,N
+軍閥,jūnfá ,N
+軍官,jūnguān ,N
+軍艦,jūnjiàn ,N
+開辦,kāibàn ,V
+開導,kāidăo ,V
+開發,kāifā,N
+開飯,kāifàn ,Vp
+開放,kāifàng ,Vs
+開口,kāikŏu ,V-sep
+開闊,kāikuò ,Vs
+開路,kāilù ,V-sep
+開幕,kāimù ,Vp
+開盤,kāipán ,Vp
+開闢,kāipì ,V
+開啟,kāiqĭ,Vpt
+開頭/開頭兒,kāitóu/kāitóur,N
+開銷,kāixiāo ,N
+開業,kāiyè ,Vp
+開展,kāizhăn ,V
+開張,kāizhāng ,Vp
+刊物,kānwù,N
+刊登,kāndēng ,V
+看守,kānshŏu ,V
+康復,kāngfù ,Vp
+慷慨,kāngkăi ,Vs
+扛,káng ,V
+抗爭,kàngzhēng ,Vi
+考場,kăochăng ,N
+考古,kăogŭ ,Vi
+考量,kăoliáng,N
+考生,kăoshēng ,N
+考驗,kăoyàn ,V
+烤肉,kăoròu,N
+靠,kào,Vst
+刻畫/刻劃,kèhuà ,Vi
+科幻,kēhuàn ,Vs
+苛責,kēzé ,V
+殼,ké ,N
+可觀,kěguān ,Vs
+可見,kějiàn ,Conj
+可望,kěwàng ,Vaux
+可行,kěxíng ,Vs
+刻薄,kèbó ,Vs
+刻苦,kèkŭ ,Vs
+刻意,kèyì ,Adv
+客機,kèjī ,N
+課業,kèyè ,N
+克制,kèzhì ,V
+吭聲,kēngshēng ,Vi
+空曠,kōngkuàng ,Vs
+空難,kōngnàn,N
+空談,kōngtán ,Vi
+空運,kōngyùn ,V
+孔,kŏng ,N
+恐嚇,kŏnghè ,V
+恐懼,kŏngjù ,Vs
+口頭,kŏutóu ,N
+口吻,kŏuwěn ,N
+扣除,kòuchú ,V
+苦工,kŭgōng ,N
+苦難,kŭnàn,N
+苦惱,kŭnăo ,Vs
+苦衷,kŭzhōng ,N
+庫存,kùcún ,N
+誇耀,kuāyào ,V
+跨越,kuàyuè ,V
+快活,kuàihuó,Vs
+寬廣,kuānguăng ,Vs
+寬闊,kuānkuò ,Vs
+款,kuăn ,M
+款待,kuăndài ,V
+狂風,kuángfēng ,N
+狂妄,kuángwàng ,Vs
+礦產,kuàngchăn ,N
+礦工,kuànggōng,N
+虧,kuī ,Vp
+昆蟲,kūnchóng ,N
+捆,kŭn ,V
+困,kùn ,Vi
+困境,kùnjìng ,N
+困擾,kùnrăo ,N / Vs
+擴建,kuòjiàn ,V
+擴散,kuòsàn,Vs
+擴張,kuòzhāng ,Vst
+拉票,lāpiào ,V-sep
+臘月,làyuè ,N
+來賓,láibīn ,N
+來得,láide ,Adv
+來客,láikè ,N
+欄,lán,M
+攔,lán ,V
+懶惰,lănduò ,Vs
+懶散,lănsăn,Vs
+朗讀,lăngdú ,V
+朗誦,lăngsòng ,V
+牢,láo ,N
+勞改,láogăi ,Vi
+勞累,láolèi ,Vs
+老人家,lăorénjia ,N
+老天爺,lăotiānyé ,N
+老頭兒/老頭(子),lăotóur/lăotóu(zi) ,N
+老鄉,lăoxiāng ,N
+老子,lăozi,N
+雷,léi ,N
+雷達,léidá ,N
+雷同,léitóng ,Vs
+累積,lěijī,V
+類似,lèisì ,Vst
+冷凍,lěngdòng ,V
+冷汗,lěnghàn ,N
+冷清,lěngqīng ,Vs
+勒索,lèsuŏ ,V
+哩,lī ,Ptc
+黎明,límíng ,N
+罹難,línàn,Vp
+里程,lĭchéng ,N
+理財,lĭcái ,Vi
+理論,lĭlùn ,Vi
+理所當然,lĭsuŏdāngrán,Vs
+理性,lĭxìng ,Vs
+理學,lĭxué ,N
+理智,lĭzhì ,Vs
+禮服,lĭfú ,N
+禮節,lĭjié ,N
+禮貌,lĭmào ,Vs
+力求,lìqiú ,V
+力行,lìxíng ,V
+力學,lìxué ,N
+立國,lìguó ,Vi
+立即,lìjí ,Vs-attr
+立體,lìtĭ,Vs
+利率,lìlǜ ,N
+利弊,lìbì ,N
+例,lì ,Prep
+歷屆,lìjiè ,N
+歷來,lìlái ,N
+歷年,lìnián ,N
+聯,lián ,N / V
+聯盟,liánméng ,N
+聯繫/連繫,liánxì ,V
+聯想,liánxiăng ,V
+連帶,liándài ,Vs-attr
+連結/聯結,liánjié ,V
+連任,liánrèn ,Vst
+連線,liánxiàn ,V-sep
+廉價,liánjià ,Vs
+廉潔,liánjié ,Vs
+臉龐,liănpáng ,N
+臉譜,liănpŭ ,N
+良機,liángjī ,N
+兩極,liăngjí ,N
+兩口子,liăngkŏuzi ,N
+遼闊,liáokuò ,Vs
+列,liè ,V
+列車,lièchē ,N
+列國,lièguó ,N
+列入,lièrù ,Vst
+獵人,lièrén ,N
+烈士,lièshì ,N
+臨,lín ,Adv / Prep
+臨床,línchuáng ,Vs-attr
+鄰里,línlĭ,N
+鈴,líng ,N
+靈,líng ,Vs
+靈感,línggăn ,N
+靈驗,língyàn ,Vs
+領隊,lĭngduì ,N
+領會,lĭnghuì ,Vst
+領悟,lĭngwù ,Vpt
+令,lìng ,V
+另,lìng ,Adv
+流程,liúchéng ,N
+流傳,liúchuán ,V
+流落,liúluò ,Vi
+流氓,liúmáng ,N
+流失,liúshī ,Vst
+流水,liúshuĭ,N
+流通,liútōng ,Vi
+流星,liúxīng ,N
+流域,liúyù ,N
+柳樹,liŭshù ,N
+籠(子),lóng(zi) ,N
+籠罩,lóngzhào ,Vs
+壟斷,lŏngduàn ,V
+樓房,lóufáng ,N
+漏,lòu,Vpt
+爐(子),lú(zi) ,N
+陸地,lùdì ,N
+路過,lùguò ,V
+露天,lùtiān ,N
+錄影,lùyĭng ,V-sep
+錄影機,lùyĭngjī,N
+輪廓,lúnkuò ,N
+倫理,lúnlĭ,N
+淪陷,lúnxiàn ,Vp
+論點,lùndiăn ,N
+卵,luăn ,N
+囉嗦/囉唆,luōsuō ,Vs
+鑼,luó ,N
+邏輯,luójí ,N
+落得,luòdé ,Vst
+落魄,luòtuò,Vs
+落選,luòxuăn ,Vp
+駱駝,luòtuó,N
+驢,lǘ,N
+鋁,lǚ ,N
+旅費,lǚfèi ,N
+旅途,lǚtú ,N
+履歷,lǚlì,N
+履行,lǚxíng ,V
+略,lüè ,Adv
+麻醉,mázuì ,V
+馬鈴薯,mălíngshŭ ,N
+埋伏,máifú ,Vi
+買賣,măimài ,N
+買主,măizhŭ ,N
+邁,mài ,V
+邁進,màijìn ,Vi
+麥(子),mài(zi) ,N
+瞞,mán ,V
+蠻橫,mánhèng  ,Vs
+滿懷,mănhuái ,Vst
+漫長,màncháng ,Vs
+蔓延,mànyán ,Vs
+盲從,mángcóng ,Vs
+盲人,mángrén ,N
+茫然,mángrán ,Vs
+毛毯,máotăn ,N
+茂密,màomì ,Vs
+冒險,màoxiăn ,Vi
+枚,méi ,M
+眉毛/眉,méimáo/méi,N
+眉頭,méitóu ,N
+每每,měiměi ,Adv
+美滿,měimăn ,Vs
+悶,mēn ,Vs
+門戶,ménhù ,N
+蒙,méng ,Vst
+猛,měng ,Adv
+猛烈,měngliè,Vs
+夢見,mèngjiàn ,Vpt
+謎,mí ,N
+謎語,míyŭ ,N
+迷宮,mígōng ,N
+迷惑,míhuò ,Vs
+迷戀,míliàn ,Vst
+彌補,míbŭ ,V
+密集,mìjí ,Vs
+蜜,mì ,N
+鳴,míng ,Vi
+明白,míngbái ,Adv
+明理,mínglĭ,Vs
+明日,míngrì ,N
+明智,míngzhì ,Vs
+名額,míngé ,N
+名號,mínghào ,N
+名氣,míngqì ,N
+名勝,míngshèng ,N
+名聲,míngshēng ,N
+名堂,míngtáng ,N
+名下,míngxià ,N
+冥想,míngxiăng ,Vi
+命名,mìngmíng ,V-sep
+命中,mìngzhòng,Vpt
+綿延,miányán ,Vst
+勉強,miănqiăng ,V
+免稅,miănshuì ,Vs
+免疫,miănyì ,Vs
+面孔,miànkŏng ,N
+描繪,miáohuì ,V
+描述,miáoshù,V
+民俗,mínsú ,N
+民營,mínyíng ,Vs-attr
+敏感,mĭngăn ,Vs
+敏捷,mĭnjié ,Vs
+滅,miè ,V
+模範,mófàn  ,N
+模具,mójù ,N
+模式,móshì ,N
+魔術,móshù ,N
+末期,mòqí ,N
+墨,mò ,N
+沒落,mòluò ,Vs
+沒收,mòshōu ,V
+默默/默,mòmò ,Adv
+默契,mòqì ,N
+漠視,mòshì,V
+謀生,móushēng ,Vi
+某些,mŏuxiē ,Det
+畝,mŭ ,M
+木材,mùcái ,N
+木刻,mùkē ,N
+木料,mùliào ,N
+木偶,mùŏu ,N
+沐浴,mùyù ,Vi
+目睹,mùdŭ ,Vpt
+目光,mùguāng ,N
+目擊,mùjí ,Vpt
+牧場,mùchăng ,N
+幕,mù ,N
+募集,mùjí ,V
+拿,ná ,Prep
+納悶,nàmèn ,Vs
+納入,nàrù ,V
+納稅,nàshuì ,V-sep
+乃/乃是,năi/năishì ,Adv
+耐,nài ,Vs-pred
+耐力,nàilì ,N
+男方,nánfāng ,N
+南極洲,nánjízhōu,N
+難度,nándù ,N
+難關,nánguān ,N
+難免,nánmiăn ,Vs
+難題,nántí ,N
+難民,nànmín,N
+囊括,nángguā ,V
+腦海,năohăi ,N
+腦力,năolì ,N
+內閣,nèigé ,N
+內涵,nèihán ,N
+內銷,nèixiāo ,Vs-attr
+內在,nèizài,N
+內戰,nèizhàn ,N
+內政,nèizhèng ,N
+能量,néngliàng ,N
+擬,nĭ,V
+擬定,nĭdìng ,V
+念頭,niàntou,N
+娘,niáng ,N
+娘家,niángjiā,N
+凝固,nínggù ,Vp
+凝結,níngjié ,V
+凝聚,níngjù ,V
+凝視,níngshì ,V
+扭轉,niŭzhuăn ,V
+農具,nóngjù ,N
+農田,nóngtián ,N
+農作物,nóngzuòwù ,N
+奴隸,núlì ,N
+努力,nŭlì,N
+怒氣,nùqì ,N
+挪,nuó ,V
+懦弱,nuòruò ,Vs
+諾言,nuòyán ,N
+女方,nǚfāng ,N
+虐待,nüèdài ,V
+趴,pā ,Vi
+拍馬屁,pāimăpì ,Vi
+拍攝,pāishè ,V
+拍子,pāizi ,N
+排除,páichú ,V
+排擠,páijĭ,V
+排名,páimíng ,Vi
+派出所,pàichūsuŏ ,N
+派遣,pàiqiăn ,V
+派頭,pàitóu ,N
+判,pàn,V
+盼,pàn ,Vst
+旁人,pángrén ,N
+旁聽,pángtīng ,V
+拋,pāo ,V
+拋棄,pāoqì ,V
+跑道,păodào ,N
+泡,pào ,M
+泡沫,pàomò ,N
+陪伴,péibàn,V
+培訓,péixùn ,V
+培育,péiyù ,V
+配,pèi ,V / Vs
+配給,pèijĭ,V
+配音,pèiyīn ,V-sep
+噴漆,pēnqī ,V-sep
+盆地,péndì ,N
+蓬勃,péngbó ,Vs
+捧場,pěngchăng ,Vi
+批發,pīfā  ,V
+批准,pīzhŭn ,Vpt
+疲憊,píbèi ,Vs
+匹,pĭ,M
+譬如/譬如說,pìrú/pìrúshuō,Prep
+偏差,piānchā,N
+便宜,piányí,N / Vst
+片刻,piànkè ,N
+票,piào ,M
+拼,pīn ,V
+貧苦,pínkŭ ,Vs
+貧民,pínmín ,N
+品味,pĭnwèi ,N
+品種,pĭnzhŏng ,N
+平凡,píngfán ,Vs
+平面,píngmiàn ,N
+平穩,píngwěn ,Vs
+平行,píngxíng ,Vs
+評估,pínggū ,V
+評價,píngjià ,N
+評論,pínglùn ,V
+潑,pō ,V
+婆家,pójiā ,N
+破案,pòàn ,V-sep
+破產,pòchăn ,Vp
+破除,pòchú ,V
+破獲,pòhuò ,V
+破例,pòlì ,Vp-sep
+破碎,pòsuì ,Vs
+迫害,pòhài ,V
+魄力,pòlì ,N
+樸素,púsù ,Vs
+曝光,pùguāng ,Vp
+暴露,pùlù ,Vs
+漆,qī ,N
+淒涼,qīliáng ,Vs
+欺侮,qīwŭ ,V
+奇觀,qíguān ,N
+奇蹟,qíjī ,N
+奇妙,qímiào ,Vs
+奇異,qíyì ,Vs
+期貨,qíhuò ,N
+旗幟,qízhì ,N
+乞丐,qĭgài ,N
+啟,qĭ,Vi
+啟發,qĭfā ,V
+啟示,qĭshì ,N
+啟事,qĭshì ,N
+起步,qĭbù ,Vi
+起伏,qĭfú ,Vi
+起碼,qĭmă ,Adv
+起源,qĭyuán ,N
+氣概,qìgài ,N
+氣管,qìguăn ,N
+氣派,qìpài,Vs
+氣勢,qìshì ,N
+氣體,qìtĭ,N
+氣壓,qìyā ,N
+契機,qìjī ,N
+棄權,qìquán ,Vi
+恰當,qiàdàng ,Vs
+恰好,qiàhăo ,Adv
+恰恰,qiàqià ,Adv
+洽商,qiàshāng ,Vi
+洽談,qiàtán ,Vi
+鉛,qiān ,N
+牽連,qiānlián ,Vst
+簽署,qiānshù ,V
+千萬,qiānwàn,Det
+謙遜,qiānxùn ,Vs
+前輩,qiánbèi ,N
+前程,qiánchéng ,N
+前後,qiánhòu ,N
+前景,qiánjĭng ,N
+前科,qiánkē ,N
+前提,qiántí ,N
+潛藏,qiáncáng ,Vi
+潛力,qiánlì ,N
+虔誠,qiánchéng ,Vs
+淺薄,qiănbó ,Vs
+淺顯,qiănxiăn ,Vs
+腔調,qiāngdiào ,N
+牆角,qiángjiăo ,N
+強勁,qiángjìng ,Vs
+強求,qiăngqiú ,V
+強權,qiángquán ,N
+強壯,qiángzhuàng ,Vs
+瞧不起,qiáobùqĭ,Vst
+橋樑/橋梁,qiáoliáng ,N
+巧合,qiăohé ,Vs
+俏,qiào ,Vs
+翹,qiào ,Vs
+峭壁,qiàobì ,N
+翹課,qiàokè ,V-sep
+切磋,qiēcuō ,V
+且,qiě ,Adv
+切實,qièshí ,Vs
+竊賊,qièzéi ,N
+親,qīn ,Vs
+親熱,qīnrè ,Vs
+親身,qīnshēn ,Adv
+親生,qīnshēng ,Vs-attr
+侵犯,qīnfàn ,V
+侵略,qīnlüè ,V
+侵蝕,qīnshí ,V
+侵襲,qīnxí ,V
+欽佩,qīnpèi ,Vst
+琴,qín ,N
+勤奮,qínfèn ,Vs
+青春,qīngchūn ,N
+青翠,qīngcuì ,Vs
+青蛙,qīngwā ,N
+清澈,qīngchè ,Vs
+清潔,qīngjié ,Vs
+清靜,qīngjìng ,Vs
+清廉,qīnglián ,Vs
+清幽,qīngyōu ,Vs
+清掃,qīngsăo ,V
+傾向,qīngxiàng ,N
+輕薄,qīngbó ,Vs
+輕蔑,qīngmiè ,Vs
+輕易,qīngyì ,Adv
+情報,qíngbào ,N
+情操,qíngcāo ,N
+情婦,qíngfù ,N
+情節,qíngjié ,N
+情景,qíngjĭng ,N
+情侶,qínglǚ ,N
+情趣,qíngqù ,N
+慶幸,qìngxìng ,Vs
+丘陵,qiūlíng ,N
+求學,qiúxué ,Vi
+求助,qiúzhù ,Vi
+屈服,qūfú ,Vs
+趨勢,qūshì ,N
+渠道,qúdào ,N
+取材,qŭcái ,Vs
+取締,qŭdì ,V
+取樣,qŭyàng ,N
+取悅,qŭyuè ,V
+趣味,qùwèi ,N
+圈,quān ,V
+圈子,quānzi ,N
+拳,quán ,M
+全力,quánlì ,Adv
+全盤,quánpán ,Det
+權力,quánlì ,N
+權威,quánwēi ,N
+權益,quányì ,N
+泉源,quányuán ,N
+勸導,quàndăo ,V
+勸告,quàngào ,N
+缺陷,quēxiàn ,N
+確保,quèbăo ,V
+確切,quèqiè ,Vs
+確實,quèshí ,Adv
+群島,qúndăo,N
+群居,qúnjū ,Vs
+染料,rănliào ,N
+嚷,răng ,Vi
+饒,ráo ,V
+熱潮,rècháo ,N
+熱帶,rèdài ,N
+熱水瓶,rèshuĭpíng ,N
+仁愛,rénài ,N
+人次,réncì ,N
+人道,réndào ,N
+人禍,rénhuò ,N
+人際,rénjì,N
+人情,rénqíng ,N
+人群,rénqún ,N
+人士,rénshì ,N
+人手,rénshŏu ,N
+人選,rénxuăn ,N
+人造,rénzào ,Vs-attr
+忍痛,rěntòng ,Vs
+任,rèn ,M
+任期,rènqí ,N
+任意,rènyì ,Adv
+認錯,rèncuò ,Vp
+認定,rèndìng ,V
+日程,rìchéng ,N
+日光燈,rìguāngdēng ,N
+日益,rìyì ,Adv
+容量,róngliàng ,N
+容納,róngnà ,Vst
+容器,róngqì ,N
+容許,róngxŭ ,V
+溶,róng ,Vs
+溶化,rónghuà ,Vp
+融合,rónghé ,V
+融洽,róngqià,Vs
+榮譽,róngyù ,N
+揉,róu ,V
+柔軟,róuruăn ,Vs
+肉麻,ròumá ,Vs
+肉體,ròutĭ,N
+如此,rúcĭ,Adv
+儒家,rújiā ,N
+入超,rùchāo,Vs
+入口,rùkŏu ,Vi
+入世,rùshì ,Vs
+軟弱,ruănruò ,Vs
+軟體,ruăntĭ,N
+若,ruò ,Conj
+若干,ruògān ,Det
+撒謊,sāhuăng ,V-sep
+撒,să ,V
+灑,să ,V
+賽,sài ,V
+散文,sănwén ,N
+散布/散佈,sànbù ,V
+喪事,sāngshì ,N
+嗓子,săngzi ,N
+喪生,sàngshēng ,Vp
+騷動,sāodòng ,Vi
+嫂子,săozi ,N
+色澤,sèzé ,N
+剎(ㄕㄚ)車/煞車,shāchē ,V-sep
+沙啞,shāyă ,Vs
+傻瓜,shăguā ,N
+山峰,shānfēng ,N
+山谷,shāngŭ ,N
+山脈,shānmài  ,N
+閃電,shăndiàn ,N
+閃爍,shănshuò ,Vi
+閃耀,shănyào ,Vs
+擅長,shàncháng ,Vst
+傷害,shānghài,N
+傷口,shāngkŏu ,N
+傷亡,shāngwáng ,Vp
+商榷,shāngquè ,Vi
+商討,shāngtăo ,V
+賞,shăng ,V
+尚,shàng ,Adv
+上吊,shàngdiào ,Vi
+上好,shànghăo ,Vs-attr
+上進,shàngjìn ,Vs
+上空,shàngkōng ,N
+上路,shànglù ,Vp
+上門,shàngmén ,Vi
+上司,shàngsī ,N
+上下,shàngxià ,N
+上旬,shàngxún ,N
+上演,shàngyăn ,V
+上癮,shàngyĭn ,Vp
+上漲,shàngzhăng,Vp
+燒香,shāoxiāng ,V-sep
+奢侈,shēchĭ,Vs
+奢望,shēwàng ,Vst
+設,shè ,V
+設施,shèshī ,N
+設想,shèxiăng ,Vi
+射擊,shèjí ,V
+射手,shèshŏu ,N
+涉及,shèjí ,Vpt
+涉嫌,shèxián ,Vst
+社論,shèlùn ,N
+攝取,shèqŭ ,V
+攝氏,shèshì ,N
+攝影機,shèyĭngjī,N
+深奧,shēnào ,Vs
+深沉,shēnchén ,Vs
+深度,shēndù ,N
+深厚,shēnhòu ,Vs
+深切,shēnqiè ,Vs
+深入,shēnrù ,V
+深造,shēnzào ,Vi
+身段,shēnduàn ,N
+身教,shēnjiào ,N
+身為,shēnwéi,Vst
+身子,shēnzi ,N
+伸張,shēnzhāng ,V
+神,shén ,Vs
+神情,shénqíng ,N
+審核,shěnhé ,V
+審判,shěnpàn ,V
+審慎,shěnshèn ,Vs
+審議,shěnyì ,V
+甚,shèn ,Adv
+滲入,shènrù ,V
+生火,shēnghuŏ ,V-sep
+生理,shēnglĭ,N
+生平,shēngpíng ,N
+生氣,shēngqì ,N
+生前,shēngqián ,N
+生人,shēngrén ,N
+生死,shēngsĭ,N
+生態,shēngtài ,N
+生物,shēngwù ,N
+生效,shēngxiào ,Vp
+生硬,shēngyìng ,Vs
+生育,shēngyù,N / V
+生殖,shēngzhí ,Vi
+升遷,shēngqiān ,Vi
+升值,shēngzhí ,Vp
+聲稱,shēngchēng ,V
+聲明,shēngmíng ,N
+聲勢,shēngshì ,N
+省,shěng,N
+省事,shěngshì ,Vs
+盛,shèng ,Vs
+盛情,shèngqíng ,N
+盛行,shèngxíng ,Vs
+盛裝,shèngzhuāng ,Vs
+勝地,shèngdì ,N
+聖賢,shèngxián ,N
+失,shī ,Vpt
+失靈,shīlíng ,Vp
+失落,shīluò ,Vs
+失明,shīmíng ,Vp
+失事,shīshì ,Vp
+失手,shīshŏu ,Vs
+失蹤,shīzōng ,Vp
+師範,shīfàn ,Vs-attr
+施肥,shīféi ,V-sep
+施行,shīxíng ,V
+屍體,shītĭ,N
+石膏,shígāo ,N
+十足,shízú ,Vs
+拾,shí ,V
+時光,shíguāng ,N
+時節,shíjié ,N
+時髦,shímáo ,Vs
+時效,shíxiào ,N
+實地,shídì ,Adv
+實踐,shíjiàn ,V
+實況,shíkuàng ,N
+實例,shílì ,N
+實習,shíxí ,Vi
+實證,shízhèng ,N
+實質,shízhí ,N
+屎,shĭ,N
+史料,shĭliào ,N
+使喚,shĭhuàn ,V
+使節,shĭjié ,N
+使勁,shĭjìng ,Vi
+使命,shĭmìng ,N
+士兵,shìbīng ,N
+仕女,shìnǚ ,N
+示範,shìfàn ,Vi
+市面,shìmiàn ,N
+市容,shìróng ,N
+世代,shìdài ,N
+世間,shìjiān ,N
+世事,shìshì ,N
+試卷,shìjuàn ,N
+試圖,shìtú ,Vaux
+逝世,shìshì ,Vp
+勢必,shìbì ,Adv
+事故,shìgù ,N
+事變,shìbiàn ,N
+事態,shìtài ,N
+事務,shìwù ,N
+事宜,shìyí ,N
+釋放,shìfàng ,V
+嗜好,shìhào ,N
+視為,shìwéi,V
+適宜,shìyí ,Vs
+適中,shìzhōng ,Vs
+收藏,shōucáng ,V
+收買,shōumăi ,V
+收縮,shōusuō ,Vi
+收聽,shōutīng ,V
+收益,shōuyì ,N
+手冊,shŏucè ,N
+手槍,shŏuqiāng ,N
+手勢,shŏushì ,N
+守,shŏu,V
+守護,shŏuhù ,V
+首府,shŏufŭ ,N
+首領,shŏulĭng ,N
+首席,shŏuxí ,N
+首飾,shŏushì ,N
+首先,shŏuxiān,Conj
+首長,shŏuzhăng,N
+受害,shòuhài ,Vp
+受訓,shòuxùn ,V-sep
+售貨員,shòuhuòyuán ,N
+授課,shòukè ,V-sep
+狩獵,shòuliè ,V
+壽星,shòuxīng ,N
+疏導,shūdăo ,V
+疏散,shūsàn,V
+梳,shū ,V
+書本,shūběn ,N
+書面,shūmiàn ,N
+書寫,shūxiě ,V
+舒暢,shūchàng ,Vs
+舒展,shūzhăn ,V
+輸血,shūxiě ,V-sep
+束縛,shùfú ,V
+樹苗,shùmiáo ,N
+數據,shùjù ,N
+率,shuài ,V
+霜,shuāng ,N
+雙重,shuāngchóng ,Vs-attr
+雙打,shuāngdă ,N
+爽快,shuăngkuài ,Vs
+水道,shuĭdào ,N
+水稻,shuĭdào ,N
+水晶,shuĭjīng ,N
+水庫,shuĭkù ,N
+水力,shuĭlì ,N
+水泥,shuĭní ,N
+水源,shuĭyuán ,N
+水蒸氣,shuĭzhēngqì ,N
+順從,shùncóng,Vs
+順應,shùnyìng,Vst
+瞬間,shùnjiān ,N
+說謊,shuōhuăng ,V-sep
+說笑,shuōxiào ,Vi
+思潮,sīcháo ,N
+思念,sīniàn ,Vst
+思維,sīwéi ,N
+絲毫,sīháo ,Det
+司令,sīlìng ,N
+斯文,sīwén ,Vs
+私心,sīxīn ,N
+賜,sì ,V
+似的/似地,sìde,nan
+松樹/松,sōngshù/sōng ,N
+慫恿,sŏngyŏng ,V
+搜集,sōují ,V
+俗稱,súchēng ,Vst
+俗語,súyŭ ,N
+訴苦,sùkŭ ,Vi
+素質,sùzhí ,N
+算命,suànmìng ,V-sep
+算術,suànshù ,N
+雖說,suīshuō ,Conj
+隨,suí ,Adv / Prep
+隨後,suíhòu ,N
+隨即,suíjí ,Adv
+隨身,suíshēn ,Adv
+隨同,suítóng ,Prep
+隧道,suìdào ,N
+歲月,suìyuè ,N
+損,sŭn ,V
+損害,sŭnhài ,V
+損壞,sŭnhuài ,V
+損傷,sŭnshāng ,Vst
+縮小,suōxiăo ,Vp
+所得,suŏdé,N
+所在,suŏzài ,N
+索賠,suŏpéi ,Vi
+瑣碎,suŏsuì ,Vs
+他人,tārén ,N
+塔,tă ,N
+踏實,tàshí ,Vs
+台階,táijiē ,N
+太平,tàipíng ,Vs
+態勢,tàishì ,N
+貪,tān ,Vs
+貪心,tānxīn ,Vs
+痰,tán ,N
+談論,tánlùn ,V
+彈性,tánxìng ,N
+坦克,tănkè ,N
+坦然,tănrán ,Vs
+探病,tànbìng ,V-sep
+探究,tànjiù ,V
+探索,tànsuŏ ,V
+探望,tànwàng ,V
+探險,tànxiăn ,Vi
+堂堂,tángtáng ,Vs
+倘若,tăngruò ,Conj
+陶器,táoqì ,N
+逃生,táoshēng ,Vi
+逃稅,táoshuì ,V-sep
+淘汰,táotài ,V
+套房,tàofáng,N
+套裝,tàozhuāng ,N
+特此,tècĭ,Adv
+特區,tèqū ,N
+特權,tèquán ,N
+特約,tèyuē ,Vs-attr
+特徵,tèzhēng,N
+疼愛,téngài ,Vst
+剔除,tīchú ,V
+啼,tí ,Vi
+提拔,tíbá ,V
+提倡,tíchàng ,V
+提出,tíchū ,Vpt
+提及,tíjí ,V
+提名,tímíng ,V
+提升/提昇,tíshēng ,V
+提議,tíyì ,V
+體操,tĭcāo ,N
+體格,tĭgé ,N
+體積,tĭjī ,N
+體諒,tĭliàng,Vst
+體面,tĭmiàn ,Vs
+體系,tĭxì ,N
+體質,tĭzhí ,N
+替代,tìdài ,Vst
+添,tiān ,V
+天敵,tiāndí ,N
+天然氣,tiānránqì ,N
+天性,tiānxìng ,N
+天災,tiānzāi ,N
+田地,tiándì ,N
+田徑,tiánjìng ,N
+甜美,tiánměi ,Vs
+挑剔,tiāotī,V
+調和,tiáohé ,V / Vs
+調節,tiáojié ,V
+調皮,tiáopí ,Vs
+條例,tiáolì ,N
+挑戰,tiăozhàn,N
+聽寫,tīngxiě ,V
+停頓,tíngdùn ,Vi
+停留,tíngliú ,Vi
+停滯,tíngzhì ,Vi
+通,tōng ,M
+通報,tōngbào ,V
+通車,tōngchē ,Vp
+通稱,tōngchēng ,Vst
+通貨膨脹,tōnghuòpéngzhàng ,Vs
+通緝,tōngqì ,V
+通行,tōngxíng ,Vi
+通用,tōngyòng ,Vs-attr
+同伴,tóngbàn ,N
+同化,tónghuà ,V
+同鄉,tóngxiāng ,N
+同心,tóngxīn ,Vs
+同性戀,tóngxìngliàn ,N
+同業,tóngyè ,N
+統計,tŏngjì,N
+統統,tŏngtŏng ,Adv
+統制,tŏngzhì ,V
+痛恨,tònghèn ,Vst
+偷渡,tōudù ,Vi
+偷懶,tōulăn ,Vs
+投保,tóubăo ,V
+投機,tóujī ,Vs
+投入,tóurù ,Vs
+透明,tòumíng ,Vs
+徒弟,túdì ,N
+突擊,tújí ,V
+突兀,túwù ,Vs
+塗,tú ,V
+圖,tú ,V
+圖表,túbiăo,N
+圖騰,túténg ,N
+土壤,tŭrăng ,N
+團,tuán,M
+團聚,tuánjù ,Vs
+團員,tuányuán ,N
+推測,tuīcè ,V
+推崇,tuīchóng ,Vst
+推出,tuīchū ,Vpt
+推選,tuīxuăn ,V
+退化,tuìhuà ,Vp
+吞吞吐吐,tūntūntŭtŭ ,Vi
+托,tuō ,V
+拖累,tuōlèi ,V
+拖延,tuōyán ,Vst
+脫身,tuōshēn ,Vp
+脫手,tuōshŏu ,Vp
+外號,wàihào ,N
+外力,wàilì ,N
+外貿,wàimào ,N
+外線,wàixiàn ,N
+外銷,wàixiāo ,V
+外遇,wàiyù ,N
+外在,wàizài ,N
+外資,wàizī ,N
+彎曲,wānqū ,Vs
+完備,wánbèi ,Vs
+玩弄,wánnòng ,V
+頑強,wánqiáng ,Vs
+挽,wăn ,V
+挽救,wănjiù ,V
+萬分,wànfēn ,Adv
+萬事,wànshì,N
+萬歲,wànsuì ,Vs
+萬萬,wànwàn ,Adv
+萬物,wànwù ,N
+惋惜,wànxí ,Vs
+亡國,wángguó ,Vp
+往來,wănglái ,Vi
+旺季,wàngjì ,N
+旺盛,wàngshèng ,Vs
+威風,wēifēng ,Vs
+威力,wēilì ,N
+萎縮,wēisuō,Vs
+為,wéi ,Vst
+為人,wéirén,N
+為生,wéishēng ,Vs
+為首,wéishŏu ,Vs
+為止,wéizhĭ,N
+違背,wéibèi ,Vpt
+違約,wéiyuē ,V-sep
+危害,wéihài ,V
+圍巾,wéijīn ,N
+圍牆,wéiqiáng ,N
+圍繞,wéirào ,V
+微弱,wéiruò ,Vs
+微小,wéixiăo ,Vs
+胃,wèi ,N
+胃口,wèikŏu ,N
+未必,wèibì ,Adv
+未婚夫,wèihūnfū ,N
+未婚妻,wèihūnqī ,N
+未免,wèimiăn ,Adv
+衛生,wèishēng,N
+溫帶,wēndài ,N
+溫習,wēnxí ,V
+溫馴,wēnxún ,Vs
+瘟疫,wēnyì ,N
+文明,wénmíng,N
+文壇,wéntán ,N
+文獻,wénxiàn ,N
+聞名,wénmíng ,Vst
+穩健,wěnjiàn ,Vs
+紊亂,wènluàn ,Vs
+問世,wènshì ,Vp
+臥,wò ,Vi
+烏龜/龜,wūguī/guī ,N
+烏鴉,wūyā ,N
+汙染,wūrăn,N
+無比,wúbĭ,Vs
+無線電,wúxiàndiàn ,N
+無形,wúxíng,Vs
+無疑,wúyí ,Adv
+五金,wŭjīn ,N
+武力,wŭlì ,N
+武士,wŭshì ,N
+武裝,wŭzhuāng ,N
+侮辱,wŭrù ,V
+物產,wùchăn ,N
+物品,wùpĭn ,N
+物體,wùtĭ,N
+物資,wùzī ,N
+誤差,wùchā,N
+誤解,wùjiě ,Vst
+務實,wùshí ,Vs
+西服,xīfú ,N
+西洋,xīyáng ,N
+西醫,xīyī ,N
+溪流,xīliú ,N
+席,xí ,M
+席位,xíwèi ,N
+錫,xí ,N
+襲擊,xíjí ,V
+昔日,xírì  ,N
+習題,xítí ,N
+洗禮,xĭlĭ,N
+喜氣,xĭqì ,N
+喜悅,xĭyuè ,Vs
+戲曲,xìqŭ ,N
+瑕疵,xiácī ,N
+峽谷,xiágŭ ,N
+狹小,xiáxiăo ,Vs
+狹窄,xiázhăi ,Vs
+下筆,xiàbĭ,Vi
+下跌,xiàdié ,Vp
+下滑,xiàhuá,Vp
+下列,xiàliè ,Vs-attr
+下水,xiàshuĭ,V-sep
+下水道,xiàshuĭdào ,N
+下旬,xiàxún ,N
+掀,xiān ,V
+仙丹,xiāndān ,N
+先後,xiānhòu ,N
+先進,xiānjìn ,N
+先驅,xiānqū ,N
+先天,xiāntiān ,Vs-attr
+鮮明,xiānmíng ,Vs
+鮮艶/鮮豔,xiānyàn ,Vs
+纖維,xiānwéi ,N
+嫌疑,xiányí ,N
+顯現,xiănxiàn ,Vst
+限度,xiàndù ,N
+憲法,xiànfă ,N
+線路,xiànlù ,N
+陷入,xiànrù ,V
+獻身,xiànshēn ,V-sep
+現今,xiànjīn,N
+現行,xiànxíng ,Vs-attr
+現狀,xiànzhuàng ,N
+相傳,xiāngchuán ,Vi
+相仿,xiāngfăng ,Vs
+相符,xiāngfú ,Vs
+相繼,xiāngjì ,Adv
+相配,xiāngpèi ,Vs
+鄉土,xiāngtŭ ,Vs
+香皂,xiāngzào ,N
+鑲,xiāng ,V
+想開,xiăngkāi ,Vp
+響亮,xiăngliàng ,Vs
+向,xiàng ,Adv
+嚮導,xiàngdăo ,N
+嚮往,xiàngwăng ,Vst
+象徵,xiàngzhēng ,N / Vst
+消毒,xiāodú ,V-sep
+消防,xiāofáng ,Vs-attr
+消耗,xiāohào ,V
+消遣,xiāoqiăn ,N / V
+瀟灑,xiāosă ,Vs
+逍遙,xiāoyáo ,Vs
+小伙子/小夥子,xiăohuŏzi ,N
+效法,xiàofă ,V
+效勞,xiàoláo ,Vi
+效力,xiàolì ,N
+效忠,xiàozhōng ,V
+笑嘻嘻,xiàoxīxī ,Vi
+孝子,xiàozĭ,N
+協辦,xiébàn ,V
+協定,xiédìng ,N
+協會,xiéhuì ,N
+協商,xiéshāng ,V
+協調,xiétiáo ,V / Vs
+協議,xiéyì ,N / V
+血汗,xiěhàn ,N
+血跡,xiějī ,N
+血壓,xiěyā ,N
+寫實,xiěshí ,Vs
+洩氣,xièqì ,Vs
+心愛,xīnài ,Vs-attr
+心軟,xīnruăn ,Vs
+心事,xīnshì,N
+心思,xīnsī ,N
+心酸,xīnsuān ,Vs
+心態,xīntài ,N
+心疼,xīnténg ,Vst
+心胸,xīnxiōng ,N
+辛勤,xīnqín ,Vs
+辛酸,xīnsuān ,Vs
+新潮,xīncháo ,Vs
+新手,xīnshŏu ,N
+新穎,xīnyĭng ,Vs
+信賴,xìnlài ,Vst
+信念,xìnniàn ,N
+信徒,xìntú ,N
+信息,xìnxí ,N
+星辰,xīngchén ,N
+星座,xīngzuò ,N
+興建,xīngjiàn,V
+興隆,xīnglóng ,Vs
+興起,xīngqĭ,Vpt
+行善,xíngshàn ,Vi
+行使,xíngshĭ,V
+行星,xíngxīng ,N
+行政,xíngzhèng ,N
+刑事,xíngshì ,N
+形勢,xíngshì ,N
+形態,xíngtài ,N
+形體,xíngtĭ,N
+形形色色,xíngxíngsèsè ,Vs
+型態,xíngtài ,N
+性,xìng,N
+性能,xìngnéng ,N
+性情,xìngqíng,N
+興致,xìngzhì ,N
+胸,xiōng ,N
+胸口,xiōngkŏu ,N
+修補,xiūbŭ ,V
+修訂,xiūdìng ,V
+修建,xiūjiàn ,V
+修女,xiūnǚ ,N
+修養,xiūyăng ,N
+修築,xiūzhú ,V
+繡,xiù ,V
+虛擬,xūnĭ,V
+虛心,xūxīn ,Vs
+許,xŭ,N
+許多,xŭduō ,Adv
+許久,xŭjiŭ ,N
+許可,xŭkě ,V
+酗酒,xùjiŭ ,Vi
+序幕,xùmù ,N
+敘述,xùshù ,V
+宣稱,xuānchēng ,V
+宣告,xuāngào ,V
+宣示,xuānshì ,V
+宣誓,xuānshì ,Vi
+宣言,xuānyán ,N
+宣揚,xuānyáng ,V
+旋律,xuánlǜ,N
+旋轉,xuánzhuăn ,Vi
+懸殊,xuánshū ,Vs
+懸崖/崖,xuányái/yái  ,N
+選拔,xuănbá ,V
+選購,xuăngòu ,V
+選民,xuănmín ,N
+選票,xuănpiào ,N
+選修,xuănxiū ,V
+學分,xuéfēn ,N
+學科,xuékē ,N
+學年,xuénián ,N
+學識,xuéshì ,N
+學說,xuéshuō ,N
+學徒,xuétú ,N
+學員,xuéyuán ,N
+學制,xuézhì ,N
+雪人,xuěrén ,N
+削弱,xuèruò ,V
+循環,xúnhuán ,N
+巡邏,xúnluó ,Vi
+巡視,xúnshì ,V
+詢問,xúnwèn ,V
+訓,xùn ,V
+押,yā ,V
+鴉片,yāpiàn ,N
+壓歲錢,yāsuìqián ,N
+壓縮,yāsuō ,V
+壓制,yāzhì ,V
+牙科,yákē ,N
+芽,yá ,N
+啞,yă ,Vp
+亞軍,yàjūn ,N
+淹,yān ,V
+言論,yánlùn ,N
+岩石,yánshí ,N
+延遲,yánchí ,Vpt
+延伸,yánshēn ,Vs
+延誤,yánwù ,Vpt
+延續,yánxù ,Vst
+沿海,yánhăi ,N
+沿途,yántú ,N
+沿襲,yánxí ,Vst
+沿用,yányòng ,V
+嚴禁,yánjìn ,V
+嚴厲,yánlì ,Vs
+嚴密,yánmì ,Vs
+演變,yănbiàn ,Vs
+演講,yănjiăng,N
+演說,yănshuō ,N
+演習,yănxí ,Vi
+眼界,yănjiè ,N
+眼看,yănkàn ,V
+衍生,yănshēng ,V
+燕窩,yànwō ,N
+燕(子),yàn(zi) ,N
+央求,yāngqiú ,V
+仰,yăng ,V
+仰慕,yăngmù ,Vst
+養分/養份,yăngfèn  ,N
+養老,yănglăo ,Vs
+養育,yăngyù,V
+邀,yāo ,V
+窯,yáo ,N
+搖晃,yáohuàng,Vi
+謠言,yáoyán,N
+遙遠,yáoyuăn ,Vs
+要點,yàodiăn ,N
+要犯,yàofàn ,N
+藥品,yàopĭn ,N
+業績,yèjī ,N
+依,yī ,Prep
+依舊,yījiù ,Adv
+依據,yījù ,Prep
+依賴,yīlài ,Vst
+依照,yīzhào ,Prep
+醫療,yīliáo,N
+醫術,yīshù ,N
+醫藥,yīyào ,N
+一定,yīdìng,Vs-attr
+一道,yīdào ,Adv
+一度,yīdù ,Adv
+一概,yīgài ,Adv
+一貫,yīguàn ,Vs-attr
+一律,yīlǜ,Adv
+一味,yīwèi ,Adv
+咦,yí ,Ptc
+儀表,yíbiăo ,N
+遺產,yíchăn ,N
+遺傳,yíchuán ,Vst
+遺憾,yíhàn ,Vs
+遺留,yíliú ,V
+遺棄,yíqì ,V
+遺體,yítĭ,N
+遺忘,yíwàng ,Vpt
+遺志,yízhì ,N
+遺址,yízhĭ,N
+疑慮,yílǜ,N
+移植,yízhí ,V
+倚,yĭ,V
+以至/以致/以至於/以致於,yĭzhì/yĭzhìyú  ,Conj
+亦,yì ,Adv / Conj
+一連串,yīliánchuàn ,Vs-attr
+一流,yīliú ,Vs
+一如,yīrú ,Prep
+一心,yīxīn ,Adv
+液體,yètĭ,N
+抑制,yìzhì ,V
+意識到,yìshìdào ,Vpt
+意圖,yìtú ,N
+意味,yìwèi ,Vst
+毅力,yìlì ,N
+翌日,yìrì ,N
+異常,yìcháng ,Vs
+異鄉,yìxiāng ,N
+議定,yìdìng ,V
+議論,yìlùn ,V
+議題,yìtí ,N
+議員,yìyuán ,N
+音,yīn,N
+因果,yīnguŏ ,N
+陰謀,yīnmóu ,N
+陰影,yīnyĭng,N
+銀幕,yínmù,N
+銀色,yínsè ,N
+銀子,yínzi ,N
+引,yĭn ,V
+引導,yĭndăo ,V
+引進,yĭnjìn ,V
+引擎,yĭnqíng ,N
+隱藏,yĭncáng ,V
+隱士,yĭnshì ,N
+隱約,yĭnyuē ,Adv
+印證,yìnzhèng ,V
+櫻桃,yīngtáo ,N
+英勇,yīngyŏng ,Vs
+應,yìng,Prep / V
+鷹/老鷹,yīng/lăoyīng,N
+營地,yíngdì ,N
+營造,yíngzào ,V
+迎,yíng ,V
+迎合,yínghé ,Vst
+影射,yĭngshè ,Vst
+硬,yìng ,Adv
+硬體,yìngtĭ,N
+應變,yìngbiàn ,Vi
+應酬,yìngchóu ,Vi
+應急,yìngjí ,Vs
+應驗,yìngyàn ,Vpt
+應徵,yìngzhēng ,V
+唷,yō ,Ptc
+湧,yŏng ,V
+踴躍,yŏngyuè ,Vs
+用戶,yònghù ,N
+用途,yòngtú ,N
+悠久,yōujiŭ ,Vs
+悠閒,yōuxián ,Vs
+優待,yōudài ,V
+優勢,yōushì ,N
+優先,yōuxiān ,Adv
+優異,yōuyì ,Vs
+鈾,yòu ,N
+由來,yóulái ,N
+遊覽,yóulăn ,V
+油田,yóutián ,N
+油條,yóutiáo ,N
+友愛,yŏuài ,Vst
+有機,yŏujī ,Vs-attr
+有理,yŏulĭ,Vs
+有所,yŏusuŏ,Vst
+有為,yŏuwéi ,Vs
+有限,yŏuxiàn ,Vs
+有形,yŏuxíng ,Vs
+有心人,yŏuxīnrén ,N
+有益,yŏuyì ,Vst
+有意,yŏuyì ,Vaux
+有緣,yŏuyuán ,Vs
+誘惑,yòuhuò,V
+幼稚,yòuzhì ,Vs
+于,yú ,Prep
+於,yú ,Prep
+逾,yú ,Vst
+餘,yú ,N / Vst
+語法,yǔfă ,N
+愚蠢,yúchŭn ,Vs
+輿論,yúlùn ,N
+漁民,yúmín ,N
+予,yŭ ,V
+予以,yŭyĭ,V
+與會,yùhuì ,Vi
+雨季,yŭjì ,N
+語文,yŭwén ,N
+宇宙,yŭzhòu ,N
+愈,yù,Adv
+玉器,yùqì ,N
+預測,yùcè ,V
+預防,yùfáng ,V
+預告,yùgào ,V
+預估,yùgū ,V
+預賽,yùsài ,N
+預約,yùyuē ,V
+寓言,yùyán ,N
+園林,yuánlín ,N
+元氣,yuánqì ,N
+元首,yuánshŏu ,N
+元素,yuánsù ,N
+原,yuán ,Adv
+原形,yuánxíng ,N
+原野,yuányě ,N
+原狀,yuánzhuàng ,N
+原住民,yuánzhùmín,N
+原子,yuánzĭ ,N
+原子彈,yuánzĭdàn ,N
+援助,yuánzhù ,V
+遠景,yuănjĭng ,N
+怨,yuàn ,Vst
+約束,yuēshù ,V
+躍,yuè ,Vi
+樂隊,yuèduì ,N
+運,yùn,V
+運行,yùnxíng ,Vi
+孕婦,yùnfù ,N
+醞釀,yùnniàng ,V
+栽,zāi ,V
+災禍,zāihuò ,N
+災情,zāiqíng ,N
+在場,zàichăng ,Vi
+在世,zàishì ,Vs
+在座,zàizuò ,Vi
+再生,zàishēng ,Vs-attr
+咱,zán ,N
+贊助,zànzhù ,V
+讚嘆/讚歎,zàntàn ,Vi
+贓物,zāngwù ,N
+遭,zāo ,M / Prep / Vst
+遭遇,zāoyù,Vst
+造反,zàofăn ,Vi
+造化,zàohuà ,N
+造物主,zàowùzhŭ ,N
+造型,zàoxíng ,N
+責備,zébèi ,V
+增進,zēngjìn ,V
+增強,zēngqiáng ,Vp
+增值,zēngzhí,Vp
+扎,zhā,V
+炸藥,zhàyào,N
+沾,zhān ,V
+盞,zhăn ,M
+展望,zhănwàng ,Vst
+展現,zhănxiàn ,V
+嶄新,zhănxīn ,Vs-attr
+占據/佔據,zhànjù ,V
+占領/佔領,zhànlĭng ,V
+顫抖,zhàndŏu ,Vi
+戰火,zhànhuŏ ,N
+戰機,zhànjī ,N
+戰亂,zhànluàn ,N
+戰略,zhànlüè ,N
+戰勝,zhànshèng ,V
+戰士,zhànshì ,N
+戰術,zhànshù ,N
+戰線,zhànxiàn ,N
+戰友,zhànyŏu ,N
+戰戰兢兢,zhànzhànjīngjīng ,Vs
+張貼,zhāngtiē ,V
+長子,zhăngzĭ,N
+帳篷,zhàngpéng ,N
+丈,zhàng ,M
+朝氣,zhāoqì ,N
+著想,zháoxiăng ,Vs
+找尋,zhăoxún ,V
+沼澤,zhăozé ,N
+召集,zhàojí ,V
+照例,zhàolì ,Adv
+照耀,zhàoyào ,V
+遮,zhē ,V
+遮蔽,zhēbì ,V
+折騰,zhēténg,V
+針灸,zhēnjiŭ ,Vi
+真情,zhēnqíng ,N
+診斷,zhěnduàn ,V
+診所,zhěnsuŏ ,N
+鎮定,zhèndìng ,Vs
+鎮壓,zhènyā ,V
+振動,zhèndòng ,Vi
+震驚,zhènjīng ,Vs
+陣營,zhènyíng ,N
+蒸,zhēng ,V
+蒸發,zhēngfā ,Vi
+蒸氣,zhēngqì ,N
+爭辯,zhēngbiàn ,Vi
+爭奪,zhēngduó ,V
+爭論,zhēnglùn ,N
+爭氣,zhēngqì ,Vs
+爭議,zhēngyì ,N
+徵收,zhēngshōu ,V
+掙扎,zhēngzhá ,Vi
+整,zhěng ,V
+整頓,zhěngdùn ,V
+整整,zhěngzhěng ,Adv
+正當,zhèngdāng ,Vs
+正面,zhèngmiàn ,Adv
+正統,zhèngtŏng ,N
+正義,zhèngyì ,N
+政績,zhèngjī ,N
+政見,zhèngjiàn ,N
+政權,zhèngquán ,N
+證券,zhèngquàn ,N
+證人,zhèngrén ,N
+掙,zhèng,V
+之內,zhīnèi ,N
+之所以,zhīsuŏyĭ,Conj
+支撐,zhīchēng ,V
+支付,zhīfù ,V
+支配,zhīpèi ,V
+支應,zhīyìng,V
+知足,zhīzú ,Vs
+脂肪,zhīfáng ,N
+織,zhī ,V
+直徑,zhíjìng ,N
+值班,zhíbān ,V-sep
+值錢,zhíqián ,Vs
+殖民,zhímín ,Vi
+質量,zhíliàng ,N
+質疑,zhíyí ,V
+職務,zhíwù ,N
+職責,zhízé ,N
+執照,zhízhào ,N
+執政,zhízhèng ,Vi
+執著,zhízhuó,Vs
+止,zhĭ,N
+只得,zhĭdé,Adv
+指標,zhĭbiāo ,N
+指點,zhĭdiăn ,V
+指揮,zhĭhuī ,N / V
+指控,zhĭkòng ,V
+指南針,zhĭnánzhēn ,N
+指數,zhĭshù ,N
+指望,zhĭwàng ,Vst
+指紋,zhĭwén ,N
+指引,zhĭyĭn ,V
+指正,zhĭzhèng ,V
+至,zhì,Conj / Prep
+至今,zhìjīn ,Adv
+治安,zhìān ,N
+治本,zhìběn ,Vi
+治標,zhìbiāo ,Vi
+治理,zhìlĭ,V
+治療,zhìliáo ,V
+志趣,zhìqù ,N
+志向,zhìxiàng ,N
+致詞,zhìcí ,Vi
+致富,zhìfù ,Vs
+致力,zhìlì ,Vst
+致命,zhìmìng ,Vs
+致意,zhìyì ,Vi
+智力,zhìlì ,N
+制裁,zhìcái ,V
+製品,zhìpĭn ,N
+滯留,zhìliú ,Vi
+中斷,zhōngduàn ,V
+中和,zhōnghé ,V
+中立,zhōnglì ,Vs
+中旬,zhōngxún ,N
+中葉,zhōngyè ,N
+中醫,zhōngyī ,N
+中庸,zhōngyōng ,Vs
+忠實,zhōngshí ,Vs
+衷心,zhōngxīn ,Adv
+終場,zhōngchăng ,N
+終結,zhōngjié ,V
+終究,zhōngjiù ,Adv
+終身,zhōngshēn ,N
+種種,zhŏngzhŏng,Det
+種植,zhòngzhí ,V
+中風,zhòngfēng ,Vp
+中獎,zhòngjiăng ,Vp
+中肯,zhòngkěn,Vs
+中暑,zhòngshŭ ,Vp
+重用,zhòngyòng ,V
+重鎮,zhòngzhèn ,N
+周邊,zhōubiān ,N
+周密,zhōumì ,Vs
+周詳,zhōuxiáng ,Vs
+周遊,zhōuyóu ,V
+周轉,zhōuzhuăn ,V
+皺,zhòu ,Vs
+皺紋,zhòuwén ,N
+株,zhū ,M
+諸多,zhūduō ,Det
+逐,zhú ,Prep / V
+逐步,zhúbù ,Adv
+主導,zhŭdăo ,V
+主管,zhŭguăn ,V
+主見,zhŭjiàn ,N
+主力,zhŭlì ,N
+主流,zhŭliú ,N
+主權,zhŭquán ,N
+主人翁,zhŭrénwēng ,N
+主義,zhŭyì ,N
+主宰,zhŭzăi ,V
+主旨,zhŭzhĭ,N
+主軸,zhŭzhóu ,N
+囑咐,zhŭfù ,V
+矚目,zhŭmù ,Vi
+注定/註定,zhùdìng ,Vaux
+注目,zhùmù ,Vi
+注視,zhùshì ,V
+注重,zhùzhòng ,Vst
+住宿,zhùsù ,Vi
+柱(子),zhù(zi) ,N
+助教,zhùjiào ,N
+助手,zhùshŏu ,N
+佇立,zhùlì ,Vi
+著作,zhùzuò ,N
+駐,zhù ,V
+抓緊,zhuājĭn ,V
+專櫃,zhuānguì ,N
+專員,zhuānyuán ,N
+專制,zhuānzhì ,Vs
+磚,zhuān ,N
+轉動,zhuăndòng ,V
+轉化,zhuănhuà ,Vp
+轉機,zhuănjī ,N
+轉手,zhuănshŏu ,V
+轉眼,zhuănyăn ,Adv
+轉移,zhuănyí ,V
+轉帳,zhuănzhàng ,V-sep
+撰寫,zhuànxiě ,V
+莊嚴,zhuāngyán ,Vs
+裝備,zhuāngbèi ,N
+裝潢,zhuānghuáng ,V
+裝配,zhuāngpèi ,V
+裝運,zhuāngyùn ,V
+裝置,zhuāngzhì ,V
+壯觀,zhuàngguān ,Vs
+壯麗,zhuànglì ,Vs
+狀元,zhuàngyuán ,N
+追捕,zhuībŭ ,V
+追查,zhuīchá ,V
+追究,zhuījiù ,V
+準,zhŭn ,Adv
+準備,zhŭnbèi,N
+準則,zhŭnzé ,N
+准許,zhŭnxŭ ,V
+卓越,zhuóyuè ,Vs
+著手,zhuóshŏu ,Vi
+著眼,zhuóyăn ,Vi
+著重,zhuózhòng ,Vst
+酌量,zhuóliáng ,Adv
+資深,zīshēn ,Vs
+資助,zīzhù ,V
+姿勢,zīshì ,N
+姿態,zītài ,N
+滋味,zīwèi ,N
+子彈,zĭdàn ,N
+子弟,zĭdì ,N
+子孫,zĭsūn ,N
+紫外線,zĭwàixiàn ,N
+自,zì ,Prep
+自稱,zìchēng ,Vst
+自費,zìfèi ,Vi
+自豪,zìháo ,Vs
+自覺,zìjué ,Vst
+自立,zìlì ,Vs
+自滿,zìmăn ,Vs
+自然,zìrán,Adv
+自身,zìshēn ,N
+自行,zìxíng ,Adv
+自制,zìzhì ,Vi
+自治,zìzhì ,Vi
+自傳,zìzhuàn,N
+字體,zìtĭ,N
+字眼/字眼兒,zìyăn/zìyănr,N
+字樣,zìyàng ,N
+宗旨,zōngzhĭ,N
+總裁,zŏngcái ,N
+總得,zŏngděi ,Adv
+總額,zŏngé ,N
+總和,zŏnghé ,N
+總結,zŏngjié ,N
+總經理,zŏngjīnglĭ,N
+總數,zŏngshù ,N
+縱火,zònghuŏ ,V-sep
+縱容,zòngróng,Vst
+縱使,zòngshĭ,Conj
+走廊,zŏuláng ,N
+揍,zòu ,V
+租賃,zūlìn ,V
+祖宗,zŭzōng ,N
+阻擋,zŭdăng ,V
+阻力,zŭlì ,N
+阻撓,zŭnáo ,V
+阻塞,zŭsè ,Vs
+組裝,zŭzhuāng ,V
+鑽研,zuānyán ,V
+嘴唇/嘴脣/唇/脣,zuĭchún/chún ,N
+罪惡,zuìè ,N
+罪名,zuìmíng ,N
+罪行,zuìxìng ,N
+尊,zūn ,M / Vst
+尊嚴,zūnyán ,N
+遵循,zūnxún ,Vst
+作風,zuòfēng ,N
+作怪,zuòguài ,Vi
+作物,zuòwù ,N
+作戰,zuòzhàn ,Vi
+作證/做證,zuòzhèng ,V-sep
+坐牢,zuòláo ,V-sep
+坐鎮,zuòzhèn ,Vi
+座談,zuòtán ,Vi
+座右銘,zuòyòumíng ,N
+
+
+Sheet: 各等詞條數(Entry Number)
+Unnamed: 0,準備1級,準備2級,入門級,基礎級,進階級,高階級,流利級,總計
+各等詞彙量,160.0,234,347,485,1173,2342,2776,7517.0
+累計詞彙量,nan,394,741,1226,2399,4741,7517,nan
+
+
+Sheet: Sheet1
+Unnamed: 0,ＴＯＣＦＬ　２．０詞表,Unnamed: 2,Unnamed: 3,Unnamed: 4,ＴＯＣＦＬ　１．０詞表,Unnamed: 6,Unnamed: 7,Unnamed: 8,兩表詞彙量差異,Unnamed: 10
+nan,等級,等級詞條數,累進詞條數,nan,等級,等級詞條數,累進詞條數,nan,"各等級詞條數差異
+（2.0詞表-1.0詞表）","累進詞條數差異
+（2.0詞表-1.0詞表）"
+nan,準1,160,160,nan,準備1級,146,146,nan,14,14
+nan,準2,233,393,nan,準備2級,176,322,nan,57,71
+nan,入,347,740,nan,入門級,180,502,nan,167,238
+nan,基,485,1225,nan,基礎級,497,999,nan,-12,226
+nan,進,1174,2399,nan,進階級,1482,2481,nan,-308,-82
+nan,高,2342,4741,nan,高階級,2478,4959,nan,-136,-218
+nan,流,2776,7517,nan,流利級,2985,7944,nan,-209,-427
+nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan
+nan,ＴＯＣＦＬ　２．０詞表,nan,nan,nan,國教院詞表,nan,nan,nan,兩表詞彙量差異,nan
+nan,等級,等級詞條數,累進詞條數,nan,等級,等級詞條數,累進詞條數,nan,"各等級詞條數差異
+（TOCFL 2.0詞表-國教院詞表）","累進詞條數差異
+（TOCFL 2.0詞表-國教院詞表）"
+nan,準1,160,160,nan,P,187,187,nan,-27,-27
+nan,準2,233,393,nan,1,214,401,nan,19,-8
+nan,入,347,740,nan,2,403,804,nan,-56,-64
+nan,基,485,1225,nan,3,461,1265,nan,24,-40
+nan,進,1174,2399,nan,4,1420,2685,nan,-246,-286
+nan,高,2342,4741,nan,5,2637,5322,nan,-295,-581
+nan,流,2776,7517,nan,6,4151,9473,nan,-1375,-1956
+nan,nan,nan,nan,nan,7,4997,14470,nan,nan,nan
+nan,nan,nan,nan,nan,nan, ,nan,nan,nan,nan
+nan,《華語八千詞表》詞條數量,《華語八千詞表》等級,《國教院詞表》,《國教院詞表》,nan,nan,nan,nan,nan,nan
+nan,nan,nan,等級,詞條數量,nan,nan,nan,nan,nan,nan
+nan,160,準備級一級詞表,國教Pre-1級詞表,187,nan,nan,nan,nan,nan,nan
+nan,393,準備級二級詞表,國教1級詞表,401,nan,nan,nan,nan,nan,nan
+nan,740,入門級詞表,國教2級詞表,804,nan,nan,nan,nan,nan,nan
+nan,1225,基礎級詞表,國教3級詞表,1265,nan,nan,nan,nan,nan,nan
+nan,2399,進階級詞表,國教4級詞表,2685,nan,nan,nan,nan,nan,nan
+nan,4741,高階級詞表,國教5級詞表,5322,nan,nan,nan,nan,nan,nan
+nan,7517,流利級詞表,國教6級詞表,9473,nan,nan,nan,nan,nan,nan
+nan,nan,nan,國教7級詞表,14470,nan,nan,nan,nan,nan,nan
+
+
+Sheet: 兩岸常用詞語差異表
+華測八千詞條,華測等級,教育部兩岸常用詞語,HSK詞條,HSK等級
+計程車,準2,計程車／出租車／出租汽車／的士,出租車,HSK2-76
+漢堡,入,漢堡／漢堡包,nan,nan
+冰淇淋,入,冰淇淋／冰激凌,nan,nan
+湯匙,入,湯勺,nan,nan
+國小,基,小學,nan,HSK1-406
+衛生紙,基,廁紙,nan,nan
+摩托車,基,摩托車／摩托,摩托,HSK5-515
+機車,基,摩托車／摩托,摩托,HSK5-515
+沙拉,基,沙拉／色拉／沙律,nan,nan
+芒果,基,芒果／檬果,nan,nan
+烏龍茶,基,烏龍茶／青茶,nan,nan
+公尺,進,米,米,HSK3
+米粉,進,米粉／米麵,nan,nan
+水準,進,水平,nan,HSK2-503
+大便,高,大便／大解／解大手,nan,nan
+代溝,高,代溝／代差,nan,nan
+酒會,高,酒會／冷餐會,nan,nan
+手電筒,高,電筒／手電筒／手電筒／電棒兒,nan,nan
+小便,高,小便／小解／小遺／解小手,nan,nan
+宵夜,高,夜宵,nan,nan
+郵差,高,郵差／投遞員／郵遞員,nan,nan
+原子筆,高,圓珠筆,圓珠筆,HSK6-1009
+保齡球,流,保齡球／地滾球,nan,nan
+保全,流,保安／保安員,保安,HSK3-17
+成衣,流,成衣／成服,nan,nan
+道地,流,地道,地道,HSK7-9-830
+墮胎,流,打胎／墮胎／人工流產／人流,nan,nan
+機率,流,概率／或然率／機會率／幾率,概率／幾率,HSK7-9-1246 / HSK7-9-1848
+警衛,流,警衛／警衛員,nan,nan
+哩,流,邁／英里,邁,HSK7-9-2779
+馬鈴薯,流,洋芋／山藥蛋／馬鈴薯／土豆,土豆,HSK5-771
+日光燈,流,日光燈／螢光燈,nan,nan
+套裝,流,套裝／套服,nan,nan
+通貨膨脹,流,通貨膨脹／通脹,nan,nan
+外遇,流,外遇／婚外情／婚外戀,nan,nan
+雪人,流,雪人／雪羅漢,nan,nan
+硬體,流,硬件,硬件,HSK5-910
+nan,nan,nan,nan,nan
+說明：,nan,nan,nan,nan
+1.  教育部兩岸常用詞語：https://dict.concised.moe.edu.tw/appendix.jsp?ID=54&la=0&powerMode=0,nan,nan,nan,nan
+2. 此表僅提供「兩岸用語」參照。華語文能力測驗試題設計參照為〈華語八千詞表〉、〈國教院字詞表〉，不因提供簡體版測驗版本，而更動詞彙用語。,nan,nan,nan,nan
+ ,nan,nan,nan,nan

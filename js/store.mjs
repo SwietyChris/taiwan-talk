@@ -23,6 +23,8 @@ const DEFAULTS = {
   savedWords: [],
   conversations: [],
   toneStats: {}, // pairId -> {pTries, pSum, qTries, qCorrect}
+  cards: {}, // wordKey -> {ef, ivl, n, due} SM-2-lite SRS state
+  translations: {}, // wordKey -> English gloss (Mistral-generated, cached)
 };
 
 let cache = null;
@@ -40,6 +42,8 @@ export function load() {
     savedWords: Array.isArray(data?.savedWords) ? data.savedWords : [],
     conversations: Array.isArray(data?.conversations) ? data.conversations : [],
     toneStats: data?.toneStats && typeof data.toneStats === "object" ? data.toneStats : {},
+    cards: data?.cards && typeof data.cards === "object" ? data.cards : {},
+    translations: data?.translations && typeof data.translations === "object" ? data.translations : {},
   };
   return cache;
 }

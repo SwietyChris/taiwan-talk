@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=9" />
+  <link rel="stylesheet" href="css/style.css?v=10" />
 </head>
 <body>
   <header class="topbar">
@@ -20,6 +20,7 @@
     <nav class="tabs">
       <button class="tab sel" data-view="home" data-i18n="tabChat">💬 聊天</button>
       <button class="tab" data-view="tonelab" data-i18n="tabTone">🎵 聲調實驗室</button>
+      <button class="tab" data-view="cards" data-i18n="tabCards">📇 詞卡</button>
     </nav>
     <button id="btn-settings" class="icon-btn" data-i18n-title="settingsTitle" title="設定 Settings">⚙️</button>
   </header>
@@ -56,7 +57,7 @@
 
     <footer class="foot" data-i18n-html="footer">
       你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v9</b>
+      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v10</b>
     </footer>
   </main>
 
@@ -125,6 +126,64 @@
         <div id="tl-quiz-result" class="tl-quiz-result"></div>
       </div>
     </div>
+  </main>
+
+  <!-- ============ CARDS (flashcards from TOCFL wordlist) ============ -->
+  <main id="cards" class="view">
+    <div class="tl-head">
+      <div class="tl-title" data-i18n-html="cardsTitle">詞卡 <span class="en">TOCFL 八千詞 flashcards</span></div>
+    </div>
+    <div id="fc-levels" class="fc-levels scenario-row"></div>
+    <div id="fc-summary" class="fc-summary"></div>
+    <div class="fc-actions">
+      <button id="fc-start" class="btn primary big" data-i18n="startReview">開始複習 →</button>
+      <button id="fc-practice" class="btn secondary big" data-i18n="practiceBtn">🎤 跟 Mistral 練口說</button>
+    </div>
+
+    <div id="fc-session" class="fc-session" style="display:none">
+      <div class="fc-progress"><div id="fc-progress-fill"></div></div>
+      <div id="fc-count" class="fc-count"></div>
+      <div id="fc-card" class="fc-card">
+        <div class="fc-front">
+          <div id="fc-word" class="fc-word"></div>
+          <div id="fc-py" class="fc-py"></div>
+          <button id="fc-speak" class="icon-btn" title="🔊">🔊</button>
+        </div>
+        <div class="fc-back" style="display:none">
+          <div id="fc-en" class="fc-en"></div>
+          <div id="fc-meta" class="fc-meta"></div>
+        </div>
+      </div>
+      <div class="fc-hint" data-i18n="flipHint">點卡片翻面看英文</div>
+      <div class="fc-grades" style="display:none">
+        <button class="btn small danger" data-grade="again" data-i18n="gAgain">再來</button>
+        <button class="btn small" data-grade="hard" data-i18n="gHard">困難</button>
+        <button class="btn small secondary" data-grade="good" data-i18n="gGood">好</button>
+        <button class="btn small" data-grade="easy" data-i18n="gEasy">簡單</button>
+      </div>
+    </div>
+
+    <div id="fc-practice-panel" class="fc-session" style="display:none">
+      <div class="fc-progress"><div id="fcp-progress-fill"></div></div>
+      <div id="fcp-count" class="fc-count"></div>
+      <div class="fc-card">
+        <div id="fcp-en" class="fc-en big-en"></div>
+        <div class="fc-hint" data-i18n="practiceHint">看英文，用中文唸出這個詞</div>
+        <div id="fcp-target" class="fc-py"></div>
+        <div class="chat-input-row">
+          <input id="fcp-input" type="text" data-i18n-ph="practicePh" placeholder="打出來…或按 🎤 說" />
+          <button id="fcp-mic" class="icon-btn mic" title="🎤">🎤</button>
+          <button id="fcp-send" class="icon-btn send" title="➤">➤</button>
+        </div>
+        <div id="fcp-feedback" class="tl-feedback"></div>
+        <div class="fc-grades" style="display:flex">
+          <button id="fcp-replay" class="btn small secondary">🔊</button>
+          <button id="fcp-next" class="btn primary small" data-i18n="nextWord">下一個 →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="fc-list" class="fc-list"></div>
   </main>
 
   <!-- ============ SETTINGS ============ -->
@@ -228,6 +287,6 @@
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=9"></script>
+  <script type="module" src="js/app.mjs?v=10"></script>
 </body>
 </html>
