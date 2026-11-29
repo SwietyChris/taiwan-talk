@@ -25,6 +25,15 @@ calls go directly from your device to Mistral — no server, nothing to run.
 - 🌐 **Per-message translate button** + **＋存 save-word** to your vocab deck
 - ✦ **Post-chat review (復盤)** — strengths, natural rewrites, slang register
   guide, tone notes for spoken turns, next-practice list, one-tap vocab save
+- 🎵 **聲調實驗室 Tone Lab** — the 16 ordered tone pairs (AllSet Learning
+  method) drilled on real Taiwan words (手機, 奶茶, 便當, 下雨…):
+  - **發音 production**: record ~2.4 s; your live pitch curve (blue) drawn
+    over the ideal tone contour (green), per-syllable scoring with
+  specific fix-it tips ("第二聲升不夠高"), 3-3 sandhi handled; browser
+  autocorrelation pitch detector — zero API cost, works offline
+  - **聽力 perception**: hear a word, pick which tone pattern it is
+  (confusable distractors); per-pair accuracy tracked on the pair grid
+  (weak pairs turn red, strong pairs green)
 - ⚙️ **Live commands** — `/help`, `/slang max|min`, `/instruction …`,
   `/persona 小薇`, `/speed 0.8`, `/clear`. English code-switching is welcome —
   the persona recasts it into Chinese naturally, understands toneless pinyin
@@ -88,9 +97,7 @@ tools/gen-icons.mjs regenerate PWA icons (node tools/gen-icons.mjs)
 
 ## Roadmap
 
-1. **Tone Lab** — tone-pair drills (AllSet 20-pair method) with browser pitch
-   detection: your pitch curve vs native reference overlay (Web Audio, no API
-   cost). Targeted at tone-pair weak points found in chat reviews.
+1. ~~**Tone Lab**~~ ✅ shipped (pitch-curve tone-pair drills + listening quiz)
 2. **FSRS vocab deck** — the saved-words list becomes a real spaced-repetition
    deck (ts-fsrs) with Traditional-character recognition mode (pinyin-weaning).
 3. **More personas/scenarios** — 夜市攤販, NTU lab tour, 台語 sprinkle mode.

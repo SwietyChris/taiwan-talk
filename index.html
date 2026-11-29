@@ -11,12 +11,16 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=3" />
 </head>
 <body>
   <header class="topbar">
     <div class="logo">台灣<span>Talk</span></div>
     <div class="top-sub">跟台灣大學生聊天・學道地口語</div>
+    <nav class="tabs">
+      <button class="tab sel" data-view="home">💬 聊天</button>
+      <button class="tab" data-view="tonelab">🎵 聲調實驗室</button>
+    </nav>
     <button id="btn-settings" class="icon-btn" title="設定 Settings">⚙️</button>
   </header>
 
@@ -76,6 +80,47 @@
       <button id="btn-send" class="icon-btn send" title="送出">➤</button>
     </div>
     <div class="mic-hint">中英夾雜也 OK！語音辨識：Voxtral（失敗自動改瀏覽器）</div>
+  <!-- ============ TONE LAB ============ -->
+  <main id="tonelab" class="view">
+    <div class="tl-head">
+      <div class="tl-title">聲調實驗室 <span class="en">tone pair drills</span></div>
+      <div class="tl-mode">
+        <button class="mm-pill sel" data-tlmode="prod" title="錄音分析你的聲調曲線">發音</button>
+        <button class="mm-pill" data-tlmode="quiz" title="聽音測驗：是哪個聲調組合？">聽力</button>
+      </div>
+    </div>
+    <div class="tl-sub">單個聲調簡單，兩個連在一起才是重點 — 用真的台灣詞練 16 種組合。</div>
+
+    <div id="tl-pair-grid" class="tl-pair-grid"></div>
+
+    <div id="tl-prod" class="tl-panel">
+      <div class="tl-drill">
+        <div id="tl-word" class="tl-word">按一個聲調組合開始 →</div>
+        <div id="tl-py" class="tl-py"></div>
+        <div id="tl-en" class="tl-en"></div>
+        <div class="tl-actions">
+          <button id="tl-hear" class="btn small secondary">🔊 聽標準音</button>
+          <button id="tl-record" class="btn small primary">🎤 錄音</button>
+          <button id="tl-next" class="btn small secondary">換一個 →</button>
+        </div>
+      </div>
+      <div class="tl-canvas-wrap">
+        <canvas id="tl-canvas" width="600" height="260"></canvas>
+        <div id="tl-score" class="tl-score"></div>
+      </div>
+      <div id="tl-feedback" class="tl-feedback"></div>
+    </div>
+
+    <div id="tl-quiz" class="tl-panel" style="display:none">
+      <div class="tl-drill">
+        <div class="tl-word small">聽！這是哪個聲調組合？</div>
+        <div class="tl-actions">
+          <button id="tl-play" class="btn small primary">🔊 播放</button>
+        </div>
+        <div id="tl-quiz-opts" class="tl-quiz-opts"></div>
+        <div id="tl-quiz-result" class="tl-quiz-result"></div>
+      </div>
+    </div>
   </main>
 
   <!-- ============ SETTINGS ============ -->
@@ -154,9 +199,9 @@
 
   <script>
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("sw.js?v=2").catch(() => {});
+      navigator.serviceWorker.register("sw.js?v=3").catch(() => {});
     }
   </script>
-  <script type="module" src="js/app.mjs?v=2"></script>
+  <script type="module" src="js/app.mjs?v=3"></script>
 </body>
 </html>

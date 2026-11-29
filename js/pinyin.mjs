@@ -5,18 +5,30 @@
 let pinyinFn = null;
 let tried = false;
 
+// Version cascade: pinned current → latest → known-good older build.
+const CDN_URLS = [
+  "https://esm.sh/pinyin-pro@3.29.5",
+  "https://esm.sh/pinyin-pro",
+  "https://esm.sh/pinyin-pro@3.21.0",
+];
+
 export async function ensurePinyin() {
   if (pinyinFn) return pinyinFn;
   if (tried) return null;
   tried = true;
-  try {
-    const mod = await import("https://esm.sh/pinyin-pro@3.26.2");
-    pinyinFn = mod.pinyin;
-    return pinyinFn;
-  } catch {
-    console.warn("[taiwan-talk] pinyin-pro CDN unavailable; pinyin display disabled");
-    return null;
+  for (const url of CDN_URLS) {
+    try {
+      const mod = await import(url);
+      if (mod?.pinyin) {
+        pinyinFn = mod.pinyin;
+        return pinyinFn;
+      }
+    } catch {
+      // try next URL
+    }
   }
+  console.warn("[taiwan-talk] pinyin-pro CDN unavailable; pinyin display disabled");
+  return null;
 }
 
 export function toPinyin(text) {

@@ -9,6 +9,7 @@ import { onVoicesReady, pickBestZhVoice, getVoices, speak } from "./speech.mjs";
 import { ensurePinyin, toPinyin } from "./pinyin.mjs";
 import { listModels, chat } from "./mistral.mjs";
 import { toTraditional, ensureConverter } from "./hanzi.mjs";
+import { initToneLab, tonelabOnShow } from "./tonelab-ui.mjs";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -33,7 +34,7 @@ function applyFontSize() {
 
 function refreshMicPills() {
   const m = getSettings().micMode || "tap";
-  $(".mm-pill").forEach((p) => p.classList.toggle("sel", p.dataset.mode === m));
+  $$(".mm-pill").forEach((p) => p.classList.toggle("sel", p.dataset.mode === m));
 }
 
 function openSettings() {
@@ -282,8 +283,7 @@ function startChat(personaId, scenarioId, existing) {
   chatUI.onStateChange = renderHome;
   chatUI.onCommand = runChatCommand;
   $("#chat-title").innerHTML = `${persona.emoji} ${persona.name} <span class="ct-sub">${esc(scenario.label)}</span>`;
-  $("#home").classList.remove("active");
-  $("#chat").classList.add("active");
+  showView("chat");
   if (!existing || conv.messages.length === 0) {
     if (conv.demo) {
       conv.demoIndex = 1;
@@ -409,6 +409,16 @@ function showReview(review) {
   r.classList.add("open");
 }
 
+function showView(name) {
+  $("#home").classList.remove("active");
+  $("#chat").classList.remove("active");
+  $("#tonelab")?.classList.remove("active");
+  const target = name === "tonelab" ? $("#tonelab") : $("#home");
+  target?.classList.add("active");
+  $$(".tab").forEach((t) => t.classList.toggle("sel", t.dataset.view === (name === "chat" ? "home" : name)));
+  if (name === "tonelab") tonelabOnShow?.();
+}
+
 function backHome() {
   stopSpeaking();
   if (chatUI) {
@@ -420,9 +430,7 @@ function backHome() {
   }
   stopSpeaking();
   if (conv && conv.messages.length) persistConv();
-  $("#review").classList.remove("open");
-  $("#chat").classList.remove("active");
-  $("#home").classList.add("active");
+  showView("home");
   renderHome();
 }
 
@@ -438,6 +446,12 @@ async function boot() {
   $("#demo-banner").style.display = getSettings().apiKey ? "none" : "";
 
   renderHome();
+  applyFontSize();
+  refreshMicPills();
+  initToneLab();
+
+  // top tabs
+  $$(".tab").forEach((t) => (t.onclick = () => showView(t.dataset.view)));
 
   // settings
   $("#btn-settings").onclick = openSettings;

@@ -21,6 +21,7 @@ const DEFAULTS = {
   },
   savedWords: [],
   conversations: [],
+  toneStats: {}, // pairId -> {pTries, pSum, qTries, qCorrect}
 };
 
 let cache = null;
@@ -37,6 +38,7 @@ export function load() {
     settings: { ...DEFAULTS.settings, ...(data?.settings || {}) },
     savedWords: Array.isArray(data?.savedWords) ? data.savedWords : [],
     conversations: Array.isArray(data?.conversations) ? data.conversations : [],
+    toneStats: data?.toneStats && typeof data.toneStats === "object" ? data.toneStats : {},
   };
   return cache;
 }
@@ -108,4 +110,36 @@ export function deleteConversation(id) {
   const s = load();
   s.conversations = s.conversations.filter((c) => c.id !== id);
   save();
+}
+
+// ---- Tone Lab stats ----
+
+export function recordProdScore(pairId, score) {
+  const t = load().toneStats;
+  if (!t[pairId]) t[pairId] = { pTries: 0, pSum: 0, qTries: 0, qCorrect: 0 };
+  t[pairId].pTries += 1;
+  t[pairId].pSum += Math.max(0, Math.min(100, score));
+  save();
+}
+
+export function recordQuizResult(pairId, correct) {
+  const t = load().toneStats;
+  if (!t[pairId]) t[pairId] = { pTries: 0, pSum: 0, qTries: 0, qCorrect: 0 };
+  t[pairId].qTries += 1;
+  if (correct) t[pairId].qCorrect += 1;
+  save();
+}
+
+export function getToneStats() {
+  return load().toneStats;
+}
+
+export function tonePairAccuracy(pairId) {
+  const t = load().toneStats[pairId];
+  if (!t) return { prod: null, quiz: null, tries: 0 };
+  return {
+    prod: t.pTries ? Math.round(t.pSum / t.pTries) : null,
+    quiz: t.qTries ? Math.round((100 * t.qCorrect) / t.qTries) : null,
+    tries: t.pTries + t.qTries,
+  };
 }
