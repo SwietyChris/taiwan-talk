@@ -99,7 +99,7 @@ async function recordAttempt() {
   let stats = null;
   try {
     await tracker.start();
-    await new Promise((r) => setTimeout(r, 2400));
+    await new Promise((r) => setTimeout(r, 3200));
     frames = await tracker.stop();
     stats = tracker.stats;
   } catch {

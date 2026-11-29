@@ -1,4 +1,4 @@
-const APP_VERSION = "v7";
+const APP_VERSION = "v9";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
@@ -196,7 +196,7 @@ const HELP_TEXT = [
   "/slang max|normal|min — 用語強度（道地↔簡單）",
   "/instruction <文字> — 給 AI 的特別指示，例如 /instruction 只用 HSK3 單字",
   "/instruction clear — 清掉特別指示",
-  "/persona 小安|阿哲|小薇 — 換聊天對象（對話保留）",
+  "/persona 小安|阿哲|周老師 — 換聊天對象（對話保留）",
   "/scenario <名> — 換情境，例如 /scenario 夜市",
   "/speed 0.5~1.3 — 語音速度（/slow = 0.75、/fast = 1.05）",
   "/clear — 重新開始這個對話",

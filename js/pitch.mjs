@@ -5,12 +5,12 @@ import { unlockAudio } from "./speech.mjs";
 
 // Detect f0 of one frame, or null for silence/unpitched.
 // Range ~65–500 Hz (human voice).
-export function detectPitch(buf, sampleRate) {
+export function detectPitch(buf, sampleRate, minRms = 0.008) {
   const SIZE = buf.length;
   let rms = 0;
   for (let i = 0; i < SIZE; i++) rms += buf[i] * buf[i];
   rms = Math.sqrt(rms / SIZE);
-  if (rms < 0.012) return null; // too quiet — treat as silence
+  if (rms < minRms) return null; // too quiet — treat as silence (adaptive: quiet phone mics)
 
   // autocorrelation up to the longest interesting lag
   const maxLag = Math.floor(sampleRate / 65);
@@ -37,7 +37,7 @@ export function detectPitch(buf, sampleRate) {
   for (let i = minLag; i <= maxLag; i++) {
     if (corr[i] > maxVal) { maxVal = corr[i]; maxPos = i; }
   }
-  if (maxPos < 0 || maxVal / energy < 0.3) return null; // not periodic enough
+  if (maxPos < 0 || maxVal / energy < 0.25) return null; // not periodic enough
 
   let t = minLag;
   let threshold = maxVal * 0.85;
@@ -97,7 +97,7 @@ export function splitSyllables(frames) {
   const pts = smoothContour(frames);
   if (pts.length < 4) return null;
   const t0 = pts[0].t, t1 = pts[pts.length - 1].t;
-  if (t1 - t0 < 0.28) return null; // too short to be a two-syllable utterance
+  if (t1 - t0 < 0.2) return null; // too short to be a two-syllable utterance
   const mid = (t0 + t1) / 2;
   const s1 = pts.filter((p) => p.t <= mid);
   const s2 = pts.filter((p) => p.t > mid);
@@ -148,6 +148,8 @@ export class PitchTracker {
     this.onFrame = null; // optional cb(f0, rms)
     this.maxRms = 0;
     this.stats = null;
+    this.floorSamples = [];
+    this.noiseFloor = 0.004;
   }
 
   async start() {
@@ -171,7 +173,12 @@ export class PitchTracker {
     this.analyser = this.ctx.createAnalyser();
     this.analyser.fftSize = 2048;
     this.buf = new Float32Array(this.analyser.fftSize);
-    src.connect(this.analyser);
+    // software gain on the analysis path only (f0 is scale-invariant, but the
+    // RMS gate is not — quiet phone mics need a boost to pass it)
+    const amp = this.ctx.createGain();
+    amp.gain.value = 3;
+    src.connect(amp);
+    amp.connect(this.analyser);
     this.frames = [];
     this.running = true;
     const loop = () => {
@@ -182,7 +189,14 @@ export class PitchTracker {
       for (let i = 0; i < this.buf.length; i++) rms += this.buf[i] * this.buf[i];
       rms = Math.sqrt(rms / this.buf.length);
       if (rms > this.maxRms) this.maxRms = rms;
-      const f0 = detectPitch(this.buf, this.ctx.sampleRate);
+      // adaptive noise floor from the first ~30 frames (user hasn't spoken yet)
+      if (this.floorSamples.length < 30) {
+        this.floorSamples.push(rms);
+        const a = [...this.floorSamples].sort((x, y) => x - y);
+        this.noiseFloor = a[Math.floor(a.length / 2)];
+      }
+      const minRms = Math.max(0.005, this.noiseFloor * 3);
+      const f0 = detectPitch(this.buf, this.ctx.sampleRate, minRms);
       if (f0) this.frames.push({ t: this.ctx.currentTime, f0 });
       this.onFrame?.(f0, rms);
       this.raf = requestAnimationFrame(loop);
