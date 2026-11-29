@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=3" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
 </head>
 <body>
   <header class="topbar">
@@ -55,7 +55,7 @@
 
     <footer class="foot">
       你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼
+      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v4</b>
     </footer>
   </main>
 
@@ -202,6 +202,6 @@
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
   </script>
-  <script type="module" src="js/app.mjs?v=3"></script>
+  <script type="module" src="js/app.mjs?v=4"></script>
 </body>
 </html>

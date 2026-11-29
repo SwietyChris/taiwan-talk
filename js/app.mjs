@@ -1,3 +1,4 @@
+const APP_VERSION = "v4";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
@@ -457,6 +458,7 @@ window.addEventListener("error", (e) => showErrorBanner((e.message || "error") +
 window.addEventListener("unhandledrejection", (e) => showErrorBanner("Promise: " + (e.reason?.message || e.reason)));
 
 async function boot() {
+  console.log("[taiwan-talk] boot " + APP_VERSION);
   await Promise.all([ensurePinyin(), ensureConverter()]);
 
   // voices
