@@ -11,100 +11,101 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=5" />
+  <link rel="stylesheet" href="css/style.css?v=6" />
 </head>
 <body>
   <header class="topbar">
     <div class="logo">台灣<span>Talk</span></div>
-    <div class="top-sub">跟台灣大學生聊天・學道地口語</div>
+    <div class="top-sub" data-i18n="tagline">跟台灣大學生聊天・學道地口語</div>
     <nav class="tabs">
-      <button class="tab sel" data-view="home">💬 聊天</button>
-      <button class="tab" data-view="tonelab">🎵 聲調實驗室</button>
+      <button class="tab sel" data-view="home" data-i18n="tabChat">💬 聊天</button>
+      <button class="tab" data-view="tonelab" data-i18n="tabTone">🎵 聲調實驗室</button>
     </nav>
-    <button id="btn-settings" class="icon-btn" title="設定 Settings">⚙️</button>
+    <button id="btn-settings" class="icon-btn" data-i18n-title="settingsTitle" title="設定 Settings">⚙️</button>
   </header>
 
   <!-- ============ HOME ============ -->
   <main id="home" class="view active">
-    <div id="demo-banner" class="banner">
+
+    <div id="demo-banner" class="banner" data-i18n-html="demoBanner">
       🎮 <b>Demo 模式</b> — 先到 ⚙️ 設定貼上你的 Mistral API key（console.mistral.ai），就會變成真正的 AI 語伴！
     </div>
 
     <section class="block">
-      <h2>1 · 選你的聊天對象 <span class="en">pick a persona</span></h2>
+      <h2 data-i18n="pickPersona">1 · 選你的聊天對象</h2>
       <div id="persona-grid" class="persona-grid"></div>
       <div id="persona-bio" class="persona-bio">3rd-year undergrad, club kid, always holding bubble tea</div>
     </section>
 
     <section class="block">
-      <h2>2 · 選情境 <span class="en">pick a scenario</span></h2>
+      <h2 data-i18n="pickScenario">2 · 選情境</h2>
       <div id="scenario-row" class="scenario-row"></div>
     </section>
 
-    <button id="btn-start" class="btn primary big">開始聊天 →<span class="en-btn"> Start chatting</span></button>
+    <button id="btn-start" class="btn primary big" data-i18n="startChat">開始聊天 →</button>
 
     <section class="block">
-      <h2>單字卡 <span class="en">saved words (future FSRS deck)</span> <span id="word-count" class="count">0</span></h2>
+      <h2><span data-i18n="savedWords">單字卡</span> <span id="word-count" class="count">0</span></h2>
       <div id="words-list" class="words-list"></div>
     </section>
 
     <section class="block">
-      <h2>聊天紀錄 <span class="en">history</span></h2>
+      <h2 data-i18n="history">聊天紀錄</h2>
       <div id="history-list" class="history-list"></div>
     </section>
 
-    <footer class="foot">
+    <footer class="foot" data-i18n-html="footer">
       你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v5</b>
+      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v6</b>
     </footer>
   </main>
 
   <!-- ============ CHAT ============ -->
   <main id="chat" class="view">
     <div class="chat-head">
-      <button id="btn-back" class="icon-btn" title="回 Home">←</button>
+      <button id="btn-back" class="icon-btn" data-i18n-title="backTitle" title="回 Home">←</button>
       <div id="chat-title" class="chat-title">🧋 小安</div>
-      <button id="end-chat" class="btn small danger">結束 & 復盤</button>
+      <button id="end-chat" class="btn small danger" data-i18n="endChat">結束 & 復盤</button>
     </div>
     <div id="chat-log" class="chat-log"></div>
     <div class="mic-mode-row">
       <span class="mm-label">🎤</span>
-      <button class="mm-pill" data-mode="tap" title="點一下開始，再點結束送出">點按</button>
-      <button class="mm-pill" data-mode="hold" title="按住說話，放開送出">長按</button>
-      <button class="mm-pill" data-mode="live" title="免持續講：停頓一下就自動送出，AI 說完你再接著講">即時</button>
+      <button class="mm-pill" data-mode="tap" data-i18n="micTap" data-i18n-title="micTapTitle">點按</button>
+      <button class="mm-pill" data-mode="hold" data-i18n="micHold" data-i18n-title="micHoldTitle">長按</button>
+      <button class="mm-pill" data-mode="live" data-i18n="micLive" data-i18n-title="micLiveTitle">即時</button>
       <span id="live-chip" class="live-chip" style="display:none"></span>
     </div>
     <div class="chat-input-row">
-      <textarea id="chat-input" rows="1" placeholder="用中文聊聊…（打 /help 看指令）"></textarea>
+      <textarea id="chat-input" rows="1" data-i18n-ph="chatInputPh" placeholder="用中文聊聊…（打 /help 看指令）"></textarea>
       <button id="mic-btn" class="icon-btn mic" title="說話">🎤</button>
       <button id="btn-send" class="icon-btn send" title="送出">➤</button>
     </div>
-    <div class="mic-hint">中英夾雜也 OK！語音辨識：Voxtral（失敗自動改瀏覽器）</div>
+    <div class="mic-hint" data-i18n="micHint">中英夾雜也 OK！語音辨識：Voxtral（失敗自動改瀏覽器）</div>
   </main>
 
   <!-- ============ TONE LAB ============ -->
   <main id="tonelab" class="view">
     <div class="tl-head">
-      <div class="tl-title">聲調實驗室 <span class="en">tone pair drills</span></div>
+      <div class="tl-title" data-i18n-html="tlTitle">聲調實驗室 <span class="en">tone pair drills</span></div>
       <div class="tl-mode">
-        <button class="mm-pill sel" data-tlmode="prod" title="錄音分析你的聲調曲線">發音</button>
-        <button class="mm-pill" data-tlmode="quiz" title="聽音測驗：是哪個聲調組合？">聽力</button>
+        <button class="mm-pill sel" data-tlmode="prod" data-i18n="tlProd" data-i18n-title="tlProdTitle">發音</button>
+        <button class="mm-pill" data-tlmode="quiz" data-i18n="tlQuiz" data-i18n-title="tlQuizTitle">聽力</button>
       </div>
     </div>
-    <div class="tl-sub">單個聲調簡單，兩個連在一起才是重點 — 用真的台灣詞練 16 種組合。</div>
+    <div class="tl-sub" data-i18n="tlSub">單個聲調簡單，兩個連在一起才是重點 — 用真的台灣詞練 16 種組合。</div>
 
     <div id="tl-pair-grid" class="tl-pair-grid"></div>
 
     <div id="tl-prod" class="tl-panel">
       <div class="tl-drill">
-        <div id="tl-word" class="tl-word">按一個聲調組合開始 →</div>
+        <div id="tl-word" class="tl-word" data-i18n="tlPick">按一個聲調組合開始 →</div>
         <div id="tl-level" class="tl-level"><div id="tl-level-fill"></div></div>
         <div id="tl-py" class="tl-py"></div>
         <div id="tl-en" class="tl-en"></div>
         <div class="tl-actions">
-          <button id="tl-hear" class="btn small secondary">🔊 聽標準音</button>
-          <button id="tl-record" class="btn small primary">🎤 錄音</button>
-          <button id="tl-next" class="btn small secondary">換一個 →</button>
+          <button id="tl-hear" class="btn small secondary" data-i18n="tlHear">🔊 聽標準音</button>
+          <button id="tl-record" class="btn small primary" data-i18n="tlRecord">🎤 錄音</button>
+          <button id="tl-next" class="btn small secondary" data-i18n="tlNext">換一個 →</button>
         </div>
       </div>
       <div class="tl-canvas-wrap">
@@ -116,9 +117,9 @@
 
     <div id="tl-quiz" class="tl-panel" style="display:none">
       <div class="tl-drill">
-        <div class="tl-word small">聽！這是哪個聲調組合？</div>
+        <div class="tl-word small" data-i18n="tlQuizQ">聽！這是哪個聲調組合？</div>
         <div class="tl-actions">
-          <button id="tl-play" class="btn small primary">🔊 播放</button>
+          <button id="tl-play" class="btn small primary" data-i18n="tlPlay">🔊 播放</button>
         </div>
         <div id="tl-quiz-opts" class="tl-quiz-opts"></div>
         <div id="tl-quiz-result" class="tl-quiz-result"></div>
@@ -130,15 +131,22 @@
   <div id="settings" class="modal">
     <div class="sheet">
       <div class="sheet-head">
-        <h2>⚙️ 設定</h2>
+        <h2 data-i18n="settingsH">⚙️ 設定</h2>
         <button id="set-close" class="icon-btn">✕</button>
       </div>
       <label class="field">
-        <span>Mistral API key <em>(console.mistral.ai → API keys)</em></span>
-        <input id="set-key" type="password" placeholder="貼上你的 key…（只存在本機瀏覽器）" autocomplete="off" />
+        <span data-i18n-html="fLang">介面語言 <em>(UI language)</em></span>
+        <select id="set-lang">
+          <option value="zh">中文</option>
+          <option value="en">English</option>
+        </select>
       </label>
       <label class="field">
-        <span>AI 模型 <em>(small = 便宜又快)</em></span>
+        <span data-i18n-html="fKey">Mistral API key <em>(console.mistral.ai → API keys)</em></span>
+        <input id="set-key" type="password" data-i18n-ph="fKeyPh" placeholder="貼上你的 key…（只存在本機瀏覽器）" autocomplete="off" />
+      </label>
+      <label class="field">
+        <span data-i18n-html="fModel">AI 模型 <em>(small = 便宜又快)</em></span>
         <select id="set-model">
           <option>mistral-small-latest</option>
           <option>mistral-medium-latest</option>
@@ -146,46 +154,46 @@
         </select>
       </label>
       <label class="field">
-        <span>台灣腔語音 <em>(zh-TW voices from your device)</em></span>
+        <span data-i18n-html="fVoice">台灣腔語音 <em>(zh-TW voices from your device)</em></span>
         <select id="set-voice"></select>
       </label>
       <label class="field">
-        <span>語速 <b id="set-rate-num">0.95×</b></span>
+        <span data-i18n="fRate">語速</span> <b id="set-rate-num">0.95×</b>
         <input id="set-rate" type="range" min="0.5" max="1.3" step="0.05" />
       </label>
       <label class="field">
-        <span>預設特別指示 <em>(applies to every new chat; per-chat override with /instruction)</em></span>
-        <textarea id="set-instructions" rows="3" placeholder="例如：只用 HSK3 單字 ／ 每句附英文 ／ 多聊美食 ／ 語氣詞多一點…"></textarea>
+        <span data-i18n-html="fInstr">預設特別指示 <em>(applies to every new chat; per-chat override with /instruction)</em></span>
+        <textarea id="set-instructions" rows="3" data-i18n-ph="fInstrPh" placeholder="例如：只用 HSK3 單字 ／ 每句附英文 ／ 多聊美食 ／ 語氣詞多一點…"></textarea>
       </label>
       <label class="field">
-        <span>語音辨識 <em>(speech-to-text engine)</em></span>
+        <span data-i18n-html="fStt">語音辨識 <em>(speech-to-text engine)</em></span>
         <select id="set-stt">
-          <option value="auto">自動：Voxtral → 失敗改瀏覽器</option>
-          <option value="voxtral">只用 Voxtral（品質較好）</option>
-          <option value="browser">只用瀏覽器（Chrome/Edge、免 key）</option>
+          <option value="auto" data-i18n="sttAuto">自動：Voxtral → 失敗改瀏覽器</option>
+          <option value="voxtral" data-i18n="sttVoxtral">只用 Voxtral（品質較好）</option>
+          <option value="browser" data-i18n="sttBrowser">只用瀏覽器（Chrome/Edge、免 key）</option>
         </select>
       </label>
       <label class="field">
-        <span>即時模式：停頓幾秒自動送出 <b id="set-pause-num">1.5s</b></span>
+        <span data-i18n="fPause">即時模式：停頓幾秒自動送出</span> <b id="set-pause-num">1.5s</b>
         <input id="set-pause" type="range" min="0.8" max="3" step="0.1" />
       </label>
       <label class="field">
-        <span>字的大小 <em>(character & pinyin size)</em></span>
+        <span data-i18n-html="fFont">字的大小 <em>(character & pinyin size)</em></span>
         <select id="set-fontsize">
-          <option value="normal">正常</option>
-          <option value="big" selected>大</option>
-          <option value="xl">超大</option>
+          <option value="normal" data-i18n="fontNormal">正常</option>
+          <option value="big" selected data-i18n="fontBig">大</option>
+          <option value="xl" data-i18n="fontXl">超大</option>
         </select>
       </label>
       <label class="field toggle">
         <input id="set-pinyin" type="checkbox" checked />
-        <span>顯示拼音 <em>(pinyin under every sentence)</em></span>
+        <span data-i18n-html="fPinyin">顯示拼音 <em>(pinyin under every sentence)</em></span>
       </label>
       <label class="field toggle">
         <input id="set-autospeak" type="checkbox" checked />
-        <span>自動唸出 AI 回覆 <em>(auto-speak replies)</em></span>
+        <span data-i18n-html="fAutoSpeak">自動唸出 AI 回覆 <em>(auto-speak replies)</em></span>
       </label>
-      <button id="set-save" class="btn primary">存設定 ✓</button>
+      <button id="set-save" class="btn primary" data-i18n="fSave">存設定 ✓</button>
     </div>
   </div>
 
@@ -193,7 +201,7 @@
   <div id="review" class="modal">
     <div class="sheet review-sheet">
       <div class="sheet-head">
-        <h2>✦ 復盤 Review</h2>
+        <h2 data-i18n="reviewH">✦ 復盤 Review</h2>
         <button id="review-close" class="icon-btn">✕</button>
       </div>
       <div id="review-body" class="review-body"></div>
@@ -220,6 +228,6 @@
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=5"></script>
+  <script type="module" src="js/app.mjs?v=6"></script>
 </body>
 </html>

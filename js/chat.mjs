@@ -7,6 +7,7 @@ import { addSavedWord } from "./store.mjs";
 import { chat, transcribeAudio } from "./mistral.mjs";
 import { ensurePinyin, toPinyin } from "./pinyin.mjs";
 import { toTraditional } from "./hanzi.mjs";
+import { t } from "./i18n.mjs";
 import { speak, stopSpeaking, Recorder, pickBestZhVoice, LiveMic, waitForTtsDone, browserRecognitionSupported, listenBrowser, unlockAudio } from "./speech.mjs";
 
 export class Conversation {
@@ -190,20 +191,21 @@ export class ChatUI {
     const wrap = el("div", `msg ${mine ? "mine" : "theirs"}`);
     const bub = el("div", "bubble");
     bub.appendChild(el("div", "hanzi", escapeHtml(m.content)));
-    const py = m.pinyin ?? (mine ? "" : toPinyin(m.content));
+    // spoken (🎤 transcribed) user messages also get pinyin — helps character recognition
+    const py = m.pinyin ?? (mine && !m.spoken ? "" : toPinyin(m.content));
     if (s.showPinyin && py) bub.appendChild(el("div", "py", escapeHtml(py)));
-    if (m.spoken) bub.appendChild(el("div", "tag", "🎤 語音"));
+    if (m.spoken) bub.appendChild(el("div", "tag", t("spokenTag")));
     if (m.translation) bub.appendChild(el("div", "tr", escapeHtml(m.translation)));
     const tools = el("div", "tools");
     // speak
     const sp = el("button", "tool", "🔊");
-    sp.title = "唸這句";
+    sp.title = t("speakThis");
     sp.onclick = () => speak(m.content, { rate: s.ttsRate, voice: pickBestZhVoice(s.ttsVoice) });
     tools.appendChild(sp);
     if (!mine) {
       // translate
       const tr = el("button", "tool", "🌐");
-      tr.title = "翻譯";
+      tr.title = t("translate");
       tr.onclick = async () => {
         tr.textContent = "…";
         await this.conv.translate(m);
@@ -213,7 +215,7 @@ export class ChatUI {
       tools.appendChild(tr);
       // save word
       const sv = el("button", "tool", "＋存");
-      sv.title = "把選取的字存進單字卡";
+      sv.title = t("saveWord");
       sv.onclick = async () => {
         sv.textContent = "…";
         const sel = (window.getSelection?.() || "").toString().trim();
@@ -429,10 +431,10 @@ export class ChatUI {
     const chip = document.getElementById("live-chip");
     if (!chip) return;
     const map = {
-      listening: ["🟢 聽你說話…（停頓就送出）", "listen"],
-      speaking: ["🟡 你在說話…", "speak"],
-      processing: ["🔵 想一下…", "proc"],
-      ai: ["🔊 換我說～（說完你繼續）", "ai"],
+      listening: [t("liveListening"), "listen"],
+      speaking: [t("liveSpeaking"), "speak"],
+      processing: [t("liveProcessing"), "proc"],
+      ai: [t("liveAi"), "ai"],
     };
     if (!state) { chip.style.display = "none"; return; }
     const [txt, cls] = map[state] || map.listening;

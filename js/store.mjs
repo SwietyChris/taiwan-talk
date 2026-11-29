@@ -18,6 +18,7 @@ const DEFAULTS = {
     voicePauseSec: 1.5, // live mode: silence before sending
     fontSize: "big", // "normal" | "big" | "xl" — hanzi/pinyin size
     customInstructions: "", // default instructions for every new chat
+    lang: "zh", // "zh" | "en" — UI language
   },
   savedWords: [],
   conversations: [],

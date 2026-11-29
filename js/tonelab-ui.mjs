@@ -5,6 +5,7 @@ import { PAIRS, pairById, IDEAL, WORDS, quizOptions, randomWord, scoreAttempt } 
 import { PitchTracker, splitSyllables } from "./pitch.mjs";
 import { speak, stopSpeaking, pickBestZhVoice, unlockAudio } from "./speech.mjs";
 import { getSettings, recordProdScore, recordQuizResult, tonePairAccuracy } from "./store.mjs";
+import { t } from "./i18n.mjs";
 
 const $ = (s) => document.querySelector(s);
 
@@ -21,8 +22,8 @@ let lastUserCurve = null;
 function pairAccuracyLabel(id) {
   const a = tonePairAccuracy(id);
   if (!a.tries) return null;
-  const prod = a.prod != null ? `說 ${a.prod}` : null;
-  const quiz = a.quiz != null ? `聽 ${a.quiz}` : null;
+  const prod = a.prod != null ? t("prodLabel", { n: a.prod }) : null;
+  const quiz = a.quiz != null ? t("quizLabel", { n: a.quiz }) : null;
   return [prod, quiz].filter(Boolean).join(" · ") + "%";
 }
 
@@ -40,8 +41,8 @@ export function renderPairGrid() {
       else if (val >= 80) btn.classList.add("strong");
     }
     const label = pairAccuracyLabel(p.id);
-    btn.innerHTML = `<div class="p-id">${p.id}</div><div class="p-meta">${label ?? `難 ${p.diff}`}</div>`;
-    btn.title = p.sandhi ? "3-3 變調（前字唸二聲）" : `難度 ${p.diff}/7`;
+    btn.innerHTML = `<div class="p-id">${p.id}</div><div class="p-meta">${label ?? t("diff", { n: p.diff })}</div>`;
+    btn.title = p.sandhi ? t("sandhiTitle") : t("diffTitle", { n: p.diff });
     btn.onclick = () => selectPair(p.id);
     grid.appendChild(btn);
   }
@@ -79,12 +80,12 @@ async function recordAttempt() {
   unlockAudio(); // iOS gesture unlock
   if (tracker) return;
   if (!currentPairId) {
-    $("#tl-feedback").innerHTML = `<div class="tl-note">先選一個聲調組合（例如 4-3）</div>`;
+    $("#tl-feedback").innerHTML = `<div class="tl-note">${t("tlNoPair")}</div>`;
     return;
   }
   const btn = $("#tl-record");
   btn.classList.add("recording");
-  btn.textContent = "🎤 錄音中…說那個詞";
+  btn.textContent = t("tlRecording");
   $("#tl-score").innerHTML = "";
   drawChart();
   tracker = new PitchTracker();
@@ -93,9 +94,9 @@ async function recordAttempt() {
     await new Promise((r) => setTimeout(r, 2400));
   } catch {
     btn.classList.remove("recording");
-    btn.textContent = "🎤 錄音";
+    btn.textContent = t("tlRecord");
     tracker = null;
-    $("#tl-feedback").innerHTML = `<div class="tl-note bad">麥克風權限失敗 — 檢查瀏覽器權限（iPhone：設定 → Safari → 麥克風）</div>`;
+    $("#tl-feedback").innerHTML = `<div class="tl-note bad">${t("tlMicFail")}</div>`;
     return;
   }
   const frames = await tracker.stop();
@@ -105,11 +106,11 @@ async function recordAttempt() {
   if (fill) fill.style.width = "0%";
   tracker = null;
   btn.classList.remove("recording");
-  btn.textContent = "🎤 錄音";
+  btn.textContent = t("tlRecord");
 
   const split = splitSyllables(frames);
   if (!split) {
-    $("#tl-feedback").innerHTML = `<div class="tl-note bad">沒有偵測到聲音 — 靠近麥克風，大聲一點，把兩個字連著說</div>`;
+    $("#tl-feedback").innerHTML = `<div class="tl-note bad">${t("tlNoSound")}</div>`;
     return;
   }
   const pair = pairById(currentPairId);
@@ -119,12 +120,12 @@ async function recordAttempt() {
   lastUserCurve = result.curve;
   drawChart(result.curve);
   const tone = result.overall >= 80 ? "var(--good)" : result.overall >= 55 ? "var(--accent-2)" : "var(--accent)";
-  $("#tl-score").innerHTML = `<span class="big" style="color:${tone}">${result.overall}</span> <span style="color:var(--muted)">/ 100</span> <span style="font-size:12px;color:var(--muted)">（第一聲字 ${result.s1.score}・第二聲字 ${result.s2.score}）</span>`;
+  $("#tl-score").innerHTML = `<span class="big" style="color:${tone}">${result.overall}</span> <span style="color:var(--muted)">/ 100</span> <span style="font-size:12px;color:var(--muted)">${t("tlScoreNote", { a: result.s1.score, b: result.s2.score })}</span>`;
 
   const notes = result.notes.map((n) => `<div class="tl-note${result.overall < 55 ? " bad" : ""}">${n}</div>`);
   if (result.tip) notes.push(`<div class="tl-note">${result.tip}</div>`);
   notes.push(
-    `<div class="tl-note" style="border-left-color:var(--good)">✓ 已記錄 — 綠線＝標準聲調曲線，藍線＝你的聲音。越接近越好！</div>`
+    `<div class="tl-note" style="border-left-color:var(--good)">${t("tlRecorded")}</div>`
   );
   $("#tl-feedback").innerHTML = notes.join("");
   renderPairGrid();
@@ -160,7 +161,7 @@ function drawChart(userCurve) {
     ctx.fillStyle = "#5d6379";
     ctx.font = "14px system-ui";
     ctx.textAlign = "center";
-    ctx.fillText("選一個聲調組合，曲線會畫在這裡", w / 2, h / 2);
+    ctx.fillText(t("tlChartHint"), w / 2, h / 2);
     return;
   }
 
@@ -190,8 +191,8 @@ function drawChart(userCurve) {
   ctx.fillStyle = "#5d6379";
   ctx.font = "11px system-ui";
   ctx.textAlign = "center";
-  ctx.fillText("第一個字", padX + plotW * 0.25, h - 10);
-  ctx.fillText("第二個字", padX + plotW * 0.75, h - 10);
+  ctx.fillText(t("tlS1"), padX + plotW * 0.25, h - 10);
+  ctx.fillText(t("tlS2"), padX + plotW * 0.75, h - 10);
 
   // ideal contours (green), first/second half
   const pts = idealPoints(pair);
@@ -233,9 +234,9 @@ function drawChart(userCurve) {
     ctx.font = "11px system-ui";
     ctx.textAlign = "left";
     ctx.fillStyle = "#7ae582";
-    ctx.fillText("— 標準", padX, 14);
+    ctx.fillText(t("tlIdeal"), padX, 14);
     ctx.fillStyle = "#4cc9f0";
-    ctx.fillText("— 你", padX + 60, 14);
+    ctx.fillText(t("tlYou"), padX + 60, 14);
   }
 }
 
@@ -250,7 +251,7 @@ function newQuestion(fromPair = null) {
   $("#tl-quiz-opts").innerHTML = opts
     .map((o) => `<button class="tl-opt" data-opt="${o}">${o}</button>`)
     .join("");
-  $("#tl-quiz-result").innerHTML = `<span style="color:var(--muted)">聽清楚再選！可以重複播放 🔊</span>`;
+  $("#tl-quiz-result").innerHTML = `<span style="color:var(--muted)">${t("tlQuizHint")}</span>`;
   $$("#tl-quiz-opts .tl-opt").forEach((b) => (b.onclick = () => answerQuiz(b.dataset.opt)));
   setTimeout(() => playQuestion(), 350);
 }
@@ -272,8 +273,8 @@ function answerQuiz(chosen) {
     else if (b.dataset.opt === chosen) b.classList.add("wrong");
   });
   $("#tl-quiz-result").innerHTML = correct
-    ? `<span style="color:var(--good)">答對了！${quizWord.hz}（${quizWord.py}）= ${quizWord.en}</span>`
-    : `<span style="color:var(--accent)">是 <b>${quizPair.id}</b> 喔 — ${quizWord.hz}（${quizWord.py}）= ${quizWord.en}。再聽一次 🔊</span>`;
+    ? `<span style="color:var(--good)">${t("quizRight", { hz: quizWord.hz, py: quizWord.py, en: quizWord.en })}</span>`
+    : `<span style="color:var(--accent)">${t("quizWrong", { id: quizPair.id, hz: quizWord.hz, py: quizWord.py, en: quizWord.en })}</span>`;
   renderPairGrid();
   setTimeout(() => newQuestion(), correct ? 1300 : 2600);
 }
@@ -314,4 +315,11 @@ export function initToneLab() {
 export function tonelabOnShow() {
   renderPairGrid();
   drawChart();
+}
+
+// re-apply translated static labels after a language switch
+export function refreshToneLabStatic() {
+  if (!currentPairId && $("#tl-word")) $("#tl-word").textContent = t("tlPick");
+  const rb = $("#tl-record");
+  if (rb && !tracker) rb.textContent = t("tlRecord");
 }

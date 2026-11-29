@@ -1,4 +1,4 @@
-const APP_VERSION = "v5";
+const APP_VERSION = "v6";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
@@ -10,7 +10,8 @@ import { onVoicesReady, pickBestZhVoice, getVoices, speak } from "./speech.mjs";
 import { ensurePinyin, toPinyin } from "./pinyin.mjs";
 import { listModels, chat } from "./mistral.mjs";
 import { toTraditional, ensureConverter } from "./hanzi.mjs";
-import { initToneLab, tonelabOnShow } from "./tonelab-ui.mjs";
+import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs";
+import { t, applyI18n, lang } from "./i18n.mjs";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -26,6 +27,9 @@ function esc(s) {
 
 // ---------- Settings modal ----------
 
+const personaTag = (p) => (lang() === "en" ? p.taglineEn : p.tagline);
+const scenarioLabel = (sc) => (lang() === "en" ? sc.labelEn : sc.label);
+
 function applyFontSize() {
   const s = getSettings();
   document.documentElement.classList.remove("fs-big", "fs-xl");
@@ -35,11 +39,12 @@ function applyFontSize() {
 
 function refreshMicPills() {
   const m = getSettings().micMode || "tap";
-  $$(".mm-pill").forEach((p) => p.classList.toggle("sel", p.dataset.mode === m));
+  $$(".mic-mode-row .mm-pill").forEach((p) => p.classList.toggle("sel", p.dataset.mode === m));
 }
 
 function openSettings() {
   const s = getSettings();
+  $("#set-lang").value = lang();
   $("#set-key").value = s.apiKey;
   $("#set-model").value = s.model;
   $("#set-model").dataset.custom = s.model;
@@ -62,13 +67,13 @@ function fillVoiceOptions() {
   const zhVoices = getVoices().filter((v) => /^zh/i.test(v.lang));
   sel.innerHTML = "";
   if (!zhVoices.length) {
-    sel.innerHTML = `<option value="">（這個裝置沒有中文語音 — 用 Chrome/Edge 或手機試試）</option>`;
+    sel.innerHTML = `<option value="">${esc(t("voiceNone"))}</option>`;
     return;
   }
   const opts = zhVoices.map(
     (v) => `<option value="${esc(v.name)}" ${v.name === s.ttsVoice ? "selected" : ""}>${esc(v.name)} — ${esc(v.lang)}</option>`
   );
-  sel.innerHTML = `<option value="">自動挑最台灣的聲音（auto）</option>` + opts.join("");
+  sel.innerHTML = `<option value="">${esc(t("voiceAuto"))}</option>` + opts.join("");
 }
 
 async function saveSettings() {
@@ -84,11 +89,16 @@ async function saveSettings() {
     voicePauseSec: parseFloat($("#set-pause").value) || 1.5,
     fontSize: $("#set-fontsize").value || "big",
     customInstructions: $("#set-instructions").value.trim(),
+    lang: $("#set-lang").value === "en" ? "en" : "zh",
   });
   $("#settings").classList.remove("open");
+  applyI18n();
   applyFontSize();
   refreshMicPills();
   renderHome();
+  renderPairGrid?.();
+  refreshToneLabStatic?.();
+  chatUI?.render();
   if (key) {
     // validate + populate model list quietly
     try {
@@ -119,7 +129,7 @@ function renderHome() {
       <span class="p-emoji">${p.emoji}</span>
       <span class="p-name">${p.name}</span>
       <span class="p-py">${p.pinyinName}</span>
-      <span class="p-tag">${esc(p.tagline)}</span>
+      <span class="p-tag">${esc(personaTag(p))}</span>
     </button>`
   ).join("");
 
@@ -127,7 +137,7 @@ function renderHome() {
   $("#scenario-row").innerHTML = SCENARIOS.map(
     (sc) => `
     <button class="chip" data-scenario="${sc.id}">
-      <span>${sc.icon}</span> ${sc.label}
+      <span>${sc.icon}</span> ${esc(scenarioLabel(sc))}
     </button>`
   ).join("");
 
@@ -141,14 +151,14 @@ function renderHome() {
       <div class="history-item" data-conv="${c.id}">
         <div class="h-line">
           <span class="h-persona">${esc(c.personaName || "")}</span>
-          <span class="h-scenario">${esc(c.scenarioLabel || "")}</span>
+          <span class="h-scenario">${esc(lang() === "en" ? getScenario(c.scenarioId)?.labelEn || c.scenarioLabel || "" : c.scenarioLabel || "")}</span>
           <span class="h-date">${new Date(c.startedAt).toLocaleDateString()}</span>
         </div>
-        <div class="h-msgs">${c.messages.length} 則${c.review ? " ・ 有復盤 ✦" : ""}</div>
+        <div class="h-msgs">${c.messages.length} ${t("msgsWord")}${c.review ? " " + t("hasReview") : ""}</div>
       </div>`
         )
         .join("")
-    : `<div class="history-empty">還沒有聊天紀錄（no conversations yet）</div>`;
+    : `<div class="history-empty">${t("historyEmpty")}</div>`;
 
   // saved words
   const words = getSavedWords();
@@ -166,7 +176,7 @@ function renderHome() {
       </div>`
         )
         .join("")
-    : `<div class="history-empty">在聊天中選字 →「＋存」就會出現在這裡（future FSRS deck!）</div>`;
+    : `<div class="history-empty">${t("wordsEmpty")}</div>`;
 }
 
 function selectedPersona() {
@@ -283,7 +293,7 @@ function startChat(personaId, scenarioId, existing) {
   chatUI = new ChatUI($("#chat-log"), conv);
   chatUI.onStateChange = renderHome;
   chatUI.onCommand = runChatCommand;
-  $("#chat-title").innerHTML = `${persona.emoji} ${persona.name} <span class="ct-sub">${esc(scenario.label)}</span>`;
+  $("#chat-title").innerHTML = `${persona.emoji} ${persona.name} <span class="ct-sub">${esc(scenarioLabel(scenario))}</span>`;
   showView("chat");
   if (!existing || conv.messages.length === 0) {
     if (conv.demo) {
@@ -353,7 +363,7 @@ async function endAndReview() {
   if (!conv || conv.messages.length === 0) return backHome();
   const btn = $("#end-chat");
   btn.disabled = true;
-  btn.textContent = "復盤中…";
+  btn.textContent = t("endChatBusy");
   try {
     const review = await requestReview(conv, conv.persona);
     conv.review = review;
@@ -363,7 +373,7 @@ async function endAndReview() {
     alert(`復盤失敗：${e.message}`);
   }
   btn.disabled = false;
-  btn.textContent = "結束 & 復盤";
+  btn.textContent = t("endChat");
 }
 
 function showReview(review) {
@@ -392,19 +402,19 @@ function showReview(review) {
 
   $("#review-body").innerHTML = `
     <p class="rv-overall">${esc(review.overall)}</p>
-    ${sect("👍 做得好的地方", review.strengths)}
-    ${corr ? `<section class="rv"><h3>✏️ 更自然的說法</h3><ul class="corrections">${corr}</ul></section>` : ""}
-    ${slang ? `<section class="rv"><h3>🇹🇼 用語 & 場合</h3><ul class="slang">${slang}</ul></section>` : ""}
-    ${sect("🎵 聲調筆記", review.tone_notes, "tone")}
-    ${vocab ? `<section class="rv"><h3>📚 值得學的字</h3><ul class="vocab">${vocab}</ul></section>` : ""}
-    ${sect("🎯 下次練習", review.next_practice)}
-    <button id="save-vocab" class="btn secondary">把這些字加進單字卡 →</button>
+    ${sect(t("rvStrengths"), review.strengths)}
+    ${corr ? `<section class="rv"><h3>${t("rvCorr")}</h3><ul class="corrections">${corr}</ul></section>` : ""}
+    ${slang ? `<section class="rv"><h3>${t("rvSlang")}</h3><ul class="slang">${slang}</ul></section>` : ""}
+    ${sect(t("rvTone"), review.tone_notes, "tone")}
+    ${vocab ? `<section class="rv"><h3>${t("rvVocab")}</h3><ul class="vocab">${vocab}</ul></section>` : ""}
+    ${sect(t("rvNext"), review.next_practice)}
+    <button id="save-vocab" class="btn secondary">${t("saveVocab")}</button>
   `;
   $("#save-vocab").onclick = () => {
     const added = saveReviewVocab(review);
     $("#save-vocab").textContent = added.length
-      ? `✓ 加了 ${added.length} 個字`
-      : "都已經在單字卡裡了 😄";
+      ? t("savedN", { n: added.length })
+      : t("savedAll");
     renderHome();
   };
   r.classList.add("open");
@@ -468,6 +478,7 @@ async function boot() {
   // demo banner
   $("#demo-banner").style.display = getSettings().apiKey ? "none" : "";
 
+  applyI18n();
   renderHome();
   // SW hygiene: drop duplicate query-versioned registrations; the stable
   // "sw.js" registration in index.html takes over (byte-diff updates).
@@ -505,7 +516,7 @@ async function boot() {
     $$(".persona-card").forEach((c) => c.classList.remove("sel"));
     card.classList.add("sel");
     const p = getPersona(card.dataset.persona);
-    $("#persona-bio").textContent = `${p.taglineEn}`;
+    $("#persona-bio").textContent = personaTag(p);
   });
   $("#scenario-row").addEventListener("click", (e) => {
     const chip = e.target.closest(".chip");
