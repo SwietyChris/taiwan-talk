@@ -1,14 +1,14 @@
 // chat.mjs — conversation flow: state, Mistral calls, bubble rendering,
 // demo mode (no key), save-word, per-message translation.
 
-import { getPersona, getScenario, buildSystemPrompt } from "./personas.mjs?v=16";
-import { getSettings } from "./store.mjs?v=16";
-import { addSavedWord } from "./store.mjs?v=16";
-import { chat, transcribeAudio } from "./mistral.mjs?v=16";
-import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=16";
-import { toTraditional } from "./hanzi.mjs?v=16";
-import { t } from "./i18n.mjs?v=16";
-import { speak, stopSpeaking, Recorder, pickBestZhVoice, LiveMic, waitForTtsDone, browserRecognitionSupported, listenBrowser, unlockAudio } from "./speech.mjs?v=16";
+import { getPersona, getScenario, buildSystemPrompt } from "./personas.mjs?v=17";
+import { getSettings } from "./store.mjs?v=17";
+import { addSavedWord } from "./store.mjs?v=17";
+import { chat, transcribeAudio } from "./mistral.mjs?v=17";
+import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=17";
+import { toTraditional } from "./hanzi.mjs?v=17";
+import { t } from "./i18n.mjs?v=17";
+import { speak, stopSpeaking, Recorder, pickBestZhVoice, LiveMic, waitForTtsDone, browserRecognitionSupported, listenBrowser, unlockAudio } from "./speech.mjs?v=17";
 
 export class Conversation {
   constructor(personaId, scenarioId) {

@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=16" />
+  <link rel="stylesheet" href="css/style.css?v=17" />
 </head>
 <body>
   <header class="topbar">
@@ -57,7 +57,7 @@
 
     <footer class="foot" data-i18n-html="footer">
       你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v16</b>
+      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v17</b>
     </footer>
   </main>
 
@@ -171,24 +171,32 @@
     <div id="fc-practice-panel" class="fc-session" style="display:none">
       <div class="fc-progress"><div id="fcp-progress-fill"></div></div>
       <div class="fc-nav">
-        <button id="fcp-prev" class="icon-btn" data-i18n-title="prevT" title="◀ 上一個">◀</button>
+        <button id="fcp-prev" class="icon-btn" data-i18n-title="prevT" title="◀ 上一張">◀</button>
         <div id="fcp-count" class="fc-count"></div>
-        <button id="fcp-next" class="icon-btn" data-i18n-title="nextWord" title="下一個 ▶">▶</button>
+        <button id="fcp-next" class="icon-btn" data-i18n-title="nextT" title="下一張 ▶">▶</button>
         <button id="fcp-shuffle" class="icon-btn" data-i18n-title="shuffleT" title="🔀 洗牌">🔀</button>
       </div>
-      <div class="fc-card">
-        <div id="fcp-en" class="fc-en big-en"></div>
-        <div class="fc-hint" data-i18n="practiceHint">看英文，用中文唸出這個詞（或打出來）</div>
-        <div id="fcp-target" class="fc-py"></div>
-        <div class="chat-input-row">
-          <input id="fcp-input" type="text" data-i18n-ph="practicePh" placeholder="打出來…或按 🎤 說" />
-          <button id="fcp-mic" class="icon-btn mic" title="🎤">🎤</button>
-          <button id="fcp-send" class="icon-btn send" title="➤">➤</button>
+      <div class="fc-card fcp-card">
+        <div id="fcp-word" class="fc-word"></div>
+        <div id="fcp-py" class="fc-py"></div>
+        <div id="fcp-en" class="fc-en"></div>
+        <div class="fcp-listen">
+          <button id="fcp-listen" class="btn small secondary" data-i18n="listenBtn2">🔊 Listen</button>
+          <button id="fcp-listen-08" class="btn small secondary">0.8×</button>
+          <button id="fcp-listen-07" class="btn small secondary">0.7×</button>
         </div>
-        <div id="fcp-feedback" class="tl-feedback"></div>
-        <div class="fc-grades" style="display:flex">
-          <button id="fcp-replay" class="btn small secondary">🔊</button>
+        <div class="fcp-quick">
+          <button id="fcp-ask-tw" class="btn small secondary" data-i18n="askTw">台灣人怎麼用？</button>
+          <button id="fcp-ask-ex" class="btn small secondary" data-i18n="askExamples">3 個例句</button>
+          <button id="fcp-ask-quiz" class="btn small secondary" data-i18n="askQuiz">考我</button>
+          <button id="fcp-reset" class="btn small secondary" data-i18n="resetConv">↺</button>
         </div>
+      </div>
+      <div id="fcp-thread" class="fcp-thread"></div>
+      <div class="chat-input-row">
+        <input id="fcp-input" type="text" data-i18n-ph="practiceInputPh" placeholder="用這個詞造句，或問問題…" />
+        <button id="fcp-mic" class="icon-btn mic" title="🎤">🎤</button>
+        <button id="fcp-send" class="btn primary small" data-i18n="checkBtn">Check with Mistral</button>
       </div>
     </div>
 
@@ -296,6 +304,6 @@
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=16"></script>
+  <script type="module" src="js/app.mjs?v=17"></script>
 </body>
 </html>

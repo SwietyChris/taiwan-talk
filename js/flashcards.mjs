@@ -3,25 +3,25 @@
 // - home/list view: all words of the selected list with pinyin + English
 //   (Mistral-generated, cached), 🔊 pronunciation, ⭐ add-to-review, ✏️ edit
 //   English, 🗑 delete
-// - review session: ◀ ▶ arrows + tap-to-flip, grade Again/Hard/Good/Easy
-//   (SM-2-lite, localStorage); practices every due/new word of the list
-// - 🎤 practice with Mistral: see English, say/type the word, Voxtral
-//   transcribes, Mistral judges, the word is spoken with the zh-TW OS voice
+// - review session: ◀ ▶ 🔀 + tap-to-flip, ⭐ add-to-review; covers the whole list
+// - 🎤 practice with Mistral (bahasa-cards style): per-card coach chat —
+//   Listen/0.8×/0.7×, quick prompts (locals usage / examples / quiz), and a
+//   thread where you write or speak a sentence and Mistral corrects + adds
+//   Taiwan-life context and speakable example sentences (zh-TW OS voice)
 
-import { WORDLIST } from "./wordlist.mjs?v=16";
-import { load, save, getSettings } from "./store.mjs?v=16";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=16";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=16";
-import { t } from "./i18n.mjs?v=16";
+import { WORDLIST } from "./wordlist.mjs?v=17";
+import { load, save, getSettings } from "./store.mjs?v=17";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=17";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=17";
+import { t } from "./i18n.mjs?v=17";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
 
-const DAY = 86400000;
 export const REVIEW_ID = "review";
 let selectedLevel = "novice1";
 let session = null; // {queue, idx}
-let practice = null; // {words, idx}
+let practice = null; // {words, idx, convos: {key: {history, nodes, input}}, busy}
 let recorder = null;
 let listLimit = 200;
 
@@ -54,6 +54,11 @@ function currentListWords() {
   const lv = levelById(selectedLevel);
   if (!lv) return [];
   return lv.words.filter((row) => !isDeleted(keyOf(lv.id, row[1]))).map((row) => ({ key: keyOf(lv.id, row[1]), levelId: lv.id, row }));
+}
+
+function speakZh(text, mul = 1) {
+  const s = getSettings();
+  speak(text, { rate: (s.ttsRate || 0.95) * mul, voice: pickBestZhVoice(s.ttsVoice) });
 }
 
 // ---------- translations (Mistral, cached) ----------
@@ -126,13 +131,11 @@ export function renderCardsHome() {
   const words = currentListWords();
   $("#fc-summary").textContent = `${t("wordsN", { n: words.length })} · ${t("reviewN", { n: rv.length })}`;
 
-  // hide session/practice panels
   $("#fc-session").style.display = "none";
   $("#fc-practice-panel").style.display = "none";
   $("#fc-list").style.display = "";
 
   renderList();
-  // auto-translate the visible slice (cached afterwards)
   const visible = words.slice(0, listLimit).map((w) => w.key);
   if (getSettings().apiKey && visible.some((k) => !translations()[k])) {
     ensureTranslations(visible).then(() => { if (!session && !practice) renderList(); }).catch(() => {});
@@ -160,8 +163,8 @@ function renderList() {
       div.appendChild(b);
       return b;
     };
-    mkBtn("🔊", t("fcSpeakTitle"), () => speak(firstAlt(w.row[1]), { rate: 0.85, voice: pickBestZhVoice(getSettings().ttsVoice) }));
-    mkBtn(rv.has(w.key) ? "⭐" : "☆", t("addReview"), (b) => { rv.has(w.key) ? removeFromReview(w.key) : addToReview(w.key); renderCardsHome(); });
+    mkBtn("🔊", t("fcSpeakTitle"), () => speakZh(firstAlt(w.row[1]), 0.9));
+    mkBtn(rv.has(w.key) ? "⭐" : "☆", t("addReview"), () => { rv.has(w.key) ? removeFromReview(w.key) : addToReview(w.key); renderCardsHome(); });
     mkBtn("✏️", t("editCard"), (b, rowEl) => editRow(rowEl, w.key));
     mkBtn("🗑", t("delCard"), () => { deleteCard(w.key); renderCardsHome(); });
     frag.appendChild(div);
@@ -262,7 +265,7 @@ function renderSessionCard() {
   $("#fc-meta").textContent = [ctxOf(w.row), w.row[3], levelById(w.levelId)?.en].filter(Boolean).join(" · ");
   $(".fc-front").style.display = "";
   $(".fc-back").style.display = "none";
-  $(".fc-grades").style.display = "none";
+  $(".fc-grades").style.display = "flex";
   $("#fc-prev").disabled = session.idx === 0;
   $("#fc-next").disabled = session.idx === session.queue.length - 1;
   const inRv = reviewList().includes(w.key);
@@ -280,8 +283,7 @@ async function flipCard() {
   }
   $(".fc-front").style.display = "none";
   $(".fc-back").style.display = "";
-  $(".fc-grades").style.display = "flex";
-  speak(firstAlt(w.row[1]), { rate: 0.85, voice: pickBestZhVoice(getSettings().ttsVoice) });
+  speakZh(firstAlt(w.row[1]), 0.9);
 }
 
 function shuffleRest(get) {
@@ -305,65 +307,230 @@ function moveSession(d) {
   renderSessionCard();
 }
 
-// ---------- practice with Mistral ----------
+// ---------- practice with Mistral: per-card coach chat (bahasa-cards style) ----------
+
+const COACH_SCHEMA = {
+  type: "object",
+  properties: {
+    badge: { type: "string" },
+    reply: { type: "string" },
+    corrected_zh: { type: "string" },
+    corrected_py: { type: "string" },
+    corrected_en: { type: "string" },
+    tw_context: { type: "string" },
+    examples: {
+      type: "array",
+      items: { type: "object", properties: { zh: { type: "string" }, py: { type: "string" }, en: { type: "string" }, note: { type: "string" } }, required: ["zh", "py", "en", "note"] },
+    },
+    history: { type: "array", items: { type: "object", properties: { role: { type: "string" }, content: { type: "string" } }, required: ["role", "content"] } },
+  },
+  required: ["badge", "reply", "corrected_zh", "corrected_py", "corrected_en", "tw_context", "examples", "history"],
+};
+
+function coachSystem(w) {
+  return [
+    "You are a warm, snappy Mandarin coach helping Chris practice vocabulary for everyday life in Taiwan (university students, Gen Z).",
+    `Flashcard -> word: "${w.row[1]}" (pinyin: ${w.row[2] || "?"}) | English: "${tr(w.key) || "?"}" | POS: ${w.row[3] || "?"}.`,
+    'Reply in English (Chris reads English), but ALL Chinese in examples/corrections must be Traditional with pinyin in the py field. Phone-friendly: reply 1-3 short sentences, tw_context 1-2 short sentences, examples at most 3 short sentences (or [] on quick follow-ups unless examples requested).',
+    "Tailor tips to real Taiwan student life: casual vs polite register, slang (超讚, 母湯, 歹勢, 笑死), night market / bubble tea / LINE culture. Never mainland slang. Output JSON only.",
+  ].join("\n");
+}
+
+function coachUserPrompt(w, mode, userText) {
+  const target = firstAlt(w.row[1]);
+  const en = tr(w.key) || "?";
+  if (mode === "tw") return `Briefly explain how Taiwanese locals/students use "${target}" ("${en}") in daily life (casual vs polite), and give 2 short examples.`;
+  if (mode === "examples") return `Give 3 short, natural everyday Mandarin sentences using "${target}" ("${en}") for life in Taiwan.`;
+  if (mode === "quiz") return `Quiz Chris on "${target}" ("${en}"): ask him to say the word aloud or use it in a sentence. Put the quiz question in reply only; do NOT reveal the answer in examples.`;
+  if (mode === "followup") return userText.trim();
+  return `Check Chris's Mandarin about "${target}" ("${en}") and add a short Taiwan note:\n"${userText.trim()}"`;
+}
 
 async function startPractice() {
   const s = getSettings();
   if (!s.apiKey) { $("#fc-summary").textContent = t("needKey"); return; }
   const words = currentListWords();
-  practice = { words: [...words].sort(() => Math.random() - 0.5), idx: 0 }; // whole list
+  practice = { words: [...words].sort(() => Math.random() - 0.5), idx: 0, convos: {}, busy: false }; // whole list
   $("#fc-list").style.display = "none";
   $("#fc-session").style.display = "none";
   $("#fc-practice-panel").style.display = "";
   ensureTranslations(practice.words.slice(0, 12).map((w) => w.key)).catch(() => {});
-  renderPracticeWord();
+  renderPracticeCard();
 }
 
-function renderPracticeWord() {
+function convOf(key) {
+  practice.convos[key] = practice.convos[key] || { history: [], nodes: [], input: "" };
+  return practice.convos[key];
+}
+
+function renderPracticeCard() {
   if (!practice || practice.idx >= practice.words.length) {
     practice = null;
     renderCardsHome();
     return;
   }
   const w = practice.words[practice.idx];
+  const key = w.key;
+  // stash current thread, restore this card's
+  const thread = $("#fcp-thread");
+  const prevKey = practice.lastKey;
+  if (prevKey && prevKey !== key && practice.convos[prevKey]) {
+    practice.convos[prevKey].nodes = [...thread.children];
+    practice.convos[prevKey].input = $("#fcp-input").value;
+  }
+  practice.lastKey = key;
+  const conv = convOf(key);
   $("#fcp-count").textContent = `${practice.idx + 1} / ${practice.words.length}`;
   $("#fcp-progress-fill").style.width = `${(practice.idx / practice.words.length) * 100}%`;
-  $("#fcp-en").textContent = tr(w.key) || t("translating");
-  if (!tr(w.key)) ensureTranslations([w.key]).then(() => { if (practice) $("#fcp-en").textContent = tr(w.key) || w.row[1]; }).catch(() => {});
-  $("#fcp-target").textContent = "";
-  $("#fcp-feedback").innerHTML = "";
-  $("#fcp-input").value = "";
+  $("#fcp-word").textContent = w.row[1];
+  $("#fcp-py").textContent = w.row[2] || "";
+  $("#fcp-en").textContent = tr(key) || t("translating");
+  if (!tr(key)) ensureTranslations([key]).then(() => { if (practice?.lastKey === key) $("#fcp-en").textContent = tr(key) || w.row[1]; }).catch(() => {});
+  thread.replaceChildren(...(conv.nodes || []));
+  $("#fcp-input").value = conv.input || "";
   $("#fcp-prev").disabled = practice.idx === 0;
   $("#fcp-next").disabled = practice.idx === practice.words.length - 1;
 }
 
-async function judgePractice() {
-  const s = getSettings();
-  const w = practice?.words[practice.idx];
-  if (!w || !practice) return;
-  const said = $("#fcp-input").value.trim();
-  if (!said) return;
-  const target = firstAlt(w.row[1]);
-  $("#fcp-feedback").innerHTML = `<div class="tl-note">…</div>`;
+function listenRow(text) {
+  const row = document.createElement("span");
+  row.className = "pt-listen";
+  for (const [label, mul] of [["🔊", 1], ["0.8×", 0.8], ["0.7×", 0.7]]) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn small secondary pt-speed";
+    b.textContent = label;
+    b.title = label === "🔊" ? t("listenBtn") : label;
+    b.onclick = () => speakZh(text, mul);
+    row.appendChild(b);
+  }
+  return row;
+}
+
+function threadEl() { return $("#fcp-thread"); }
+function scrollThread() { const th = threadEl(); th.scrollTop = th.scrollHeight; }
+
+function appendUserTurn(text) {
+  const d = document.createElement("div");
+  d.className = "pt-user";
+  d.textContent = text;
+  threadEl().appendChild(d);
+  scrollThread();
+}
+
+function appendCoachTurn(r) {
+  const card = document.createElement("div");
+  card.className = "pt-coach";
+  const badge = document.createElement("span");
+  badge.className = "pt-badge";
+  badge.textContent = r.badge || t("coachBadge");
+  card.appendChild(badge);
+  if (r.corrected_zh) {
+    const box = document.createElement("div");
+    box.className = "pt-correction";
+    const row = document.createElement("div");
+    row.className = "pt-phrase-row";
+    const strong = document.createElement("strong");
+    strong.textContent = r.corrected_zh;
+    row.append(strong, listenRow(r.corrected_zh));
+    box.appendChild(row);
+    if (r.corrected_py) { const py = document.createElement("div"); py.className = "py"; py.textContent = r.corrected_py; box.appendChild(py); }
+    if (r.corrected_en) { const g = document.createElement("p"); g.className = "pt-gloss"; g.textContent = r.corrected_en; box.appendChild(g); }
+    card.appendChild(box);
+  }
+  if (r.reply) { const p = document.createElement("p"); p.className = "pt-reply"; p.textContent = r.reply; card.appendChild(p); }
+  if (r.tw_context) {
+    const box = document.createElement("div");
+    box.className = "pt-ctx";
+    const h = document.createElement("strong");
+    h.textContent = t("twContext");
+    const p = document.createElement("p");
+    p.textContent = r.tw_context;
+    box.append(h, p);
+    card.appendChild(box);
+  }
+  if (Array.isArray(r.examples) && r.examples.length) {
+    const h = document.createElement("strong");
+    h.textContent = t("examplesH");
+    card.appendChild(h);
+    const ul = document.createElement("ul");
+    ul.className = "pt-examples";
+    for (const ex of r.examples) {
+      if (!ex?.zh) continue;
+      const li = document.createElement("li");
+      const row = document.createElement("div");
+      row.className = "pt-phrase-row";
+      const strong = document.createElement("strong");
+      strong.textContent = ex.zh;
+      row.append(strong, listenRow(ex.zh));
+      li.appendChild(row);
+      if (ex.py) { const py = document.createElement("div"); py.className = "py"; py.textContent = ex.py; li.appendChild(py); }
+      const en = document.createElement("p");
+      en.textContent = ex.note ? `${ex.en} · ${ex.note}` : ex.en;
+      li.appendChild(en);
+      ul.appendChild(li);
+    }
+    card.appendChild(ul);
+  }
+  threadEl().appendChild(card);
+  scrollThread();
+}
+
+function appendErrorTurn(e) {
+  const d = document.createElement("div");
+  d.className = "pt-coach pt-error";
+  d.textContent = `⚠️ ${e?.message || "Mistral error"}`;
+  threadEl().appendChild(d);
+  scrollThread();
+}
+
+async function coach(mode, userText = "", label = "") {
+  if (!practice || practice.busy) return;
+  const w = practice.words[practice.idx];
+  if (!w) return;
+  const key = w.key;
+  const conv = convOf(key);
+  if (label) appendUserTurn(label);
+  else if (userText) appendUserTurn(userText);
+  conv.input = $("#fcp-input").value = "";
+  const pending = document.createElement("div");
+  pending.className = "pt-coach pt-loading";
+  pending.textContent = t("asking");
+  threadEl().appendChild(pending);
+  scrollThread();
+  practice.busy = true;
   try {
+    const s = getSettings();
     const out = await chatJson({
       apiKey: s.apiKey,
       model: s.model,
-      schemaName: "judgement",
-      schema: { type: "object", properties: { ok: { type: "boolean" }, note: { type: "string" } }, required: ["ok", "note"] },
+      schemaName: "coach",
+      schema: COACH_SCHEMA,
       messages: [
-        { role: "system", content: `You are a friendly Mandarin tutor. Target word: ${target} (pinyin: ${w.row[2] || "?"}, meaning: ${tr(w.key) || "?"}). The learner said/typed: "${said}". Decide if they produced the target word (tolerate homophones/extra words/English mixed in — the target must be clearly there). Output JSON only: {"ok": true/false, "note": "1-2 short friendly sentences in Traditional Chinese, target word with pinyin in parentheses; if wrong, show the correct word"}.` },
-        { role: "user", content: "Judge." },
+        { role: "system", content: coachSystem(w) },
+        ...conv.history.slice(-6),
+        { role: "user", content: coachUserPrompt(w, mode, userText) },
       ],
-      maxTokens: 300,
+      maxTokens: 900,
     });
-    $("#fcp-target").textContent = `${w.row[1]}  ${w.row[2] || ""}`;
-    $("#fcp-feedback").innerHTML = `<div class="tl-note${out?.ok ? "" : " bad"}">${out?.ok ? "✅" : "✏️"} ${out?.note || ""}</div>`;
-    speak(target, { rate: 0.8, voice: pickBestZhVoice(s.ttsVoice) });
-    if (!out?.ok) addToReview(w.key); // mistakes go to the ⭐ review deck
+    if (Array.isArray(out?.history)) conv.history = out.history.slice(-8);
+    pending.remove();
+    appendCoachTurn(out);
   } catch (e) {
-    $("#fcp-feedback").innerHTML = `<div class="tl-note bad">⚠️ ${e.message}</div>`;
+    pending.remove();
+    appendErrorTurn(e);
+  } finally {
+    practice.busy = false;
   }
+}
+
+function sendPractice() {
+  if (!practice || practice.busy) return;
+  const text = $("#fcp-input").value.trim();
+  if (!text) return;
+  const conv = convOf(practice.words[practice.idx].key);
+  const mode = conv.history.length ? "followup" : "sentence";
+  coach(mode, text, text);
 }
 
 async function practiceMic() {
@@ -380,7 +547,7 @@ async function practiceMic() {
       const text = await transcribeAudio({ apiKey: s.apiKey, blob });
       if (text) $("#fcp-input").value = ($("#fcp-input").value + " " + text).trim();
     } catch (e) {
-      $("#fcp-feedback").innerHTML = `<div class="tl-note bad">⚠️ ${e.message}</div>`;
+      appendErrorTurn(e);
     }
     btn.textContent = "🎤";
     return;
@@ -389,7 +556,7 @@ async function practiceMic() {
     recorder = await new Recorder().start();
     btn.classList.add("recording");
   } catch {
-    $("#fcp-feedback").innerHTML = `<div class="tl-note bad">⚠️ ${t("tlMicFail")}</div>`;
+    appendErrorTurn(new Error(t("tlMicFail")));
   }
 }
 
@@ -405,7 +572,7 @@ export function initCards() {
   $("#fc-card").onclick = flipCard;
   $("#fc-speak").onclick = (e) => {
     e.stopPropagation();
-    if (session) speak(firstAlt(session.queue[session.idx].row[1]), { rate: 0.85, voice: pickBestZhVoice(getSettings().ttsVoice) });
+    if (session) speakZh(firstAlt(session.queue[session.idx].row[1]), 0.9);
   };
   $("#fc-shuffle").onclick = () => { if (session) { shuffleRest(() => session); renderSessionCard(); } };
   $("#fc-prev").onclick = () => moveSession(-1);
@@ -418,19 +585,36 @@ export function initCards() {
   };
   $("#fc-reset").onclick = () => {
     if (!confirm(t("resetConfirm"))) return;
-    st().cards = {}; // clear learned/SRS state; translations, review deck, deletions kept
+    st().cards = {};
     save();
     renderCardsHome();
   };
-  $("#fcp-send").onclick = judgePractice;
-  $("#fcp-input").addEventListener("keydown", (e) => { if (e.key === "Enter") judgePractice(); });
+  // practice (coach) wiring
+  $("#fcp-send").onclick = sendPractice;
+  $("#fcp-input").addEventListener("keydown", (e) => { if (e.key === "Enter") sendPractice(); });
   $("#fcp-mic").onclick = practiceMic;
-  $("#fcp-next").onclick = () => { if (practice) { practice.idx++; ensureTranslations(practice.words.slice(practice.idx, practice.idx + 12).map((w) => w.key)).catch(() => {}); renderPracticeWord(); } };
-  $("#fcp-shuffle").onclick = () => { if (practice) { shuffleRest(() => practice); renderPracticeWord(); } };
-  $("#fcp-prev").onclick = () => { if (practice && practice.idx > 0) { practice.idx--; renderPracticeWord(); } };
-  $("#fcp-replay").onclick = () => {
-    if (practice) speak(firstAlt(practice.words[practice.idx].row[1]), { rate: 0.8, voice: pickBestZhVoice(getSettings().ttsVoice) });
+  $("#fcp-listen").onclick = () => practice && speakZh(firstAlt(practice.words[practice.idx].row[1]), 1);
+  $("#fcp-listen-08").onclick = () => practice && speakZh(firstAlt(practice.words[practice.idx].row[1]), 0.8);
+  $("#fcp-listen-07").onclick = () => practice && speakZh(firstAlt(practice.words[practice.idx].row[1]), 0.7);
+  $("#fcp-ask-tw").onclick = () => coach("tw", "", t("askTw"));
+  $("#fcp-ask-ex").onclick = () => coach("examples", "", t("askExamples"));
+  $("#fcp-ask-quiz").onclick = () => coach("quiz", "", t("askQuiz"));
+  $("#fcp-reset").onclick = () => {
+    if (!practice) return;
+    const conv = convOf(practice.words[practice.idx].key);
+    conv.history = [];
+    conv.nodes = [];
+    $("#fcp-thread").replaceChildren();
   };
+  const step = (d) => {
+    if (!practice) return;
+    practice.idx = Math.min(Math.max(practice.idx + d, 0), practice.words.length - 1);
+    ensureTranslations(practice.words.slice(practice.idx, practice.idx + 12).map((w) => w.key)).catch(() => {});
+    renderPracticeCard();
+  };
+  $("#fcp-next").onclick = () => step(1);
+  $("#fcp-prev").onclick = () => step(-1);
+  $("#fcp-shuffle").onclick = () => { if (practice) { shuffleRest(() => practice); renderPracticeCard(); } };
 }
 
 export function cardsOnShow() {
