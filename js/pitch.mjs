@@ -145,7 +145,9 @@ export class PitchTracker {
     this.frames = [];
     this.running = false;
     this.raf = 0;
-    this.onFrame = null; // optional cb(f0)
+    this.onFrame = null; // optional cb(f0, rms)
+    this.maxRms = 0;
+    this.stats = null;
   }
 
   async start() {
@@ -153,13 +155,17 @@ export class PitchTracker {
     this.ctx = unlockAudio();
     if (this.ctx.state === "suspended") await this.ctx.resume();
     this.stream = await navigator.mediaDevices.getUserMedia({
-      audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
+      audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true },
     });
+    // iOS: after the getUserMedia await the shared context can be suspended
+    // again — resume it here, before wiring the graph.
+    if (this.ctx.state === "suspended") await this.ctx.resume().catch(() => {});
     const src = this.ctx.createMediaStreamSource(this.stream);
-    // iOS: route through a zero-gain node to destination so the input graph
-    // actually gets pulled/processed (without it, analyser can see silence)
+    // iOS: route through a ~zero-gain node to destination so the input graph
+    // actually gets pulled/processed (without it, analyser can see silence).
+    // gain is 0.0001 (not exactly 0) because some iOS builds skip zero-gain nodes.
     const outGain = this.ctx.createGain();
-    outGain.gain.value = 0;
+    outGain.gain.value = 0.0001;
     src.connect(outGain);
     outGain.connect(this.ctx.destination);
     this.analyser = this.ctx.createAnalyser();
@@ -170,12 +176,15 @@ export class PitchTracker {
     this.running = true;
     const loop = () => {
       if (!this.running) return;
+      if (this.ctx.state === "suspended") this.ctx.resume().catch(() => {});
       this.analyser.getFloatTimeDomainData(this.buf);
+      let rms = 0;
+      for (let i = 0; i < this.buf.length; i++) rms += this.buf[i] * this.buf[i];
+      rms = Math.sqrt(rms / this.buf.length);
+      if (rms > this.maxRms) this.maxRms = rms;
       const f0 = detectPitch(this.buf, this.ctx.sampleRate);
-      if (f0) {
-        this.frames.push({ t: this.ctx.currentTime, f0 });
-        this.onFrame?.(f0);
-      }
+      if (f0) this.frames.push({ t: this.ctx.currentTime, f0 });
+      this.onFrame?.(f0, rms);
       this.raf = requestAnimationFrame(loop);
     };
     this.raf = requestAnimationFrame(loop);
@@ -190,6 +199,7 @@ export class PitchTracker {
     // Closing it would kill all later mic usage (the 'works once then dies' bug).
     this.stream = null;
     this.analyser = null;
+    this.stats = { rawCount: this.frames.length, maxRms: +this.maxRms.toFixed(5), ctxState: this.ctx?.state || "?" };
     return smoothContour(this.frames);
   }
 }

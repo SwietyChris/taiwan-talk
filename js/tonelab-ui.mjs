@@ -84,37 +84,54 @@ async function recordAttempt() {
     return;
   }
   const btn = $("#tl-record");
+  const fill = document.getElementById("tl-level-fill");
+  if (fill) fill.style.width = "0%";
   btn.classList.add("recording");
   btn.textContent = t("tlRecording");
   $("#tl-score").innerHTML = "";
   drawChart();
   tracker = new PitchTracker();
+  // live level meter while recording (f0 may be null, rms is always there)
+  tracker.onFrame = (f0, rms) => {
+    if (fill) fill.style.width = Math.min(100, Math.round((rms || 0) * 400)) + "%";
+  };
+  let frames = null;
+  let stats = null;
   try {
     await tracker.start();
     await new Promise((r) => setTimeout(r, 2400));
+    frames = await tracker.stop();
+    stats = tracker.stats;
   } catch {
+    tracker = null;
     btn.classList.remove("recording");
     btn.textContent = t("tlRecord");
-    tracker = null;
+    if (fill) fill.style.width = "0%";
     $("#tl-feedback").innerHTML = `<div class="tl-note bad">${t("tlMicFail")}</div>`;
     return;
   }
-  const frames = await tracker.stop();
-  const lv = document.getElementById("tl-level-fill");
-  if (lv) lv.style.width = "0%";
-  const fill = document.getElementById("tl-level-fill");
-  if (fill) fill.style.width = "0%";
   tracker = null;
   btn.classList.remove("recording");
   btn.textContent = t("tlRecord");
+  if (fill) fill.style.width = "0%";
 
   const split = splitSyllables(frames);
   if (!split) {
-    $("#tl-feedback").innerHTML = `<div class="tl-note bad">${t("tlNoSound")}</div>`;
+    $("#tl-feedback").innerHTML = `<div class="tl-note bad">${t("tlNoSoundDetail", {
+      frames: stats?.rawCount ?? 0,
+      rms: stats?.maxRms ?? 0,
+      ctx: stats?.ctxState || "?",
+    })}</div>`;
     return;
   }
   const pair = pairById(currentPairId);
-  const result = scoreAttempt(split, pair);
+  let result;
+  try {
+    result = scoreAttempt(split, pair);
+  } catch (e) {
+    $("#tl-feedback").innerHTML = `<div class="tl-note bad">scoring error: ${e.message}</div>`;
+    return;
+  }
   recordProdScore(currentPairId, result.overall);
 
   lastUserCurve = result.curve;
