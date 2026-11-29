@@ -1,4 +1,5 @@
 // pitch.mjs — inline pitch (f0) tracking with the Web Audio API.
+import { unlockAudio } from "./speech.mjs";
 // Autocorrelation detector (Chris Wilson style) + parabolic interpolation.
 // Zero dependencies: runs fully offline in the browser.
 
@@ -148,11 +149,12 @@ export class PitchTracker {
   }
 
   async start() {
+    // create/resume the AudioContext SYNCHRONOUSLY (user gesture) before any await
+    this.ctx = unlockAudio();
+    if (this.ctx.state === "suspended") await this.ctx.resume();
     this.stream = await navigator.mediaDevices.getUserMedia({
       audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
     });
-    const AC = window.AudioContext || window.webkitAudioContext;
-    this.ctx = new AC({ sampleRate: 48000 });
     const src = this.ctx.createMediaStreamSource(this.stream);
     this.analyser = this.ctx.createAnalyser();
     this.analyser.fftSize = 2048;

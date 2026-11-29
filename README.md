@@ -107,3 +107,12 @@ tools/gen-icons.mjs regenerate PWA icons (node tools/gen-icons.mjs)
 Your API key is stored only in this browser's localStorage (per device) and
 sent only to api.mistral.ai. Conversation logs live in localStorage. Nothing
 else is transmitted anywhere.
+
+## iOS / iPhone notes
+
+- Add to Home Screen for the PWA experience; HTTPS is required for mic (GitHub Pages provides it)
+- **Mic on iOS**: the AudioContext is created+resumed synchronously inside the tap handler (iOS suspends contexts created after an await) — tap the mic button once, allow the permission prompt, then speak
+- Voice-in on iPhone uses Voxtral (records m4a); the browser-WebSpeech fallback is Chrome/Edge-only, so keep your API key set on the phone
+- TTS uses the native zh-TW voice (Mei-Jia); tap a 🔊 once per session to unlock audio
+- Tone Lab shows a live level meter while recording — if it stays empty, audio is not flowing
+- Layout is phone-first: stacked persona cards, 44px+ tap targets, 16px inputs (no auto-zoom), safe-area insets

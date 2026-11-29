@@ -6,6 +6,20 @@
 // genuinely Taiwan-accented (zh-TW): Mei-Jia on iPhone/macOS, HsiaoChen /
 // Wan-Lung on Windows (Edge online voices), Google 國語（臺灣）in Chrome/Android.
 
+// iOS Safari quirk: an AudioContext created after an await (e.g. after the
+// getUserMedia permission prompt) starts SUSPENDED and no audio flows even
+// with mic permission granted. So create+resume the shared context
+// SYNCHRONOUSLY inside the tap handler, before any await.
+let sharedAudioCtx = null;
+export function unlockAudio() {
+  if (!sharedAudioCtx) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    sharedAudioCtx = new AC();
+  }
+  if (sharedAudioCtx.state === "suspended") sharedAudioCtx.resume();
+  return sharedAudioCtx;
+}
+
 let voicesCache = null;
 
 export function getVoices() {
@@ -178,11 +192,12 @@ export class LiveMic {
   }
 
   async open() {
+    // create the context synchronously (user gesture) BEFORE awaiting getUserMedia
+    this.ctx = unlockAudio();
+    if (this.ctx.state === "suspended") await this.ctx.resume();
     this.stream = await navigator.mediaDevices.getUserMedia({
       audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
     });
-    const AC = window.AudioContext || window.webkitAudioContext;
-    this.ctx = new AC();
     const src = this.ctx.createMediaStreamSource(this.stream);
     this.analyser = this.ctx.createAnalyser();
     this.analyser.fftSize = 1024;

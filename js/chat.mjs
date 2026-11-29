@@ -7,7 +7,7 @@ import { addSavedWord } from "./store.mjs";
 import { chat, transcribeAudio } from "./mistral.mjs";
 import { ensurePinyin, toPinyin } from "./pinyin.mjs";
 import { toTraditional } from "./hanzi.mjs";
-import { speak, stopSpeaking, Recorder, pickBestZhVoice, LiveMic, waitForTtsDone, browserRecognitionSupported, listenBrowser } from "./speech.mjs";
+import { speak, stopSpeaking, Recorder, pickBestZhVoice, LiveMic, waitForTtsDone, browserRecognitionSupported, listenBrowser, unlockAudio } from "./speech.mjs";
 
 export class Conversation {
   constructor(personaId, scenarioId) {
@@ -305,6 +305,7 @@ export class ChatUI {
 
   // tap mode: click to start, click to stop & send
   async handleMic(micBtn) {
+    unlockAudio(); // iOS: resume AudioContext inside the tap gesture
     const s = getSettings();
     if (this.conv.busy) return;
     if (this.recognition) { this.stopBrowserSTT(micBtn); return; }
@@ -331,6 +332,7 @@ export class ChatUI {
 
   // hold mode: press-and-hold to talk
   async handleMicDown(micBtn) {
+    unlockAudio();
     const s = getSettings();
     if (this.conv.busy || this.recorder || this.recognition || this.live) return;
     stopSpeaking();
@@ -394,6 +396,7 @@ export class ChatUI {
   // live mode: hands-free continuous loop.
   // listen → detect ~pauseSec silence → transcribe (Voxtral) → reply → TTS → repeat.
   async liveStart(micBtn) {
+    unlockAudio();
     if (this.live) return;
     const s = getSettings();
     if (!s.apiKey) {

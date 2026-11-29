@@ -3,7 +3,7 @@
 
 import { PAIRS, pairById, IDEAL, WORDS, quizOptions, randomWord, scoreAttempt } from "./tonelab.mjs";
 import { PitchTracker, splitSyllables } from "./pitch.mjs";
-import { speak, stopSpeaking, pickBestZhVoice } from "./speech.mjs";
+import { speak, stopSpeaking, pickBestZhVoice, unlockAudio } from "./speech.mjs";
 import { getSettings, recordProdScore, recordQuizResult, tonePairAccuracy } from "./store.mjs";
 
 const $ = (s) => document.querySelector(s);
@@ -74,6 +74,7 @@ function hearWord() {
 }
 
 async function recordAttempt() {
+  unlockAudio(); // iOS gesture unlock
   if (tracker) return;
   if (!currentPairId) {
     $("#tl-feedback").innerHTML = `<div class="tl-note">先選一個聲調組合（例如 4-3）</div>`;
@@ -96,6 +97,10 @@ async function recordAttempt() {
     return;
   }
   const frames = await tracker.stop();
+  const lv = document.getElementById("tl-level-fill");
+  if (lv) lv.style.width = "0%";
+  const fill = document.getElementById("tl-level-fill");
+  if (fill) fill.style.width = "0%";
   tracker = null;
   btn.classList.remove("recording");
   btn.textContent = "🎤 錄音";

@@ -385,3 +385,53 @@ input, select, textarea { font-family: inherit; }
   .tl-word { font-size: 32px; }
   .topbar .tabs .tab { padding: 5px 9px; font-size: 11.5px; }
 }
+
+
+/* ---------- Tone Lab level meter ---------- */
+.tl-level {
+  height: 6px; border-radius: 999px; background: #14161f;
+  margin: 10px auto 2px; max-width: 320px; overflow: hidden;
+}
+#tl-level-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #4cc9f0, #7ae582); transition: width 0.08s linear; }
+
+/* ---------- iPhone / small-screen layout ---------- */
+@media (max-width: 640px) {
+  .top-sub { display: none; }
+  .topbar { gap: 8px; padding-left: 12px; padding-right: 12px; }
+  .logo { font-size: 19px; }
+  .topbar .tabs .tab { padding: 6px 10px; font-size: 12px; }
+  .view { padding: 14px 12px 32px; }
+
+  /* personas: stacked full-width rows, emoji left */
+  .persona-grid { grid-template-columns: 1fr; gap: 8px; }
+  .persona-card { flex-direction: row; align-items: center; gap: 12px; padding: 12px 14px; text-align: left; }
+  .p-emoji { font-size: 26px; }
+  .p-name { font-size: 16px; }
+  .p-py { font-size: 11px; }
+  .p-tag { font-size: 11px; text-align: left; }
+
+  /* chat: bigger tap targets, no iOS auto-zoom on focus */
+  #chat-input { font-size: 16px; }
+  .icon-btn { width: 44px; height: 44px; font-size: 20px; }
+  .btn.big { font-size: 16px; }
+  .mic-mode-row { padding: 6px 8px 0; }
+  .mm-pill { padding: 8px 13px; font-size: 13px; min-height: 36px; }
+  .live-chip { font-size: 11px; }
+  .chat-input-row { padding: 6px 8px 2px; gap: 6px; }
+  .mic-hint { font-size: 10px; }
+
+  /* tone lab */
+  .tl-word { font-size: 34px; }
+  .tl-pair-grid { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .tl-pair .p-id { font-size: 15px; }
+  .tl-actions .btn.small { padding: 12px 16px; font-size: 15px; min-height: 44px; }
+  .tl-quiz-opts { grid-template-columns: repeat(2, 1fr); }
+  .tl-opt { padding: 18px 8px; font-size: 22px; min-height: 56px; }
+
+  /* settings sheet: use full height on phones */
+  .sheet { max-height: 92dvh; }
+  .field input[type="password"], .field select, .field textarea { font-size: 16px; }
+
+  /* bigger text toggle sizes still apply, but cap on tiny screens */
+  html.fs-xl { --chat-fs: 22px; --py-fs: 17px; }
+}
