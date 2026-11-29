@@ -8,11 +8,11 @@
 // - 🎤 practice with Mistral: see English, say/type the word, Voxtral
 //   transcribes, Mistral judges, the word is spoken with the zh-TW OS voice
 
-import { WORDLIST } from "./wordlist.mjs?v=14";
-import { load, save, getSettings } from "./store.mjs?v=14";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=14";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=14";
-import { t } from "./i18n.mjs?v=14";
+import { WORDLIST } from "./wordlist.mjs?v=15";
+import { load, save, getSettings } from "./store.mjs?v=15";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=15";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=15";
+import { t } from "./i18n.mjs?v=15";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -284,6 +284,18 @@ async function flipCard() {
   speak(firstAlt(w.row[1]), { rate: 0.85, voice: pickBestZhVoice(getSettings().ttsVoice) });
 }
 
+function shuffleRest(get) {
+  const s = get();
+  if (!s) return;
+  const rest = s.queue ? s.queue : s.words;
+  const tail = rest.splice(s.idx + 1, rest.length - s.idx - 1); // keep current card
+  for (let i = tail.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [tail[i], tail[j]] = [tail[j], tail[i]];
+  }
+  rest.splice(s.idx + 1, 0, ...tail);
+}
+
 function moveSession(d) {
   if (!session) return;
   const n = session.idx + d;
@@ -395,6 +407,7 @@ export function initCards() {
     e.stopPropagation();
     if (session) speak(firstAlt(session.queue[session.idx].row[1]), { rate: 0.85, voice: pickBestZhVoice(getSettings().ttsVoice) });
   };
+  $("#fc-shuffle").onclick = () => { if (session) { shuffleRest(() => session); renderSessionCard(); } };
   $("#fc-prev").onclick = () => moveSession(-1);
   $("#fc-next").onclick = () => moveSession(1);
   $("#fc-addreview").onclick = () => {
@@ -413,6 +426,7 @@ export function initCards() {
   $("#fcp-input").addEventListener("keydown", (e) => { if (e.key === "Enter") judgePractice(); });
   $("#fcp-mic").onclick = practiceMic;
   $("#fcp-next").onclick = () => { if (practice) { practice.idx++; ensureTranslations(practice.words.slice(practice.idx, practice.idx + 12).map((w) => w.key)).catch(() => {}); renderPracticeWord(); } };
+  $("#fcp-shuffle").onclick = () => { if (practice) { shuffleRest(() => practice); renderPracticeWord(); } };
   $("#fcp-prev").onclick = () => { if (practice && practice.idx > 0) { practice.idx--; renderPracticeWord(); } };
   $("#fcp-replay").onclick = () => {
     if (practice) speak(firstAlt(practice.words[practice.idx].row[1]), { rate: 0.8, voice: pickBestZhVoice(getSettings().ttsVoice) });

@@ -3,7 +3,7 @@
 // and dynamic JS strings go through t(key, vars).
 // A ?lang=zh|en URL param overrides the stored setting (testing/sharing links).
 
-import { getSettings, updateSettings } from "./store.mjs?v=14";
+import { getSettings, updateSettings } from "./store.mjs?v=15";
 
 const STRINGS = {
   zh: {
@@ -18,7 +18,7 @@ const STRINGS = {
     startChat: "開始聊天 →",
     savedWords: "單字卡 (未來 FSRS 複習)",
     history: "聊天紀錄",
-    footer: "你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id=\"ver\">v14</b>",
+    footer: "你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id=\"ver\">v15</b>",
     endChat: "結束 & 復盤",
     endChatBusy: "復盤中…",
     micTap: "點按",
@@ -138,6 +138,7 @@ const STRINGS = {
     wordsN: "{n} 詞",
     reviewN: "⭐ 複習 {n}",
     resetProgress: "🔄 重置學習進度",
+    shuffleT: "🔀 洗牌（重洗後面的卡）",
     resetConfirm: "清掉所有「已學」進度？（翻譯、複習卡匣、刪除紀錄會保留）",
     translateAll: "🌐 翻譯全列表",
     translatingList: "翻譯中 {a}/{b}…",
@@ -155,7 +156,7 @@ const STRINGS = {
     startChat: "Start chatting →",
     savedWords: "Word cards (future FSRS deck)",
     history: "Chat history",
-    footer: "Your API key stays in this browser's localStorage on this device — calls go straight to Mistral. Audio uses the device's built-in Taiwanese voice. Made for Chris 🇹🇼 · <b id=\"ver\">v14</b>",
+    footer: "Your API key stays in this browser's localStorage on this device — calls go straight to Mistral. Audio uses the device's built-in Taiwanese voice. Made for Chris 🇹🇼 · <b id=\"ver\">v15</b>",
     endChat: "End & Review",
     endChatBusy: "Reviewing…",
     micTap: "Tap",
@@ -275,6 +276,7 @@ const STRINGS = {
     wordsN: "{n} words",
     reviewN: "⭐ review {n}",
     resetProgress: "🔄 Reset learned",
+    shuffleT: "🔀 shuffle remaining cards",
     resetConfirm: "Clear all learned progress? (translations, review deck and deletions are kept)",
     translateAll: "🌐 Translate whole list",
     translatingList: "translating {a}/{b}…",

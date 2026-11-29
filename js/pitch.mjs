@@ -1,5 +1,5 @@
 // pitch.mjs — inline pitch (f0) tracking with the Web Audio API.
-import { unlockAudio } from "./speech.mjs?v=14";
+import { unlockAudio } from "./speech.mjs?v=15";
 // Autocorrelation detector (Chris Wilson style) + parabolic interpolation.
 // Zero dependencies: runs fully offline in the browser.
 

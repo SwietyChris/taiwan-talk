@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=14" />
+  <link rel="stylesheet" href="css/style.css?v=15" />
 </head>
 <body>
   <header class="topbar">
@@ -57,7 +57,7 @@
 
     <footer class="foot" data-i18n-html="footer">
       你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v14</b>
+      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v15</b>
     </footer>
   </main>
 
@@ -149,6 +149,7 @@
         <button id="fc-prev" class="icon-btn" data-i18n-title="prevT" title="◀ 上一張">◀</button>
         <div id="fc-count" class="fc-count"></div>
         <button id="fc-next" class="icon-btn" data-i18n-title="nextT" title="下一張 ▶">▶</button>
+        <button id="fc-shuffle" class="icon-btn" data-i18n-title="shuffleT" title="🔀 洗牌">🔀</button>
       </div>
       <div id="fc-card" class="fc-card">
         <div class="fc-front">
@@ -173,6 +174,7 @@
         <button id="fcp-prev" class="icon-btn" data-i18n-title="prevT" title="◀ 上一個">◀</button>
         <div id="fcp-count" class="fc-count"></div>
         <button id="fcp-next" class="icon-btn" data-i18n-title="nextWord" title="下一個 ▶">▶</button>
+        <button id="fcp-shuffle" class="icon-btn" data-i18n-title="shuffleT" title="🔀 洗牌">🔀</button>
       </div>
       <div class="fc-card">
         <div id="fcp-en" class="fc-en big-en"></div>
@@ -294,6 +296,6 @@
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=14"></script>
+  <script type="module" src="js/app.mjs?v=15"></script>
 </body>
 </html>
