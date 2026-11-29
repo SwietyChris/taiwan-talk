@@ -8,11 +8,11 @@
 // - 🎤 practice with Mistral: see English, say/type the word, Voxtral
 //   transcribes, Mistral judges, the word is spoken with the zh-TW OS voice
 
-import { WORDLIST } from "./wordlist.mjs?v=13";
-import { load, save, getSettings } from "./store.mjs?v=13";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=13";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=13";
-import { t } from "./i18n.mjs?v=13";
+import { WORDLIST } from "./wordlist.mjs?v=14";
+import { load, save, getSettings } from "./store.mjs?v=14";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=14";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=14";
+import { t } from "./i18n.mjs?v=14";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -54,34 +54,6 @@ function currentListWords() {
   const lv = levelById(selectedLevel);
   if (!lv) return [];
   return lv.words.filter((row) => !isDeleted(keyOf(lv.id, row[1]))).map((row) => ({ key: keyOf(lv.id, row[1]), levelId: lv.id, row }));
-}
-
-// ---------- SRS (SM-2-lite) ----------
-
-export function gradeCard(key, g) {
-  const c = cardsState()[key] || { ef: 2.5, ivl: 0, n: 0, due: 0 };
-  const now = Date.now();
-  if (g === "again") { c.ivl = 0; c.ef = Math.max(1.3, c.ef - 0.2); c.due = now + 10 * 60000; }
-  else if (g === "hard") { c.ivl = c.n === 0 ? 1 : Math.max(1, Math.round(c.ivl * 1.2)); c.ef = Math.max(1.3, c.ef - 0.15); c.due = now + c.ivl * DAY; }
-  else if (g === "good") { c.ivl = c.n === 0 ? 1 : c.n === 1 ? 3 : Math.max(2, Math.round(c.ivl * c.ef)); c.due = now + c.ivl * DAY; }
-  else { c.ivl = Math.round((c.ivl || 1) * c.ef * 1.3) + (c.n === 0 ? 3 : 0); c.ef = Math.min(3, c.ef + 0.15); c.due = now + c.ivl * DAY; }
-  c.n += 1;
-  cardsState()[key] = c;
-  save();
-  return c;
-}
-
-function levelStats(words) {
-  const now = Date.now();
-  const cs = cardsState();
-  let due = 0, learned = 0;
-  for (const w of words) {
-    const c = cs[w.key];
-    if (!c) continue;
-    learned++;
-    if (c.due <= now) due++;
-  }
-  return { due, learned, total: words.length };
 }
 
 // ---------- translations (Mistral, cached) ----------
@@ -136,33 +108,23 @@ function deleteCard(key) {
 export function renderCardsHome() {
   const lvWrap = $("#fc-levels");
   if (!lvWrap) return;
-  const now = Date.now();
-  const cs = cardsState();
   const rv = reviewList().filter((k) => INDEX[k] && !isDeleted(k));
   lvWrap.innerHTML = "";
-  const mkChip = (id, label, count, due) => {
+  const mkChip = (id, label, count) => {
     const b = document.createElement("button");
     b.className = "chip fc-level" + (selectedLevel === id ? " sel" : "");
-    b.innerHTML = `<span>${label}</span> <span class="fc-n">${count}</span>` + (due ? ` <span class="fc-due">${due}</span>` : "");
+    b.innerHTML = `<span>${label}</span> <span class="fc-n">${count}</span>`;
     b.onclick = () => { selectedLevel = id; listLimit = 200; renderCardsHome(); };
     lvWrap.appendChild(b);
   };
-  let rvDue = 0;
-  for (const k of rv) { const c = cs[k]; if (c && c.due <= now) rvDue++; }
-  mkChip(REVIEW_ID, t("reviewDeck"), rv.length, rvDue);
+  mkChip(REVIEW_ID, t("reviewDeck"), rv.length);
   for (const lv of WORDLIST.levels) {
-    let due = 0;
-    for (const row of lv.words) {
-      const c = cs[keyOf(lv.id, row[1])];
-      if (c && c.due <= now) due++;
-    }
     const count = lv.words.filter((row) => !isDeleted(keyOf(lv.id, row[1]))).length;
-    mkChip(lv.id, `${lv.zh} ${lv.en}`, count, due);
+    mkChip(lv.id, `${lv.zh} ${lv.en}`, count);
   }
 
   const words = currentListWords();
-  const { due, learned, total } = levelStats(words);
-  $("#fc-summary").textContent = `${t("dueN", { n: due })} · ${t("newN", { n: total - learned })} · ${t("learnedN", { n: learned })} / ${total}`;
+  $("#fc-summary").textContent = `${t("wordsN", { n: words.length })} · ${t("reviewN", { n: rv.length })}`;
 
   // hide session/practice panels
   $("#fc-session").style.display = "none";
@@ -180,16 +142,13 @@ export function renderCardsHome() {
 function renderList() {
   const el = $("#fc-list");
   if (!el) return;
-  const cs = cardsState();
-  const now = Date.now();
   const rv = new Set(reviewList());
   const words = currentListWords();
   el.innerHTML = "";
   const frag = document.createDocumentFragment();
   for (const w of words.slice(0, listLimit)) {
-    const c = cs[w.key];
     const div = document.createElement("div");
-    div.className = "fc-row" + (c ? (c.due <= now ? " due" : " learned") : "");
+    div.className = "fc-row";
     div.dataset.key = w.key;
     div.innerHTML = `<span class="fc-r-word">${w.row[1]}</span><span class="fc-r-py">${w.row[2] || ""}</span><span class="fc-r-en">${tr(w.key) || "…"}</span>`;
     const mkBtn = (label, title, fn) => {
@@ -277,15 +236,8 @@ async function translateWholeList(btn) {
 // ---------- review session ----------
 
 function startSession() {
-  const now = Date.now();
-  const cs = cardsState();
   const words = currentListWords();
-  const due = words.filter((w) => cs[w.key]?.due && cs[w.key].due <= now);
-  const fresh = words.filter((w) => !cs[w.key]);
-  const rest = words.filter((w) => cs[w.key] && cs[w.key].due > now);
-  const pick = (arr) => [...arr].sort(() => Math.random() - 0.5);
-  // every word of the list, due cards first — due badges never block the rest
-  const queue = [...pick(due), ...pick(fresh), ...pick(rest)];
+  const queue = [...words].sort(() => Math.random() - 0.5); // every word of the list
   if (!queue.length) { $("#fc-summary").textContent = t("noCards"); return; }
   session = { queue, idx: 0 };
   $("#fc-list").style.display = "none";
@@ -346,13 +298,8 @@ function moveSession(d) {
 async function startPractice() {
   const s = getSettings();
   if (!s.apiKey) { $("#fc-summary").textContent = t("needKey"); return; }
-  const now = Date.now();
-  const cs = cardsState();
   const words = currentListWords();
-  const due = words.filter((w) => cs[w.key]?.due && cs[w.key].due <= now);
-  const fresh = words.filter((w) => !cs[w.key]);
-  const pool = [...due, ...fresh, ...words.filter((w) => cs[w.key] && cs[w.key].due > now)];
-  practice = { words: [...pool].sort(() => Math.random() - 0.5), idx: 0 };
+  practice = { words: [...words].sort(() => Math.random() - 0.5), idx: 0 }; // whole list
   $("#fc-list").style.display = "none";
   $("#fc-session").style.display = "none";
   $("#fc-practice-panel").style.display = "";
@@ -401,7 +348,7 @@ async function judgePractice() {
     $("#fcp-target").textContent = `${w.row[1]}  ${w.row[2] || ""}`;
     $("#fcp-feedback").innerHTML = `<div class="tl-note${out?.ok ? "" : " bad"}">${out?.ok ? "✅" : "✏️"} ${out?.note || ""}</div>`;
     speak(target, { rate: 0.8, voice: pickBestZhVoice(s.ttsVoice) });
-    gradeCard(w.key, out?.ok ? "good" : "again");
+    if (!out?.ok) addToReview(w.key); // mistakes go to the ⭐ review deck
   } catch (e) {
     $("#fcp-feedback").innerHTML = `<div class="tl-note bad">⚠️ ${e.message}</div>`;
   }
@@ -456,13 +403,12 @@ export function initCards() {
     reviewList().includes(k) ? removeFromReview(k) : addToReview(k);
     renderSessionCard();
   };
-  $$(".fc-grades [data-grade]").forEach((b) =>
-    (b.onclick = () => {
-      if (!session) return;
-      gradeCard(session.queue[session.idx].key, b.dataset.grade);
-      moveSession(1);
-    })
-  );
+  $("#fc-reset").onclick = () => {
+    if (!confirm(t("resetConfirm"))) return;
+    st().cards = {}; // clear learned/SRS state; translations, review deck, deletions kept
+    save();
+    renderCardsHome();
+  };
   $("#fcp-send").onclick = judgePractice;
   $("#fcp-input").addEventListener("keydown", (e) => { if (e.key === "Enter") judgePractice(); });
   $("#fcp-mic").onclick = practiceMic;

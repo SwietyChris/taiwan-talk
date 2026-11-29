@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=13" />
+  <link rel="stylesheet" href="css/style.css?v=14" />
 </head>
 <body>
   <header class="topbar">
@@ -57,7 +57,7 @@
 
     <footer class="foot" data-i18n-html="footer">
       你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v13</b>
+      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v14</b>
     </footer>
   </main>
 
@@ -140,6 +140,7 @@
       <button id="fc-start" class="btn primary big" data-i18n="startReview">開始複習 →</button>
       <button id="fc-practice" class="btn secondary big" data-i18n="practiceBtn">🎤 跟 Mistral 練口說</button>
       <button id="fc-translate" class="btn secondary big" data-i18n="translateAll">🌐 翻譯全列表</button>
+      <button id="fc-reset" class="btn small danger" data-i18n="resetProgress">🔄 重置學習進度</button>
     </div>
 
     <div id="fc-session" class="fc-session" style="display:none">
@@ -161,11 +162,7 @@
         </div>
       </div>
       <div class="fc-hint" data-i18n="flipHint">點卡片翻面看英文</div>
-      <div class="fc-grades" style="display:none">
-        <button class="btn small danger" data-grade="again" data-i18n="gAgain">再來</button>
-        <button class="btn small" data-grade="hard" data-i18n="gHard">困難</button>
-        <button class="btn small secondary" data-grade="good" data-i18n="gGood">好</button>
-        <button class="btn small" data-grade="easy" data-i18n="gEasy">簡單</button>
+      <div class="fc-grades" style="display:flex">
         <button id="fc-addreview" class="btn small secondary" data-i18n-title="addReview" title="⭐ 加進複習卡">☆</button>
       </div>
     </div>
@@ -297,6 +294,6 @@
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=13"></script>
+  <script type="module" src="js/app.mjs?v=14"></script>
 </body>
 </html>
