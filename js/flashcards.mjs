@@ -9,16 +9,17 @@
 //   thread where you write or speak a sentence and Mistral corrects + adds
 //   Taiwan-life context and speakable example sentences (zh-TW OS voice)
 
-import { WORDLIST } from "./wordlist.mjs?v=17";
-import { load, save, getSettings } from "./store.mjs?v=17";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=17";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=17";
-import { t } from "./i18n.mjs?v=17";
+import { WORDLIST } from "./wordlist.mjs?v=18";
+import { load, save, getSettings } from "./store.mjs?v=18";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=18";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=18";
+import { t } from "./i18n.mjs?v=18";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
 
 export const REVIEW_ID = "review";
+export const SENT_ID = "sentences";
 let selectedLevel = "novice1";
 let session = null; // {queue, idx}
 let practice = null; // {words, idx, convos: {key: {history, nodes, input}}, busy}
@@ -46,6 +47,9 @@ const isDeleted = (key) => !!deletedMap()[key];
 const tr = (key) => translations()[key] || "";
 
 function currentListWords() {
+  if (selectedLevel === SENT_ID) {
+    return sentences().map((s) => ({ key: "s:" + s.id, levelId: SENT_ID, row: [-1, s.zh, s.py, ""], en: s.note ? `${s.en} · ${s.note}` : s.en }));
+  }
   if (selectedLevel === REVIEW_ID) {
     return reviewList()
       .map((k) => ({ key: k, ...(INDEX[k] || {}) }))
@@ -103,10 +107,27 @@ function removeFromReview(key) {
   save();
 }
 function deleteCard(key) {
+  if (key.startsWith("s:")) { // sentence entry
+    st().sentences = (st().sentences || []).filter((s) => "s:" + s.id !== key);
+    save();
+    return;
+  }
   deletedMap()[key] = true;
   removeFromReview(key);
   save();
 }
+
+const sentences = () => st().sentences || (st().sentences = []);
+const normZh = (z) => String(z || "").replace(/\s+/g, "").replace(/[，。！？、,.!?]/g, "");
+function findSentence(zh) { const n = normZh(zh); return sentences().find((s) => normZh(s.zh) === n); }
+function toggleSentence(ex, srcKey) {
+  const hit = findSentence(ex.zh);
+  if (hit) { st().sentences = sentences().filter((s) => s.id !== hit.id); save(); return false; }
+  sentences().unshift({ id: "s" + Date.now() + Math.floor(Math.random() * 1000), zh: ex.zh, py: ex.py || "", en: ex.en || "", note: ex.note || "", src: srcKey || "", addedAt: new Date().toISOString() });
+  save();
+  return true;
+}
+const enOf = (w) => w.en || tr(w.key) || "";
 
 // ---------- home / list view ----------
 
@@ -123,6 +144,7 @@ export function renderCardsHome() {
     lvWrap.appendChild(b);
   };
   mkChip(REVIEW_ID, t("reviewDeck"), rv.length);
+  mkChip(SENT_ID, t("sentDeck"), sentences().length);
   for (const lv of WORDLIST.levels) {
     const count = lv.words.filter((row) => !isDeleted(keyOf(lv.id, row[1]))).length;
     mkChip(lv.id, `${lv.zh} ${lv.en}`, count);
@@ -153,7 +175,7 @@ function renderList() {
     const div = document.createElement("div");
     div.className = "fc-row";
     div.dataset.key = w.key;
-    div.innerHTML = `<span class="fc-r-word">${w.row[1]}</span><span class="fc-r-py">${w.row[2] || ""}</span><span class="fc-r-en">${tr(w.key) || "…"}</span>`;
+    div.innerHTML = `<span class="fc-r-word">${w.row[1]}</span><span class="fc-r-py">${w.row[2] || ""}</span><span class="fc-r-en">${enOf(w) || "…"}</span>`;
     const mkBtn = (label, title, fn) => {
       const b = document.createElement("button");
       b.className = "tool";
@@ -164,8 +186,13 @@ function renderList() {
       return b;
     };
     mkBtn("🔊", t("fcSpeakTitle"), () => speakZh(firstAlt(w.row[1]), 0.9));
-    mkBtn(rv.has(w.key) ? "⭐" : "☆", t("addReview"), () => { rv.has(w.key) ? removeFromReview(w.key) : addToReview(w.key); renderCardsHome(); });
-    mkBtn("✏️", t("editCard"), (b, rowEl) => editRow(rowEl, w.key));
+    if (w.levelId === SENT_ID) {
+      mkBtn("⭐", t("delSent"), () => { deleteCard(w.key); renderCardsHome(); });
+      mkBtn("✏️", t("editCard"), (b, rowEl) => editRow(rowEl, w));
+    } else {
+      mkBtn(rv.has(w.key) ? "⭐" : "☆", t("addReview"), () => { rv.has(w.key) ? removeFromReview(w.key) : addToReview(w.key); renderCardsHome(); });
+      mkBtn("✏️", t("editCard"), (b, rowEl) => editRow(rowEl, w));
+    }
     mkBtn("🗑", t("delCard"), () => { deleteCard(w.key); renderCardsHome(); });
     frag.appendChild(div);
   }
@@ -188,10 +215,11 @@ function renderList() {
   } else if (more) more.remove();
 }
 
-function editRow(rowEl, key) {
+function editRow(rowEl, w) {
+  const key = w.key;
   const enSpan = rowEl.querySelector(".fc-r-en");
   if (!enSpan || rowEl.querySelector("input")) return;
-  const cur = tr(key);
+  const cur = w.levelId === SENT_ID ? (sentences().find((s) => "s:" + s.id === key)?.en || "") : tr(key);
   enSpan.innerHTML = "";
   const inp = document.createElement("input");
   inp.type = "text";
@@ -204,7 +232,12 @@ function editRow(rowEl, key) {
   enSpan.appendChild(inp); enSpan.appendChild(ok); enSpan.appendChild(cancel);
   inp.focus();
   const done = (saveIt) => {
-    if (saveIt && inp.value.trim()) { translations()[key] = inp.value.trim(); save(); }
+    if (saveIt && inp.value.trim()) {
+      if (w.levelId === SENT_ID) {
+        const s = sentences().find((x) => "s:" + x.id === key);
+        if (s) { s.en = inp.value.trim(); save(); }
+      } else { translations()[key] = inp.value.trim(); save(); }
+    }
     renderList();
   };
   ok.onclick = () => done(true);
@@ -261,7 +294,7 @@ function renderSessionCard() {
   $("#fc-progress-fill").style.width = `${(session.idx / session.queue.length) * 100}%`;
   $("#fc-word").textContent = w.row[1];
   $("#fc-py").textContent = w.row[2] || "";
-  $("#fc-en").textContent = tr(w.key) || "…";
+  $("#fc-en").textContent = enOf(w) || "…";
   $("#fc-meta").textContent = [ctxOf(w.row), w.row[3], levelById(w.levelId)?.en].filter(Boolean).join(" · ");
   $(".fc-front").style.display = "";
   $(".fc-back").style.display = "none";
@@ -276,7 +309,7 @@ function renderSessionCard() {
 async function flipCard() {
   if (!session) return;
   const w = session.queue[session.idx];
-  if (!tr(w.key)) {
+  if (w.levelId !== SENT_ID && !tr(w.key)) {
     $("#fc-en").textContent = t("translating");
     try { await ensureTranslations([w.key]); } catch {}
     $("#fc-en").textContent = tr(w.key) || "?";
@@ -330,7 +363,7 @@ const COACH_SCHEMA = {
 function coachSystem(w) {
   return [
     "You are a warm, snappy Mandarin coach helping Chris practice vocabulary for everyday life in Taiwan (university students, Gen Z).",
-    `Flashcard -> word: "${w.row[1]}" (pinyin: ${w.row[2] || "?"}) | English: "${tr(w.key) || "?"}" | POS: ${w.row[3] || "?"}.`,
+    `Flashcard -> word: "${w.row[1]}" (pinyin: ${w.row[2] || "?"}) | English: "${enOf(w) || "?"}" | POS: ${w.row[3] || "?"}.`,
     'Reply in English (Chris reads English), but ALL Chinese in examples/corrections must be Traditional with pinyin in the py field. Phone-friendly: reply 1-3 short sentences, tw_context 1-2 short sentences, examples at most 3 short sentences (or [] on quick follow-ups unless examples requested).',
     "Tailor tips to real Taiwan student life: casual vs polite register, slang (超讚, 母湯, 歹勢, 笑死), night market / bubble tea / LINE culture. Never mainland slang. Output JSON only.",
   ].join("\n");
@@ -338,7 +371,7 @@ function coachSystem(w) {
 
 function coachUserPrompt(w, mode, userText) {
   const target = firstAlt(w.row[1]);
-  const en = tr(w.key) || "?";
+  const en = enOf(w) || "?";
   if (mode === "tw") return `Briefly explain how Taiwanese locals/students use "${target}" ("${en}") in daily life (casual vs polite), and give 2 short examples.`;
   if (mode === "examples") return `Give 3 short, natural everyday Mandarin sentences using "${target}" ("${en}") for life in Taiwan.`;
   if (mode === "quiz") return `Quiz Chris on "${target}" ("${en}"): ask him to say the word aloud or use it in a sentence. Put the quiz question in reply only; do NOT reveal the answer in examples.`;
@@ -384,8 +417,8 @@ function renderPracticeCard() {
   $("#fcp-progress-fill").style.width = `${(practice.idx / practice.words.length) * 100}%`;
   $("#fcp-word").textContent = w.row[1];
   $("#fcp-py").textContent = w.row[2] || "";
-  $("#fcp-en").textContent = tr(key) || t("translating");
-  if (!tr(key)) ensureTranslations([key]).then(() => { if (practice?.lastKey === key) $("#fcp-en").textContent = tr(key) || w.row[1]; }).catch(() => {});
+  $("#fcp-en").textContent = enOf(w) || t("translating");
+  if (w.levelId !== SENT_ID && !tr(key)) ensureTranslations([key]).then(() => { if (practice?.lastKey === key) $("#fcp-en").textContent = tr(key) || w.row[1]; }).catch(() => {});
   thread.replaceChildren(...(conv.nodes || []));
   $("#fcp-input").value = conv.input || "";
   $("#fcp-prev").disabled = practice.idx === 0;
@@ -463,6 +496,13 @@ function appendCoachTurn(r) {
       const strong = document.createElement("strong");
       strong.textContent = ex.zh;
       row.append(strong, listenRow(ex.zh));
+      const star = document.createElement("button");
+      star.type = "button";
+      star.className = "tool pt-star";
+      const refreshStar = () => { star.textContent = findSentence(ex.zh) ? "⭐" : "☆"; star.title = t("saveSent"); };
+      refreshStar();
+      star.onclick = () => { toggleSentence(ex, practice?.words[practice.idx]?.key); refreshStar(); };
+      row.appendChild(star);
       li.appendChild(row);
       if (ex.py) { const py = document.createElement("div"); py.className = "py"; py.textContent = ex.py; li.appendChild(py); }
       const en = document.createElement("p");

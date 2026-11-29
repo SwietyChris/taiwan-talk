@@ -27,6 +27,7 @@ const DEFAULTS = {
   translations: {}, // wordKey -> English gloss (Mistral-generated or user-edited, cached)
   review: [], // wordKeys in the ⭐ review deck
   deleted: {}, // wordKey -> true (hidden everywhere)
+  sentences: [], // [{id, zh, py, en, note, src, addedAt}] 💬 useful-sentences deck
 };
 
 let cache = null;
@@ -48,6 +49,7 @@ export function load() {
     translations: data?.translations && typeof data.translations === "object" ? data.translations : {},
     review: Array.isArray(data?.review) ? data.review : [],
     deleted: data?.deleted && typeof data.deleted === "object" ? data.deleted : {},
+    sentences: Array.isArray(data?.sentences) ? data.sentences : [],
   };
   return cache;
 }
