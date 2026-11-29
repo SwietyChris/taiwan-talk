@@ -458,6 +458,7 @@ window.addEventListener("error", (e) => showErrorBanner((e.message || "error") +
 window.addEventListener("unhandledrejection", (e) => showErrorBanner("Promise: " + (e.reason?.message || e.reason)));
 
 async function boot() {
+  window.__TT_BOOTED__ = true;
   console.log("[taiwan-talk] boot " + APP_VERSION);
   await Promise.all([ensurePinyin(), ensureConverter()]);
 
@@ -597,6 +598,31 @@ async function boot() {
   };
   applyHash();
   window.addEventListener("hashchange", applyHash);
+
+  // ?debug=1: dump computed styles AFTER views settle (diagnostics)
+  if (location.search.includes("debug")) {
+    setTimeout(() => {
+      const pick = (sel) => {
+        const el = document.querySelector(sel);
+        if (!el) return sel + ": NOT FOUND";
+        const cs = getComputedStyle(el);
+        const r = el.getBoundingClientRect();
+        return sel + ": display=" + cs.display + " vis=" + cs.visibility + " op=" + cs.opacity + " rect=" + Math.round(r.x) + "," + Math.round(r.y) + "," + Math.round(r.width) + "x" + Math.round(r.height) + " kids=" + el.children.length;
+      };
+      const pre = document.createElement("pre");
+      pre.id = "debug-info";
+      pre.style.cssText = "color:#7ae582;font-size:11px;white-space:pre-wrap;padding:12px;z-index:999;background:#000;";
+      pre.textContent = [
+        "=== TAIWAN-TALK DEBUG " + APP_VERSION + " ===",
+        "hash=" + location.hash,
+        "htmlClass=" + document.documentElement.className,
+        "views=" + Array.from(document.querySelectorAll(".view")).map((v) => v.id + ":" + v.className + ":" + getComputedStyle(v).display).join(" | "),
+        pick("#tonelab"), pick("#tl-head"), pick(".tl-title"), pick("#tl-pair-grid"), pick("#tl-prod"), pick(".tl-drill"),
+        "gridKids=" + (document.querySelector("#tl-pair-grid")?.children.length ?? "-"),
+      ].join(String.fromCharCode(10));
+      document.body.appendChild(pre);
+    }, 600);
+  }
 }
 
 boot();

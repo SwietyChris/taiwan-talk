@@ -80,6 +80,8 @@
       <button id="btn-send" class="icon-btn send" title="送出">➤</button>
     </div>
     <div class="mic-hint">中英夾雜也 OK！語音辨識：Voxtral（失敗自動改瀏覽器）</div>
+  </main>
+
   <!-- ============ TONE LAB ============ -->
   <main id="tonelab" class="view">
     <div class="tl-head">
@@ -201,6 +203,21 @@
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
+  </script>
+
+  <script>
+    // Fallback diagnostic: if app.mjs fails to load/boot, tell the user visibly.
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        if (window.__TT_BOOTED__) return;
+        var d = document.createElement("div");
+        d.style.cssText = "position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#5d1f2e;color:#ffd9e0;padding:14px 18px;font:13px/1.6 system-ui;border-top:2px solid #ff5d73";
+        d.innerHTML = "⚠️ App 程式碼沒有載入成功（module load failed）<br>" +
+          "請截圖這個訊息 + 按 F12 → Console 頁籤截圖給我。<br>" +
+          "快速自救：Ctrl+Shift+R 強制重整，或 F12 → Application → Clear site data 後重整。";
+        document.body.appendChild(d);
+      }, 2500);
+    });
   </script>
   <script type="module" src="js/app.mjs?v=4"></script>
 </body>
