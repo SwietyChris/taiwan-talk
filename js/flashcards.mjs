@@ -6,11 +6,11 @@
 // - 🎤 "practice with Mistral": see the English, say/type the word, Voxtral
 //   transcribes, Mistral judges and comments, then the word is spoken aloud
 
-import { WORDLIST } from "./wordlist.mjs";
-import { load, save, getSettings } from "./store.mjs";
-import { chatJson, transcribeAudio } from "./mistral.mjs";
-import { speak, stopSpeaking, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs";
-import { t } from "./i18n.mjs";
+import { WORDLIST } from "./wordlist.mjs?v=11";
+import { load, save, getSettings } from "./store.mjs?v=11";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=11";
+import { speak, stopSpeaking, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=11";
+import { t } from "./i18n.mjs?v=11";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -42,6 +42,7 @@ function allWords(levelIds) {
 
 export function gradeCard(key, g) {
   const st = load();
+  st.cards = st.cards || {};
   const c = st.cards[key] || { ef: 2.5, ivl: 0, n: 0, due: 0 };
   const now = Date.now();
   if (g === "again") { c.ivl = 0; c.ef = Math.max(1.3, c.ef - 0.2); c.due = now + 10 * 60000; }
@@ -56,7 +57,7 @@ export function gradeCard(key, g) {
 
 function dueCount(levelIds) {
   const now = Date.now();
-  const st = load().cards;
+  const st = load().cards || {};
   let due = 0, learned = 0;
   for (const w of allWords(levelIds)) {
     const c = st[w.key];
@@ -71,6 +72,7 @@ function dueCount(levelIds) {
 
 async function ensureTranslations(keys) {
   const st = load();
+  st.translations = st.translations || {};
   const missing = keys.filter((k) => !st.translations[k]);
   if (!missing.length) return;
   const s = getSettings();
@@ -109,14 +111,14 @@ async function ensureTranslations(keys) {
   save();
 }
 
-const tr = (key) => load().translations[key] || "";
+const tr = (key) => (load().translations || {})[key] || "";
 
 // ---------- rendering: level picker + summary + list ----------
 
 export function renderCardsHome() {
   const lvWrap = $("#fc-levels");
   if (!lvWrap) return;
-  const st = load().cards;
+  const st = load().cards || {};
   const now = Date.now();
   lvWrap.innerHTML = "";
   for (const lv of WORDLIST.levels) {
@@ -146,7 +148,7 @@ let listLimit = 200;
 function renderList() {
   const el = $("#fc-list");
   if (!el) return;
-  const st = load().cards;
+  const st = load().cards || {};
   const now = Date.now();
   const words = allWords([...selectedLevels]);
   const frag = document.createDocumentFragment();
@@ -184,7 +186,7 @@ function renderList() {
 function startSession() {
   const ids = [...selectedLevels];
   const now = Date.now();
-  const st = load().cards;
+  const st = load().cards || {};
   const all = allWords(ids);
   let queue = all.filter((w) => st[w.key]?.due && st[w.key].due <= now);
   if (!queue.length) queue = all.filter((w) => !st[w.key]).slice(0, 20);
@@ -248,7 +250,7 @@ async function startPractice() {
   if (!s.apiKey) { $("#fc-summary").textContent = t("needKey"); return; }
   const ids = [...selectedLevels];
   const now = Date.now();
-  const st = load().cards;
+  const st = load().cards || {};
   const all = allWords(ids);
   let pool = all.filter((w) => st[w.key]?.due && st[w.key].due <= now);
   if (!pool.length) pool = all.filter((w) => !st[w.key]);

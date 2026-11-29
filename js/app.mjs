@@ -1,18 +1,18 @@
-const APP_VERSION = "v10";
+const APP_VERSION = "v11";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
-import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs";
-import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs";
-import { requestReview, saveReviewVocab } from "./review.mjs";
-import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs";
-import { onVoicesReady, pickBestZhVoice, getVoices, speak } from "./speech.mjs";
-import { ensurePinyin, toPinyin } from "./pinyin.mjs";
-import { listModels, chat } from "./mistral.mjs";
-import { toTraditional, ensureConverter } from "./hanzi.mjs";
-import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs";
-import { t, applyI18n, lang } from "./i18n.mjs";
-import { initCards, cardsOnShow } from "./flashcards.mjs";
+import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs?v=11";
+import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs?v=11";
+import { requestReview, saveReviewVocab } from "./review.mjs?v=11";
+import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs?v=11";
+import { onVoicesReady, pickBestZhVoice, getVoices, speak } from "./speech.mjs?v=11";
+import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=11";
+import { listModels, chat } from "./mistral.mjs?v=11";
+import { toTraditional, ensureConverter } from "./hanzi.mjs?v=11";
+import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs?v=11";
+import { t, applyI18n, lang } from "./i18n.mjs?v=11";
+import { initCards, cardsOnShow } from "./flashcards.mjs?v=11";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -485,7 +485,12 @@ async function boot() {
   // "sw.js" registration in index.html takes over (byte-diff updates).
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.getRegistrations().then((rs) => {
-      for (const r of rs) r.unregister().catch(() => {});
+      // keep the stable "sw.js" registration (its network-first fetch handler
+      // is what prevents stale-module mixes); drop only old query-versioned ones
+      for (const r of rs) {
+        const url = r.active?.scriptURL || r.installing?.scriptURL || "";
+        if (!url.endsWith("/sw.js")) r.unregister().catch(() => {});
+      }
     }).catch(() => {});
   }
 
