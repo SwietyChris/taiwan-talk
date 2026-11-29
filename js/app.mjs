@@ -410,11 +410,16 @@ function showReview(review) {
 }
 
 function showView(name) {
+  const target = name === "tonelab" ? $("#tonelab") : name === "chat" ? $("#chat") : $("#home");
+  if (!target) {
+    console.error("[taiwan-talk] view not found:", name);
+    showErrorBanner("畫面載入有問題（view missing: " + name + "）— 請按 Ctrl+Shift+R 強制重新整理");
+    return;
+  }
   $("#home").classList.remove("active");
   $("#chat").classList.remove("active");
   $("#tonelab")?.classList.remove("active");
-  const target = name === "tonelab" ? $("#tonelab") : $("#home");
-  target?.classList.add("active");
+  target.classList.add("active");
   $$(".tab").forEach((t) => t.classList.toggle("sel", t.dataset.view === (name === "chat" ? "home" : name)));
   if (name === "tonelab") tonelabOnShow?.();
 }
@@ -436,6 +441,21 @@ function backHome() {
 
 // ---------- Boot ----------
 
+function showErrorBanner(text) {
+  let el = document.getElementById("boot-error");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "boot-error";
+    el.style.cssText = "position:fixed;top:0;left:0;right:0;z-index:9999;background:#5d1f2e;color:#ffd9e0;padding:10px 14px;font:12.5px/1.4 system-ui;border-bottom:1px solid #8a3a4d";
+    document.body.appendChild(el);
+  }
+  el.textContent = "⚠️ " + text;
+  console.error("[taiwan-talk]", text);
+}
+
+window.addEventListener("error", (e) => showErrorBanner((e.message || "error") + " (" + (e.filename || "").split("/").pop() + ":" + e.lineno + ")"));
+window.addEventListener("unhandledrejection", (e) => showErrorBanner("Promise: " + (e.reason?.message || e.reason)));
+
 async function boot() {
   await Promise.all([ensurePinyin(), ensureConverter()]);
 
@@ -446,6 +466,14 @@ async function boot() {
   $("#demo-banner").style.display = getSettings().apiKey ? "none" : "";
 
   renderHome();
+  // SW hygiene: drop duplicate query-versioned registrations; the stable
+  // "sw.js" registration in index.html takes over (byte-diff updates).
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations().then((rs) => {
+      for (const r of rs) r.unregister().catch(() => {});
+    }).catch(() => {});
+  }
+
   applyFontSize();
   refreshMicPills();
   initToneLab();
@@ -559,6 +587,14 @@ async function boot() {
     $("#review").classList.remove("open");
     backHome();
   };
+
+  // deep links: #tonelab opens the Tone Lab directly
+  const applyHash = () => {
+    if (location.hash === "#tonelab") showView("tonelab");
+    else if (location.hash === "" || location.hash === "#") showView("home");
+  };
+  applyHash();
+  window.addEventListener("hashchange", applyHash);
 }
 
 boot();
