@@ -1,18 +1,18 @@
-const APP_VERSION = "v19";
+const APP_VERSION = "v20";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
-import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs?v=19";
-import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs?v=19";
-import { requestReview, saveReviewVocab } from "./review.mjs?v=19";
-import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs?v=19";
-import { onVoicesReady, pickBestZhVoice, getMandarinVoices, speak } from "./speech.mjs?v=19";
-import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=19";
-import { listModels, chat } from "./mistral.mjs?v=19";
-import { toTraditional, ensureConverter } from "./hanzi.mjs?v=19";
-import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs?v=19";
-import { t, applyI18n, lang } from "./i18n.mjs?v=19";
-import { initCards, cardsOnShow } from "./flashcards.mjs?v=19";
+import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs?v=20";
+import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs?v=20";
+import { requestReview, saveReviewVocab } from "./review.mjs?v=20";
+import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs?v=20";
+import { onVoicesReady, pickBestZhVoice, getMandarinVoices, speak } from "./speech.mjs?v=20";
+import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=20";
+import { listModels, chat } from "./mistral.mjs?v=20";
+import { toTraditional, ensureConverter } from "./hanzi.mjs?v=20";
+import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs?v=20";
+import { t, applyI18n, lang } from "./i18n.mjs?v=20";
+import { initCards, cardsOnShow } from "./flashcards.mjs?v=20";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -73,6 +73,7 @@ function openSettings() {
 function fillVoiceOptions() {
   const s = getSettings();
   const sel = $("#set-voice");
+  const selected = $("#settings").classList.contains("open") ? sel.value : s.ttsVoice;
   const zhVoices = getMandarinVoices();
   sel.innerHTML = "";
   if (!zhVoices.length) {
@@ -80,7 +81,7 @@ function fillVoiceOptions() {
     return;
   }
   const opts = zhVoices.map(
-    (v) => `<option value="${esc(v.name)}" ${v.name === s.ttsVoice ? "selected" : ""}>${esc(v.name)} — ${esc(v.lang)}</option>`
+    (v) => `<option value="${esc(v.name)}" ${v.name === selected ? "selected" : ""}>${esc(v.name)} — ${esc(v.lang)}</option>`
   );
   sel.innerHTML = `<option value="">${esc(t("voiceAuto"))}</option>` + opts.join("");
 }
@@ -536,6 +537,12 @@ async function boot() {
 
   // settings
   $("#btn-settings").onclick = openSettings;
+  $("#voice-preview").onclick = () => {
+    speak("你好，歡迎來台灣！今天想喝什麼？", {
+      rate: parseFloat($("#set-rate").value) || 0.95,
+      voice: pickBestZhVoice($("#set-voice").value),
+    });
+  };
   $("#set-close").onclick = () => $("#settings").classList.remove("open");
   $("#set-save").onclick = saveSettings;
   $("#set-pause").oninput = (e) => {

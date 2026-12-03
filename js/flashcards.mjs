@@ -9,11 +9,11 @@
 //   thread where you write or speak a sentence and Mistral corrects + adds
 //   Taiwan-life context and speakable example sentences (zh-TW OS voice)
 
-import { WORDLIST } from "./wordlist.mjs?v=19";
-import { load, save, getSettings } from "./store.mjs?v=19";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=19";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=19";
-import { t } from "./i18n.mjs?v=19";
+import { WORDLIST } from "./wordlist.mjs?v=20";
+import { load, save, getSettings } from "./store.mjs?v=20";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=20";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=20";
+import { t } from "./i18n.mjs?v=20";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));

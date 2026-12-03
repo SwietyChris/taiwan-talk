@@ -1,10 +1,7 @@
 // speech.mjs — Text-to-speech via the OS Web Speech API (zh-TW native voices)
 // and microphone recording for Voxtral STT.
 //
-// Why speechSynthesis instead of a cloud TTS: Mistral's Voxtral TTS has no
-// Mandarin voice (Nov 2026), and the OS voices on the user's devices are
-// genuinely Taiwan-accented (zh-TW): Mei-Jia on iPhone/macOS, HsiaoChen /
-// Wan-Lung on Windows (Edge online voices), Google 國語（臺灣）in Chrome/Android.
+// Device voices support offline practice and can offer Taiwanese Mandarin.
 
 // iOS Safari quirk: an AudioContext created after an await (e.g. after the
 // getUserMedia permission prompt) starts SUSPENDED and no audio flows even
@@ -23,7 +20,6 @@ export function unlockAudio() {
 let voicesCache = null;
 
 export function getVoices() {
-  if (voicesCache && voicesCache.length) return voicesCache;
   voicesCache = speechSynthesis.getVoices() || [];
   return voicesCache;
 }
@@ -31,11 +27,8 @@ export function getVoices() {
 // Called once at boot; some browsers populate voices asynchronously.
 export function onVoicesReady(cb) {
   const v = getVoices();
-  if (v.length) {
-    cb(v);
-    return;
-  }
-  speechSynthesis.addEventListener("voiceschanged", () => cb(getVoices()), { once: true });
+  if (v.length) cb(v);
+  speechSynthesis.addEventListener("voiceschanged", () => cb(getVoices()));
   // Safari sometimes needs a nudge
   setTimeout(() => cb(getVoices()), 250);
 }
@@ -52,8 +45,9 @@ export function pickBestZhVoice(preferredName = "") {
     const exact = voices.find((v) => v.name === preferredName);
     if (exact) return exact;
   }
-  const tw = voices.find((v) => /^(?:zh|cmn)(?:[-_]Hant)?[-_]TW(?:[-_]|$)/i.test(v.lang));
-  return tw || voices[0];
+  const taiwanese = voices.filter((v) => /^(?:zh|cmn)(?:[-_]Hant)?[-_]TW(?:[-_]|$)/i.test(v.lang));
+  const enhanced = taiwanese.find((v) => /enhanced|premium|improved|高品質|增強|進階/i.test(v.name));
+  return enhanced || taiwanese[0] || voices[0];
 }
 
 export function speak(text, { voice = null, rate = 0.95 } = {}) {

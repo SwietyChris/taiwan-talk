@@ -1,9 +1,9 @@
 // review.mjs — post-conversation review: strengths, corrections, slang glossary,
 // tone notes, and vocabulary picks, via Mistral structured output.
 
-import { chatJson } from "./mistral.mjs?v=19";
-import { getSettings, addSavedWord } from "./store.mjs?v=19";
-import { buildSystemPrompt } from "./personas.mjs?v=19";
+import { chatJson } from "./mistral.mjs?v=20";
+import { getSettings, addSavedWord } from "./store.mjs?v=20";
+import { buildSystemPrompt } from "./personas.mjs?v=20";
 
 const REVIEW_SCHEMA = {
   type: "object",

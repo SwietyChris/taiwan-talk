@@ -4,7 +4,7 @@
 // buttons dead. So HTML/CSS/JS are always fetched with cache: "no-store"
 // (network-first), and the cache is only a *fallback for offline* use.
 
-const VERSION = 19;
+const VERSION = 20;
 const CACHE_PREFIX = `taiwan-talk:${self.registration.scope}:`;
 const CACHE = CACHE_PREFIX + VERSION;
 const MODULES = [

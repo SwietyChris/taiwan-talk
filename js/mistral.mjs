@@ -1,4 +1,4 @@
-import { TUTOR_API_ORIGIN } from "./connection-config.mjs?v=19";
+import { TUTOR_API_ORIGIN } from "./connection-config.mjs?v=20";
 
 const API = TUTOR_API_ORIGIN && `${TUTOR_API_ORIGIN}/api/mistral/v1`;
 

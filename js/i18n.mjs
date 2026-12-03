@@ -3,7 +3,7 @@
 // and dynamic JS strings go through t(key, vars).
 // A ?lang=zh|en URL param overrides the stored setting (testing/sharing links).
 
-import { getSettings, updateSettings } from "./store.mjs?v=19";
+import { getSettings, updateSettings } from "./store.mjs?v=20";
 
 const STRINGS = {
   zh: {
@@ -18,7 +18,7 @@ const STRINGS = {
     startChat: "開始聊天 →",
     savedWords: "單字卡 (未來 FSRS 複習)",
     history: "聊天紀錄",
-    footer: "聊天紀錄和詞卡存在這台裝置。使用 AI 時，對話和錄音會送到 Mistral 處理。<b id=\"ver\">v19</b>",
+    footer: "聊天紀錄和詞卡存在這台裝置。使用 AI 時，對話和錄音會送到 Mistral 處理。<b id=\"ver\">v20</b>",
     endChat: "結束 & 復盤",
     endChatBusy: "復盤中…",
     micTap: "點按",
@@ -51,6 +51,8 @@ const STRINGS = {
     fVoice: "台灣腔語音 <em>(裝置內建 zh-TW 語音)</em>",
     voiceNone: "（這個裝置沒有中文語音 — 用 Chrome/Edge 或手機試試）",
     voiceAuto: "自動挑最台灣的聲音（auto）",
+    voicePreview: "試聽台灣中文",
+    voiceHint: "在 iPhone 的「輔助使用 → 朗讀內容 → 聲音」下載高品質台灣中文聲音，再重新開啟網站。",
     fRate: "語速",
     fInstr: "預設特別指示 <em>(每個新對話都適用；/instruction 可暫時覆蓋)</em>",
     fInstrPh: "例如：只用 HSK3 單字 ／ 每句附英文 ／ 多聊美食 ／ 語氣詞多一點…",
@@ -178,7 +180,7 @@ const STRINGS = {
     startChat: "Start chatting →",
     savedWords: "Word cards (future FSRS deck)",
     history: "Chat history",
-    footer: "Study history and cards stay on this device. AI practice sends conversation text and voice recordings to Mistral for processing. <b id=\"ver\">v19</b>",
+    footer: "Study history and cards stay on this device. AI practice sends conversation text and voice recordings to Mistral for processing. <b id=\"ver\">v20</b>",
     endChat: "End & Review",
     endChatBusy: "Reviewing…",
     micTap: "Tap",
@@ -211,6 +213,8 @@ const STRINGS = {
     fVoice: "Taiwanese voice <em>(built-in zh-TW voices)</em>",
     voiceNone: "(no Chinese voice on this device — try Chrome/Edge or a phone)",
     voiceAuto: "Auto-pick the most Taiwanese voice",
+    voicePreview: "Preview Taiwanese Mandarin",
+    voiceHint: "On iPhone, download an enhanced Taiwanese Mandarin voice in Settings → Accessibility → Spoken Content → Voices, then reopen this site.",
     fRate: "Speaking rate",
     fInstr: "Default instructions <em>(apply to every new chat; /instruction overrides per chat)</em>",
     fInstrPh: "e.g. HSK3 words only / add English per line / talk about food / more particles…",

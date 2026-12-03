@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=19" />
+  <link rel="stylesheet" href="css/style.css?v=20" />
 </head>
 <body>
   <header class="topbar">
@@ -55,7 +55,7 @@
     </section>
 
     <footer class="foot" data-i18n-html="footer">
-      聊天紀錄和詞卡存在這台裝置。使用 AI 時，對話和錄音會送到 Mistral 處理。<b id="ver">v19</b>
+      聊天紀錄和詞卡存在這台裝置。使用 AI 時，對話和錄音會送到 Mistral 處理。<b id="ver">v20</b>
     </footer>
   </main>
 
@@ -239,6 +239,8 @@
       <label class="field">
         <span data-i18n-html="fVoice">台灣腔語音 <em>(zh-TW voices from your device)</em></span>
         <select id="set-voice"></select>
+        <button type="button" id="voice-preview" class="btn small secondary" data-i18n="voicePreview">試聽台灣中文</button>
+        <em data-i18n="voiceHint">在 iPhone 的「輔助使用 → 朗讀內容 → 聲音」下載高品質台灣中文聲音，再重新開啟網站。</em>
       </label>
       <label class="field">
         <span data-i18n="fRate">語速</span> <b id="set-rate-num">0.95×</b>
@@ -310,6 +312,6 @@
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=19"></script>
+  <script type="module" src="js/app.mjs?v=20"></script>
 </body>
 </html>

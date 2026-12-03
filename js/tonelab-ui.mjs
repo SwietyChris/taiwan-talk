@@ -1,11 +1,11 @@
 // tonelab-ui.mjs — Tone Lab view logic: pair grid, production drills with
 // live pitch-curve overlay, and the minimal-pair listening quiz.
 
-import { PAIRS, pairById, IDEAL, WORDS, quizOptions, randomWord, scoreAttempt } from "./tonelab.mjs?v=19";
-import { PitchTracker, splitSyllables } from "./pitch.mjs?v=19";
-import { speak, stopSpeaking, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=19";
-import { getSettings, recordProdScore, recordQuizResult, tonePairAccuracy } from "./store.mjs?v=19";
-import { t } from "./i18n.mjs?v=19";
+import { PAIRS, pairById, IDEAL, WORDS, quizOptions, randomWord, scoreAttempt } from "./tonelab.mjs?v=20";
+import { PitchTracker, splitSyllables } from "./pitch.mjs?v=20";
+import { speak, stopSpeaking, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=20";
+import { getSettings, recordProdScore, recordQuizResult, tonePairAccuracy } from "./store.mjs?v=20";
+import { t } from "./i18n.mjs?v=20";
 
 const $ = (s) => document.querySelector(s);
 
