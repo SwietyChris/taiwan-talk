@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="stylesheet" href="css/style.css?v=18" />
+  <link rel="stylesheet" href="css/style.css?v=19" />
 </head>
 <body>
   <header class="topbar">
@@ -29,13 +29,12 @@
   <main id="home" class="view active">
 
     <div id="demo-banner" class="banner" data-i18n-html="demoBanner">
-      🎮 <b>Demo 模式</b> — 先到 ⚙️ 設定貼上你的 Mistral API key（console.mistral.ai），就會變成真正的 AI 語伴！
+      <b>示範模式</b>　試試聊天、聲調練習和詞卡。使用 AI 時，請在設定輸入台灣Talk連線碼。
     </div>
 
     <section class="block">
       <h2 data-i18n="pickPersona">1 · 選你的聊天對象</h2>
       <div id="persona-grid" class="persona-grid"></div>
-      <div id="persona-bio" class="persona-bio">3rd-year undergrad, club kid, always holding bubble tea</div>
     </section>
 
     <section class="block">
@@ -56,8 +55,7 @@
     </section>
 
     <footer class="foot" data-i18n-html="footer">
-      你的 API key 只存在這台裝置的瀏覽器（localStorage），直接跟 Mistral 通話。
-      聲音用裝置內建的台灣腔語音。Made for Chris 🇹🇼 · <b id="ver">v18</b>
+      聊天紀錄和詞卡存在這台裝置。使用 AI 時，對話和錄音會送到 Mistral 處理。<b id="ver">v19</b>
     </footer>
   </main>
 
@@ -135,7 +133,7 @@
       <button id="fc-home" class="btn small secondary" data-i18n="homeBtn" title="🏠">🏠 列表</button>
     </div>
     <div id="fc-levels" class="fc-levels scenario-row"></div>
-    <div id="fc-summary" class="fc-summary"></div>
+    <div id="fc-summary" class="fc-summary" role="status"></div>
     <div class="fc-actions">
       <button id="fc-start" class="btn primary big" data-i18n="startReview">開始複習 →</button>
       <button id="fc-practice" class="btn secondary big" data-i18n="practiceBtn">🎤 跟 Mistral 練口說</button>
@@ -218,8 +216,17 @@
         </select>
       </label>
       <label class="field">
-        <span data-i18n-html="fKey">Mistral API key <em>(console.mistral.ai → API keys)</em></span>
-        <input id="set-key" type="password" data-i18n-ph="fKeyPh" placeholder="貼上你的 key…（只存在本機瀏覽器）" autocomplete="off" />
+        <span data-i18n="fTheme">外觀</span>
+        <select id="set-theme">
+          <option value="dark" data-i18n="themeDark">深色</option>
+          <option value="light" data-i18n="themeLight">淺色</option>
+        </select>
+      </label>
+      <label class="field">
+        <span data-i18n="connectionCode">台灣Talk AI 連線碼</span>
+        <input id="set-code" type="password" data-i18n-ph="connectionCodePh" placeholder="輸入管理員提供的連線碼" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="set-code-hint set-code-status" />
+        <em id="set-code-hint" data-i18n="connectionCodeHint">清空欄位再儲存即可中斷連線。</em>
+        <span id="set-code-status" role="status"></span>
       </label>
       <label class="field">
         <span data-i18n-html="fModel">AI 模型 <em>(small = 便宜又快)</em></span>
@@ -246,7 +253,7 @@
         <select id="set-stt">
           <option value="auto" data-i18n="sttAuto">自動：Voxtral → 失敗改瀏覽器</option>
           <option value="voxtral" data-i18n="sttVoxtral">只用 Voxtral（品質較好）</option>
-          <option value="browser" data-i18n="sttBrowser">只用瀏覽器（Chrome/Edge、免 key）</option>
+          <option value="browser" data-i18n="sttBrowser">只用瀏覽器（Chrome/Edge，免連線碼）</option>
         </select>
       </label>
       <label class="field">
@@ -286,7 +293,7 @@
 
   <script>
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("sw.js").catch(() => {});
+      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});
     }
   </script>
 
@@ -297,13 +304,12 @@
         if (window.__TT_BOOTED__) return;
         var d = document.createElement("div");
         d.style.cssText = "position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#5d1f2e;color:#ffd9e0;padding:14px 18px;font:13px/1.6 system-ui;border-top:2px solid #ff5d73";
-        d.innerHTML = "⚠️ App 程式碼沒有載入成功（module load failed）<br>" +
-          "請截圖這個訊息 + 按 F12 → Console 頁籤截圖給我。<br>" +
-          "快速自救：Ctrl+Shift+R 強制重整，或 F12 → Application → Clear site data 後重整。";
+        d.setAttribute("role", "alert");
+        d.textContent = "台灣Talk 沒有載入完成。請連上網路再重新開啟。 Taiwan Talk couldn’t finish loading. Reopen it while online.";
         document.body.appendChild(d);
       }, 2500);
     });
   </script>
-  <script type="module" src="js/app.mjs?v=18"></script>
+  <script type="module" src="js/app.mjs?v=19"></script>
 </body>
 </html>

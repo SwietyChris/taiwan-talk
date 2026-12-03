@@ -2,9 +2,8 @@
 
 Personal AI tutor for **Taiwan-casual Mandarin** (繁體中文). Chat with Gen Z
 university-student personas, speak with your voice, get a post-chat review,
-and save words to your deck. Built as a **static web app** (same pattern as
-bahasa-cards): your Mistral API key lives in your browser's localStorage and
-calls go directly from your device to Mistral — no server, nothing to run.
+and save words to your deck. The **static web app** runs on GitHub Pages, and
+its optional AI features use a separate, administrator-managed Mistral service.
 
 ## Features (v1)
 
@@ -42,19 +41,14 @@ calls go directly from your device to Mistral — no server, nothing to run.
 - 📱 **PWA** — installable on iPhone/Android; offline shell via service worker
   (network-first for code, so no stale-module bugs)
 
-## Setup (2 minutes)
+## Run locally
 
-1. Get a Mistral API key: **console.mistral.ai → API keys** (the free
-   Experiment tier is enough to start).
-2. Serve the folder (any static server works):
+```bash
+python3 -m http.server 3000
+```
 
-   ```bash
-   cd C:\Projects\taiwan-talk
-   npx serve .          # or: python -m http.server 8000
-   ```
-
-3. Open **http://localhost:3000** (or the port shown), tap ⚙️, paste your key.
-   Done — you can chat immediately in demo mode even without a key.
+Open **http://localhost:3000**. Demo chat, Tone Lab, and flashcards are available
+before connecting the AI service.
 
 ### Use from your phone (same Wi-Fi)
 
@@ -65,10 +59,29 @@ npx serve . --listen 0.0.0.0  # note your laptop's LAN IP (ipconfig)
 Then open `http://<laptop-ip>:3000` on the phone. Tip: install it as a PWA
 (Share → Add to Home Screen) — it then behaves like a normal app.
 
-### Free hosting (later, optional)
+## Administrator setup for AI
 
-Same deploy as bahasa-cards: push this folder to a GitHub repo → Settings →
-Pages → deploy from branch. Keys stay in each device's own localStorage.
+The browser follows the same connection-code workflow as Bahasa Cards, with a
+Taiwan Talk code that authorizes only its own AI requests.
+
+1. Sign in at the owner-only [Taiwan Talk AI admin page](https://taiwan-talk-ai.sprightlyzinnia8.chatgpt.site/admin)
+   with the ChatGPT account that owns the Site. Enter a dedicated Mistral API
+   key and select **Save key**.
+2. The admin page encrypts the key in server storage and shows the Taiwan Talk
+   connection code after Mistral verifies it. If Mistral is unavailable, use
+   **Check saved key** to verify it again without re-entering it.
+3. Open [Taiwan Talk on GitHub Pages](https://swietychris.github.io/taiwan-talk/).
+   Enter the connection code in Settings and save it on each device you use.
+   To disconnect a device, clear its code and save.
+
+The admin deployment uses the `CREDENTIALS` storage binding and the
+`TAIWAN_TALK_ENCRYPTION_KEY` and `TAIWAN_TALK_CODE` runtime secrets.
+`TAIWAN_TALK_ALLOW_SETUP` permits initial setup on the owner-only deployment.
+Disable initial setup before making any change to the Site's audience.
+The public study app uses the Taiwan Talk code for AI requests. The AI
+service allows requests from the GitHub Pages origin. The admin page still
+requires the ChatGPT account that saved the key. The service also hosts a
+same-site study app under `/study/`.
 
 ## Files
 
@@ -79,7 +92,8 @@ js/personas.mjs     personas, scenarios, slang palette, system prompts
 js/app.mjs          wiring: home/chat views, commands, settings, review
 js/chat.mjs         conversation flow + bubble rendering + save-word
 js/review.mjs       post-chat review (Mistral structured output)
-js/mistral.mjs      BYOK API client (chat, JSON chat, Voxtral STT)
+js/mistral.mjs      authenticated AI client (chat, JSON chat, Voxtral STT)
+backend/worker.mjs  server-side Mistral credentials and restricted AI routes
 js/speech.mjs       zh-TW speech synthesis + mic recorder
 js/pinyin.mjs       hanzi→pinyin via CDN (graceful degradation)
 js/hanzi.mjs        simplified→traditional safety net (OpenCC via CDN)
@@ -101,18 +115,23 @@ tools/gen-icons.mjs regenerate PWA icons (node tools/gen-icons.mjs)
 2. **FSRS vocab deck** — the saved-words list becomes a real spaced-repetition
    deck (ts-fsrs) with Traditional-character recognition mode (pinyin-weaning).
 3. **More personas/scenarios** — 夜市攤販, NTU lab tour, 台語 sprinkle mode.
+4. **Natural Taiwanese Mandarin playback on iPhone (later).** The current
+   system voice sounds robotic in practice. Compare the built-in zh-TW voice
+   and cloud speech options on the same Taiwan conversation clips. Listen for
+   clear tones and natural rhythm at both normal and slower speeds. Revisit
+   the OpenAI conversation option when we return to speaking practice.
 
 ## Privacy
 
-Your API key is stored only in this browser's localStorage (per device) and
-sent only to api.mistral.ai. Conversation logs live in localStorage. Nothing
-else is transmitted anywhere.
+The device stores its Taiwan Talk code and study progress locally. The
+backend stores the Mistral API key encrypted on the server. AI calls send
+relevant chat history and voice recordings to Mistral for processing.
 
 ## iOS / iPhone notes
 
 - Add to Home Screen for the PWA experience; HTTPS is required for mic (GitHub Pages provides it)
 - **Mic on iOS**: the AudioContext is created+resumed synchronously inside the tap handler (iOS suspends contexts created after an await) — tap the mic button once, allow the permission prompt, then speak
-- Voice-in on iPhone uses Voxtral (records m4a); the browser-WebSpeech fallback is Chrome/Edge-only, so keep your API key set on the phone
+- Voice-in on iPhone uses Voxtral when connected. Do a microphone and playback check in Safari and in the Home Screen app.
 - TTS uses the native zh-TW voice (Mei-Jia); tap a 🔊 once per session to unlock audio
 - Tone Lab shows a live level meter while recording — if it stays empty, audio is not flowing
 - Layout is phone-first: stacked persona cards, 44px+ tap targets, 16px inputs (no auto-zoom), safe-area insets

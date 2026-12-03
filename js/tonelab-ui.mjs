@@ -1,11 +1,11 @@
 // tonelab-ui.mjs — Tone Lab view logic: pair grid, production drills with
 // live pitch-curve overlay, and the minimal-pair listening quiz.
 
-import { PAIRS, pairById, IDEAL, WORDS, quizOptions, randomWord, scoreAttempt } from "./tonelab.mjs?v=18";
-import { PitchTracker, splitSyllables } from "./pitch.mjs?v=18";
-import { speak, stopSpeaking, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=18";
-import { getSettings, recordProdScore, recordQuizResult, tonePairAccuracy } from "./store.mjs?v=18";
-import { t } from "./i18n.mjs?v=18";
+import { PAIRS, pairById, IDEAL, WORDS, quizOptions, randomWord, scoreAttempt } from "./tonelab.mjs?v=19";
+import { PitchTracker, splitSyllables } from "./pitch.mjs?v=19";
+import { speak, stopSpeaking, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=19";
+import { getSettings, recordProdScore, recordQuizResult, tonePairAccuracy } from "./store.mjs?v=19";
+import { t } from "./i18n.mjs?v=19";
 
 const $ = (s) => document.querySelector(s);
 
@@ -172,10 +172,12 @@ function drawChart(userCurve) {
   const ctx = canvas.getContext("2d");
   ctx.scale(dpr, dpr);
   ctx.clearRect(0, 0, w, h);
+  const palette = getComputedStyle(canvas);
+  const labelColor = palette.getPropertyValue("--muted").trim();
 
   const pair = currentPairId ? pairById(currentPairId) : null;
   if (!pair) {
-    ctx.fillStyle = "#5d6379";
+    ctx.fillStyle = labelColor;
     ctx.font = "14px system-ui";
     ctx.textAlign = "center";
     ctx.fillText(t("tlChartHint"), w / 2, h / 2);
@@ -190,7 +192,7 @@ function drawChart(userCurve) {
   const xOf = (u) => padX + u * plotW;
 
   // grid + syllable boundary
-  ctx.strokeStyle = "#262a3a";
+  ctx.strokeStyle = palette.getPropertyValue("--chart-grid").trim();
   ctx.lineWidth = 1;
   for (let i = 0; i <= 4; i++) {
     const y = padTop + (i * plotH) / 4;
@@ -205,7 +207,7 @@ function drawChart(userCurve) {
   ctx.lineTo(padX + plotW / 2, h - padBot);
   ctx.stroke();
   ctx.setLineDash([]);
-  ctx.fillStyle = "#5d6379";
+  ctx.fillStyle = labelColor;
   ctx.font = "11px system-ui";
   ctx.textAlign = "center";
   ctx.fillText(t("tlS1"), padX + plotW * 0.25, h - 10);
@@ -213,7 +215,8 @@ function drawChart(userCurve) {
 
   // ideal contours (green), first/second half
   const pts = idealPoints(pair);
-  ctx.strokeStyle = "#7ae582";
+  const idealColor = palette.getPropertyValue("--good").trim();
+  ctx.strokeStyle = idealColor;
   ctx.lineWidth = 3;
   pts.forEach(({ seg }, i) => {
     ctx.beginPath();
@@ -235,7 +238,8 @@ function drawChart(userCurve) {
     const lo = stMin - range * 0.15;
     const hi = stMax + range * 0.15;
     const t0 = all[0].t, t1 = all[all.length - 1].t;
-    ctx.strokeStyle = "#4cc9f0";
+    const userColor = palette.getPropertyValue("--accent-2").trim();
+    ctx.strokeStyle = userColor;
     ctx.lineWidth = 2.5;
     ctx.beginPath();
     let started = false;
@@ -250,9 +254,9 @@ function drawChart(userCurve) {
     // legend
     ctx.font = "11px system-ui";
     ctx.textAlign = "left";
-    ctx.fillStyle = "#7ae582";
+    ctx.fillStyle = idealColor;
     ctx.fillText(t("tlIdeal"), padX, 14);
-    ctx.fillStyle = "#4cc9f0";
+    ctx.fillStyle = userColor;
     ctx.fillText(t("tlYou"), padX + 60, 14);
   }
 }
@@ -334,9 +338,10 @@ export function tonelabOnShow() {
   drawChart();
 }
 
-// re-apply translated static labels after a language switch
+// Refresh visible labels and chart colors after settings change.
 export function refreshToneLabStatic() {
   if (!currentPairId && $("#tl-word")) $("#tl-word").textContent = t("tlPick");
   const rb = $("#tl-record");
   if (rb && !tracker) rb.textContent = t("tlRecord");
+  if ($("#tonelab").classList.contains("active")) drawChart();
 }

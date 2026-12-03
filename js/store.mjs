@@ -1,12 +1,11 @@
 // store.mjs — localStorage persistence for taiwan-talk.
-// All state is local to the browser (BYOK: the Mistral API key never leaves
-// this device except in direct calls to api.mistral.ai).
+// Keep learning progress and the device connection local.
 
 const KEY = "taiwan-talk:v1";
 
 const DEFAULTS = {
   settings: {
-    apiKey: "",
+    connectionCode: "",
     model: "mistral-small-latest",
     sttModel: "", // discovered automatically when empty
     ttsVoice: "", // empty = auto-pick best zh-TW voice
@@ -17,6 +16,7 @@ const DEFAULTS = {
     micMode: "tap", // "tap" | "hold" | "live"
     voicePauseSec: 1.5, // live mode: silence before sending
     fontSize: "big", // "normal" | "big" | "xl" — hanzi/pinyin size
+    theme: "dark",
     customInstructions: "", // default instructions for every new chat
     lang: "zh", // "zh" | "en" — UI language
   },
@@ -40,8 +40,11 @@ export function load() {
   } catch {
     data = null;
   }
+  const settings = { ...(data?.settings || {}) };
+  const hasLegacyKey = Object.hasOwn(settings, "apiKey");
+  delete settings.apiKey;
   cache = {
-    settings: { ...DEFAULTS.settings, ...(data?.settings || {}) },
+    settings: { ...DEFAULTS.settings, ...settings },
     savedWords: Array.isArray(data?.savedWords) ? data.savedWords : [],
     conversations: Array.isArray(data?.conversations) ? data.conversations : [],
     toneStats: data?.toneStats && typeof data.toneStats === "object" ? data.toneStats : {},
@@ -51,6 +54,9 @@ export function load() {
     deleted: data?.deleted && typeof data.deleted === "object" ? data.deleted : {},
     sentences: Array.isArray(data?.sentences) ? data.sentences : [],
   };
+  if (hasLegacyKey) {
+    try { save(); } catch { /* Storage is unavailable. Keep the in-memory state usable. */ }
+  }
   return cache;
 }
 

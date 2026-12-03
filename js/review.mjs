@@ -1,9 +1,9 @@
 // review.mjs — post-conversation review: strengths, corrections, slang glossary,
 // tone notes, and vocabulary picks, via Mistral structured output.
 
-import { chatJson } from "./mistral.mjs?v=18";
-import { getSettings, addSavedWord } from "./store.mjs?v=18";
-import { buildSystemPrompt } from "./personas.mjs?v=18";
+import { chatJson } from "./mistral.mjs?v=19";
+import { getSettings, addSavedWord } from "./store.mjs?v=19";
+import { buildSystemPrompt } from "./personas.mjs?v=19";
 
 const REVIEW_SCHEMA = {
   type: "object",
@@ -74,7 +74,7 @@ const REVIEW_SCHEMA = {
 
 const DEMO_REVIEW = {
   overall:
-    "This is a demo review — add your Mistral API key in Settings to get real feedback on your conversation!",
+    "This is a demo review. Connect in Settings to get feedback on your conversation.",
   strengths: ["You kept the conversation going with questions", "You used a casual particle naturally"],
   corrections: [
     {
@@ -93,7 +93,7 @@ const DEMO_REVIEW = {
 
 export async function requestReview(conversation, persona) {
   const s = getSettings();
-  if (!s.apiKey) return DEMO_REVIEW;
+  if (!s.connectionCode) return DEMO_REVIEW;
 
   const transcript = conversation.messages
     .map((m) => {
@@ -112,7 +112,7 @@ export async function requestReview(conversation, persona) {
   ];
 
   const review = await chatJson({
-    apiKey: s.apiKey,
+    connectionCode: s.connectionCode,
     model: s.model,
     messages,
     schema: REVIEW_SCHEMA,

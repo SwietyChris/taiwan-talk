@@ -1,18 +1,18 @@
-const APP_VERSION = "v18";
+const APP_VERSION = "v19";
 // app.mjs — taiwan-talk application shell: home view, chat view, settings,
 // review modal, history, saved words.
 
-import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs?v=18";
-import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs?v=18";
-import { requestReview, saveReviewVocab } from "./review.mjs?v=18";
-import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs?v=18";
-import { onVoicesReady, pickBestZhVoice, getVoices, speak } from "./speech.mjs?v=18";
-import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=18";
-import { listModels, chat } from "./mistral.mjs?v=18";
-import { toTraditional, ensureConverter } from "./hanzi.mjs?v=18";
-import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs?v=18";
-import { t, applyI18n, lang } from "./i18n.mjs?v=18";
-import { initCards, cardsOnShow } from "./flashcards.mjs?v=18";
+import { PERSONAS, SCENARIOS, getPersona, getScenario } from "./personas.mjs?v=19";
+import { Conversation, ChatUI, stopSpeaking } from "./chat.mjs?v=19";
+import { requestReview, saveReviewVocab } from "./review.mjs?v=19";
+import { getSettings, updateSettings, saveConversation, getConversations, deleteConversation, getSavedWords, removeSavedWord } from "./store.mjs?v=19";
+import { onVoicesReady, pickBestZhVoice, getMandarinVoices, speak } from "./speech.mjs?v=19";
+import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=19";
+import { listModels, chat } from "./mistral.mjs?v=19";
+import { toTraditional, ensureConverter } from "./hanzi.mjs?v=19";
+import { initToneLab, tonelabOnShow, renderPairGrid, refreshToneLabStatic } from "./tonelab-ui.mjs?v=19";
+import { t, applyI18n, lang } from "./i18n.mjs?v=19";
+import { initCards, cardsOnShow } from "./flashcards.mjs?v=19";
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -38,6 +38,12 @@ function applyFontSize() {
   else if (s.fontSize === "xl") document.documentElement.classList.add("fs-xl");
 }
 
+function applyTheme() {
+  const root = document.documentElement;
+  root.dataset.theme = getSettings().theme === "light" ? "light" : "dark";
+  $('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--bg").trim();
+}
+
 function refreshMicPills() {
   const m = getSettings().micMode || "tap";
   $$(".mic-mode-row .mm-pill").forEach((p) => p.classList.toggle("sel", p.dataset.mode === m));
@@ -46,7 +52,9 @@ function refreshMicPills() {
 function openSettings() {
   const s = getSettings();
   $("#set-lang").value = lang();
-  $("#set-key").value = s.apiKey;
+  $("#set-theme").value = document.documentElement.dataset.theme;
+  $("#set-code").value = s.connectionCode;
+  $("#set-code-status").textContent = "";
   $("#set-model").value = s.model;
   $("#set-model").dataset.custom = s.model;
   $("#set-rate").value = s.ttsRate;
@@ -65,7 +73,7 @@ function openSettings() {
 function fillVoiceOptions() {
   const s = getSettings();
   const sel = $("#set-voice");
-  const zhVoices = getVoices().filter((v) => /^zh/i.test(v.lang));
+  const zhVoices = getMandarinVoices();
   sel.innerHTML = "";
   if (!zhVoices.length) {
     sel.innerHTML = `<option value="">${esc(t("voiceNone"))}</option>`;
@@ -78,9 +86,32 @@ function fillVoiceOptions() {
 }
 
 async function saveSettings() {
-  const key = $("#set-key").value.trim();
+  const codeInput = $("#set-code");
+  const code = codeInput.value.trim().toLowerCase();
+  const status = $("#set-code-status");
+  status.textContent = "";
+  if (code && code !== getSettings().connectionCode) {
+    if (!/^[a-f0-9]{64}$/.test(code)) {
+      status.textContent = t("invalidCodeFormat");
+      codeInput.focus();
+      return;
+    }
+    const button = $("#set-save");
+    button.disabled = true;
+    codeInput.readOnly = true;
+    status.textContent = t("checkingCode");
+    try {
+      await listModels(code);
+    } catch (error) {
+      status.textContent = error.message;
+      return;
+    } finally {
+      button.disabled = false;
+      codeInput.readOnly = false;
+    }
+  }
   updateSettings({
-    apiKey: key,
+    connectionCode: code,
     model: $("#set-model").value || "mistral-small-latest",
     ttsVoice: $("#set-voice").value || "",
     ttsRate: parseFloat($("#set-rate").value) || 0.95,
@@ -89,45 +120,34 @@ async function saveSettings() {
     sttMode: $("#set-stt").value || "auto",
     voicePauseSec: parseFloat($("#set-pause").value) || 1.5,
     fontSize: $("#set-fontsize").value || "big",
+    theme: $("#set-theme").value,
     customInstructions: $("#set-instructions").value.trim(),
     lang: $("#set-lang").value === "en" ? "en" : "zh",
   });
   $("#settings").classList.remove("open");
   applyI18n();
   applyFontSize();
+  applyTheme();
   refreshMicPills();
   renderHome();
   renderPairGrid?.();
   refreshToneLabStatic?.();
   chatUI?.render();
   cardsOnShow?.();
-  if (key) {
-    // validate + populate model list quietly
-    try {
-      const models = await listModels(key);
-      const sel = $("#set-model");
-      const preferred = ["mistral-small-latest", "mistral-medium-latest", "mistral-large-latest"];
-      const known = preferred.filter((p) => models.includes(p));
-      const others = models.filter((m) => !known.includes(m));
-      sel.innerHTML = [...known, ...others].map((m) => `<option ${m === getSettings().model ? "selected" : ""}>${esc(m)}</option>`).join("");
-    } catch {
-      /* invalid key: field-level feedback on next open */
-    }
-  }
 }
 
 // ---------- Home view ----------
 
 function renderHome() {
   const s = getSettings();
-  const hasKey = !!s.apiKey;
-  $("#demo-banner").style.display = hasKey ? "none" : "";
+  $("#demo-banner").style.display = s.connectionCode ? "none" : "";
 
   // personas
   const grid = $("#persona-grid");
+  const activePersona = selectedPersona();
   grid.innerHTML = PERSONAS.map(
     (p) => `
-    <button class="persona-card" data-persona="${p.id}">
+    <button class="persona-card${p.id === activePersona ? " sel" : ""}" data-persona="${p.id}" aria-pressed="${p.id === activePersona}">
       <span class="p-emoji">${p.emoji}</span>
       <span class="p-name">${p.name}</span>
       <span class="p-py">${p.pinyinName}</span>
@@ -136,9 +156,10 @@ function renderHome() {
   ).join("");
 
   // scenarios
+  const activeScenario = selectedScenario();
   $("#scenario-row").innerHTML = SCENARIOS.map(
     (sc) => `
-    <button class="chip" data-scenario="${sc.id}">
+    <button class="chip${sc.id === activeScenario ? " sel" : ""}" data-scenario="${sc.id}" aria-pressed="${sc.id === activeScenario}">
       <span>${sc.icon}</span> ${esc(scenarioLabel(sc))}
     </button>`
   ).join("");
@@ -185,7 +206,15 @@ function selectedPersona() {
   return $(".persona-card.sel")?.dataset.persona || PERSONAS[0].id;
 }
 function selectedScenario() {
-  return $(".chip.sel")?.dataset.scenario || SCENARIOS[0].id;
+  return $("#scenario-row .chip.sel")?.dataset.scenario || SCENARIOS[0].id;
+}
+
+function markSelection(buttons, selected) {
+  for (const button of buttons) {
+    const active = button === selected;
+    button.classList.toggle("sel", active);
+    button.setAttribute("aria-pressed", active);
+  }
 }
 
 // ---------- Chat flow ----------
@@ -308,7 +337,7 @@ function startChat(personaId, scenarioId, existing) {
     }
   }
   chatUI.render();
-  $("#chat-input").focus?.();
+  if (window.matchMedia("(pointer: fine)").matches) $("#chat-input").focus({ preventScroll: true });
 }
 
 async function openFromAI(persona, scenario) {
@@ -318,7 +347,7 @@ async function openFromAI(persona, scenario) {
   try {
     opener = (
       await chat({
-        apiKey: s.apiKey,
+        connectionCode: s.connectionCode,
         model: s.model,
         messages: [
           {
@@ -422,6 +451,15 @@ function showReview(review) {
   r.classList.add("open");
 }
 
+function resizeChat() {
+  const viewport = window.visualViewport;
+  if (viewport?.scale === 1) {
+    $("#chat").style.setProperty("--chat-viewport-height", `${viewport.height}px`);
+  } else {
+    $("#chat").style.removeProperty("--chat-viewport-height");
+  }
+}
+
 function showView(name) {
   const target = $("#" + name); // home | chat | tonelab | cards
   if (!target) {
@@ -431,6 +469,11 @@ function showView(name) {
   }
   $$(".view").forEach((v) => v.classList.remove("active"));
   target.classList.add("active");
+  document.body.classList.toggle("chat-open", name === "chat");
+  if (name === "chat") {
+    resizeChat();
+    window.scrollTo(0, 0);
+  }
   $$(".tab").forEach((t) => t.classList.toggle("sel", t.dataset.view === (name === "chat" ? "home" : name)));
   if (name === "tonelab") tonelabOnShow?.();
   if (name === "cards") cardsOnShow?.();
@@ -471,28 +514,17 @@ window.addEventListener("unhandledrejection", (e) => showErrorBanner("Promise: "
 async function boot() {
   window.__TT_BOOTED__ = true;
   console.log("[taiwan-talk] boot " + APP_VERSION);
+  applyTheme();
   await Promise.all([ensurePinyin(), ensureConverter()]);
 
   // voices
   onVoicesReady(() => fillVoiceOptions());
 
   // demo banner
-  $("#demo-banner").style.display = getSettings().apiKey ? "none" : "";
+  $("#demo-banner").style.display = getSettings().connectionCode ? "none" : "";
 
   applyI18n();
   renderHome();
-  // SW hygiene: drop duplicate query-versioned registrations; the stable
-  // "sw.js" registration in index.html takes over (byte-diff updates).
-  if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.getRegistrations().then((rs) => {
-      // keep the stable "sw.js" registration (its network-first fetch handler
-      // is what prevents stale-module mixes); drop only old query-versioned ones
-      for (const r of rs) {
-        const url = r.active?.scriptURL || r.installing?.scriptURL || "";
-        if (!url.endsWith("/sw.js")) r.unregister().catch(() => {});
-      }
-    }).catch(() => {});
-  }
 
   applyFontSize();
   refreshMicPills();
@@ -520,16 +552,12 @@ async function boot() {
   $("#persona-grid").addEventListener("click", (e) => {
     const card = e.target.closest(".persona-card");
     if (!card) return;
-    $$(".persona-card").forEach((c) => c.classList.remove("sel"));
-    card.classList.add("sel");
-    const p = getPersona(card.dataset.persona);
-    $("#persona-bio").textContent = personaTag(p);
+    markSelection($$(".persona-card"), card);
   });
   $("#scenario-row").addEventListener("click", (e) => {
     const chip = e.target.closest(".chip");
     if (!chip) return;
-    $$(".chip").forEach((c) => c.classList.remove("sel"));
-    chip.classList.add("sel");
+    markSelection($$("#scenario-row .chip"), chip);
   });
 
   // start
@@ -548,7 +576,7 @@ async function boot() {
       personaName: c.personaName,
       scenarioLabel: c.scenarioLabel,
       startedAt: c.startedAt,
-      demo: !getSettings().apiKey,
+      demo: !getSettings().connectionCode,
       messages: c.messages || [],
       busy: false,
     });
@@ -568,10 +596,13 @@ async function boot() {
     await chatUI.handleSend($("#chat-input"), persistConv);
   };
   $("#chat-input").addEventListener("keydown", (e) => {
-    if (e.key === "Enter" && !e.shiftKey) {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing && e.keyCode !== 229) {
       e.preventDefault();
       $("#btn-send").click();
     }
+  });
+  window.visualViewport?.addEventListener("resize", () => {
+    if (document.body.classList.contains("chat-open")) resizeChat();
   });
   // mic: mode-aware (tap / hold / live) + mode pills
   const micBtn = $("#mic-btn");

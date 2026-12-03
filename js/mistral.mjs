@@ -1,8 +1,6 @@
-// mistral.mjs — direct browser → Mistral API client (BYOK pattern from bahasa-cards).
-// Mistral's API serves CORS `Access-Control-Allow-Origin: *`, so a static site
-// can call it directly with a user-provided key stored in localStorage.
+import { TUTOR_API_ORIGIN } from "./connection-config.mjs?v=19";
 
-const API = "https://api.mistral.ai/v1";
+const API = TUTOR_API_ORIGIN && `${TUTOR_API_ORIGIN}/api/mistral/v1`;
 
 export class MistralError extends Error {
   constructor(message, status) {
@@ -29,15 +27,24 @@ function extractApiError(body) {
   }
 }
 
-async function request(path, opts, apiKey) {
-  if (!apiKey) throw new MistralError("沒有設定 API key（No API key set）", 0);
+async function request(path, opts, connectionCode) {
+  if (!API) throw new MistralError("AI 服務尚未設定（AI connection is not set up）", 0);
+  if (!connectionCode) throw new MistralError("請先連線（Connect this device in Settings）", 401);
+  const headers = new Headers(opts.headers);
+  headers.set("Authorization", `Bearer ${connectionCode}`);
   let res;
   try {
-    res = await fetch(`${API}${path}`, opts);
+    res = await fetch(`${API}${path}`, {
+      ...opts,
+      headers,
+      cache: "no-store",
+      credentials: "same-origin",
+      redirect: "error",
+    });
   } catch (e) {
-    // fetch throws TypeError on network/CORS failures
+    if (opts.signal?.aborted) throw e;
     throw new MistralError(
-      "連不上 Mistral API（network/CORS blocked）。請確認網路連線。如果你在無痕模式或裝了隱私擴充套件，試著關掉再試。",
+      "連不上 AI 服務。請確認網路連線（Could not reach the AI service）。",
       0
     );
   }
@@ -50,7 +57,7 @@ async function request(path, opts, apiKey) {
     } catch {
       /* ignore parse errors */
     }
-    if (res.status === 401) msg = "API key 無效或過期（invalid API key）。到 Mistral Studio 重新複製一次。";
+    if (res.status === 401) msg = "連線碼無效。請到設定重新連線（Invalid connection code）。";
     if (res.status === 429) msg = "速率限制（rate limit）。等幾秒再試一次。";
     if (res.status === 402) msg = "Mistral 帳號額度不足（payment required）。";
     throw new MistralError(msg, res.status);
@@ -58,21 +65,16 @@ async function request(path, opts, apiKey) {
   return res;
 }
 
-function headers(apiKey) {
-  return {
-    Authorization: `Bearer ${apiKey}`,
-    "Content-Type": "application/json",
-  };
-}
+const JSON_HEADERS = { "Content-Type": "application/json" };
 
 // ---- Chat completions ----
 
-export async function chat({ apiKey, model, messages, temperature = 0.8, maxTokens = 500, signal }) {
+export async function chat({ connectionCode, model, messages, temperature = 0.8, maxTokens = 500, signal }) {
   const res = await request(
     "/chat/completions",
     {
       method: "POST",
-      headers: headers(apiKey),
+      headers: JSON_HEADERS,
       body: JSON.stringify({
         model: model || "mistral-small-latest",
         messages,
@@ -81,7 +83,7 @@ export async function chat({ apiKey, model, messages, temperature = 0.8, maxToke
       }),
       signal,
     },
-    apiKey
+    connectionCode
   );
   const data = await res.json();
   return data.choices?.[0]?.message?.content || "";
@@ -89,13 +91,13 @@ export async function chat({ apiKey, model, messages, temperature = 0.8, maxToke
 
 // Structured output: ask for JSON. Tries response_format json_schema first,
 // falls back to prompt-based JSON with brace extraction (bahasa-cards lesson).
-export async function chatJson({ apiKey, model, messages, schema, schemaName = "response", temperature = 0.4, maxTokens = 1600, signal }) {
+export async function chatJson({ connectionCode, model, messages, schema, schemaName = "response", temperature = 0.4, maxTokens = 1600, signal }) {
   try {
     const res = await request(
       "/chat/completions",
       {
         method: "POST",
-        headers: headers(apiKey),
+        headers: JSON_HEADERS,
         body: JSON.stringify({
           model: model || "mistral-small-latest",
           messages,
@@ -108,20 +110,20 @@ export async function chatJson({ apiKey, model, messages, schema, schemaName = "
         }),
         signal,
       },
-      apiKey
+      connectionCode
     );
     const data = await res.json();
     const txt = data.choices?.[0]?.message?.content;
     if (txt) return JSON.parse(txt);
     throw new Error("empty response");
   } catch (e) {
-    if (e instanceof MistralError && (e.status === 401 || e.status === 429 || e.status === 402)) throw e;
+    if (signal?.aborted || (e instanceof MistralError && ![400, 422].includes(e.status))) throw e;
     // Fallback: ask again with plain JSON instruction
     const retryMsgs = [
       ...messages,
       { role: "system", content: "只輸出 JSON。不要 markdown、不要解釋。" },
     ];
-    const txt = await chat({ apiKey, model, messages: retryMsgs, temperature, maxTokens, signal });
+    const txt = await chat({ connectionCode, model, messages: retryMsgs, temperature, maxTokens, signal });
     const m = txt.match(/\{[\s\S]*\}/);
     if (!m) throw new MistralError("AI 回覆不是有效的 JSON，請再試一次。", 0);
     return JSON.parse(m[0]);
@@ -142,10 +144,10 @@ let transcribeModelCache = null;
 
 // Discover a transcription model id from /v1/models (audio models are not
 // always listed there — caller falls back to TRANSCRIBE_MODEL_FALLBACKS).
-export async function pickTranscribeModel(apiKey) {
+export async function pickTranscribeModel(connectionCode) {
   if (transcribeModelCache) return transcribeModelCache;
   try {
-    const res = await request("/models", { headers: headers(apiKey) }, apiKey);
+    const res = await request("/models", {}, connectionCode);
     const data = await res.json();
     const ids = (data.data || []).map((m) => m.id);
     const pref = [
@@ -160,14 +162,15 @@ export async function pickTranscribeModel(apiKey) {
   }
 }
 
-export async function transcribeAudio({ apiKey, blob, signal }) {
-  const discovered = transcribeModelCache || (await pickTranscribeModel(apiKey));
+export async function transcribeAudio({ connectionCode, blob, signal }) {
+  const discovered = transcribeModelCache || (await pickTranscribeModel(connectionCode));
   const candidates = [...new Set([discovered, ...TRANSCRIBE_MODEL_FALLBACKS].filter(Boolean))];
 
   let lastErr = null;
   for (const model of candidates) {
     const form = new FormData();
-    const ext = blob.type && blob.type.includes("mp4") ? "m4a" : "webm";
+    const type = blob.type.split(";")[0];
+    const ext = { "audio/mp4": "m4a", "audio/ogg": "ogg" }[type] || "webm";
     form.append("file", blob, `speech.${ext}`);
     form.append("model", model);
     // no `language` param: Voxtral auto-detects and the param conflicts with
@@ -177,18 +180,17 @@ export async function transcribeAudio({ apiKey, blob, signal }) {
         "/audio/transcriptions",
         {
           method: "POST",
-          headers: { Authorization: `Bearer ${apiKey}` }, // no Content-Type: FormData sets it
           body: form,
           signal,
         },
-        apiKey
+        connectionCode
       );
       const data = await res.json();
       transcribeModelCache = model; // remember what worked
       return (data.text || "").trim();
     } catch (e) {
       lastErr = e;
-      if (e instanceof MistralError && [401, 429, 402].includes(e.status)) throw e; // key/billing issues: no point retrying
+      if (signal?.aborted || (e instanceof MistralError && ![400, 404, 422].includes(e.status))) throw e;
       // 4xx (bad model id / format): try next candidate
     }
   }
@@ -197,8 +199,8 @@ export async function transcribeAudio({ apiKey, blob, signal }) {
 
 // ---- Model list for settings UI ----
 
-export async function listModels(apiKey) {
-  const res = await request("/models", { headers: headers(apiKey) }, apiKey);
+export async function listModels(connectionCode) {
+  const res = await request("/models", {}, connectionCode);
   const data = await res.json();
   return (data.data || []).map((m) => m.id).filter((id) => !/embed|ocr|moderation|transcribe|tts/.test(id));
 }

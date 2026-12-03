@@ -9,11 +9,11 @@
 //   thread where you write or speak a sentence and Mistral corrects + adds
 //   Taiwan-life context and speakable example sentences (zh-TW OS voice)
 
-import { WORDLIST } from "./wordlist.mjs?v=18";
-import { load, save, getSettings } from "./store.mjs?v=18";
-import { chatJson, transcribeAudio } from "./mistral.mjs?v=18";
-import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=18";
-import { t } from "./i18n.mjs?v=18";
+import { WORDLIST } from "./wordlist.mjs?v=19";
+import { load, save, getSettings } from "./store.mjs?v=19";
+import { chatJson, transcribeAudio } from "./mistral.mjs?v=19";
+import { speak, Recorder, pickBestZhVoice, unlockAudio } from "./speech.mjs?v=19";
+import { t } from "./i18n.mjs?v=19";
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
@@ -48,7 +48,7 @@ const tr = (key) => translations()[key] || "";
 
 function currentListWords() {
   if (selectedLevel === SENT_ID) {
-    return sentences().map((s) => ({ key: "s:" + s.id, levelId: SENT_ID, row: [-1, s.zh, s.py, ""], en: s.note ? `${s.en} · ${s.note}` : s.en }));
+    return sentences().map((s) => ({ key: "s:" + s.id, levelId: SENT_ID, row: [-1, s.zh, s.py, ""], en: s.en && s.note ? `${s.en} · ${s.note}` : s.en }));
   }
   if (selectedLevel === REVIEW_ID) {
     return reviewList()
@@ -68,31 +68,43 @@ function speakZh(text, mul = 1) {
 // ---------- translations (Mistral, cached) ----------
 
 async function ensureTranslations(keys) {
-  const missing = keys.filter((k) => !translations()[k] && INDEX[k]);
+  const missing = keys.flatMap((key) => {
+    const sentence = key.startsWith("s:") ? sentences().find((s) => "s:" + s.id === key) : null;
+    if (tr(key) || sentence?.en) return [];
+    const source = sentence?.zh || (INDEX[key] && key.slice(key.indexOf("|") + 1));
+    return source ? [{ key, source }] : [];
+  });
   if (!missing.length) return;
   const s = getSettings();
-  if (!s.apiKey) return;
-  const words = missing.map((k) => k.split("|")[1]);
+  if (!s.connectionCode) return;
+  const words = missing.map(({ source }) => source);
   const out = await chatJson({
-    apiKey: s.apiKey,
+    connectionCode: s.connectionCode,
     model: s.model,
     schemaName: "translations",
     schema: {
       type: "object",
-      properties: { items: { type: "array", items: { type: "object", properties: { k: { type: "string" }, en: { type: "string" } }, required: ["k", "en"] } } },
+      properties: { items: { type: "array", items: { type: "object", properties: { k: { type: "string" }, en: { type: "string" } }, required: ["k", "en"], additionalProperties: false } } },
       required: ["items"],
+      additionalProperties: false,
     },
     messages: [
-      { role: "system", content: "You translate Mandarin vocabulary (Traditional Chinese, Taiwan usage) into concise English (1-6 words). Output JSON only: {\"items\":[{\"k\":<exact input word>,\"en\":<gloss>}]}, same order." },
+      { role: "system", content: "Translate each Traditional Chinese input into natural English for a Taiwan Mandarin learner. Give concise word glosses and full sentence translations. Output JSON only: {\"items\":[{\"k\":<exact input text>,\"en\":<translation>}]}. Copy each input exactly into k." },
       { role: "user", content: JSON.stringify(words) },
     ],
     maxTokens: 1200,
   });
   const tr2 = translations();
-  (out?.items || []).forEach((it, i) => {
-    if (it?.en) tr2[missing[i]] = it.en; // positional — most reliable
-    if (it?.k && INDEX[`${INDEX[missing[i]].levelId}|${it.k}`]) tr2[`${INDEX[missing[i]].levelId}|${it.k}`] = it.en;
-  });
+  const glosses = new Map();
+  for (const item of Array.isArray(out?.items) ? out.items : []) {
+    if (typeof item?.k === "string" && typeof item.en === "string" && item.en.trim()) {
+      glosses.set(item.k.trim(), item.en.trim());
+    }
+  }
+  for (const { key, source } of missing) {
+    const gloss = glosses.get(source.trim());
+    if (gloss && !tr2[key]) tr2[key] = gloss;
+  }
   save();
 }
 
@@ -158,8 +170,8 @@ export function renderCardsHome() {
   $("#fc-list").style.display = "";
 
   renderList();
-  const visible = words.slice(0, listLimit).map((w) => w.key);
-  if (getSettings().apiKey && visible.some((k) => !translations()[k])) {
+  const visible = words.filter((w) => !enOf(w)).slice(0, 25).map((w) => w.key);
+  if (getSettings().connectionCode && visible.some((k) => !translations()[k])) {
     ensureTranslations(visible).then(() => { if (!session && !practice) renderList(); }).catch(() => {});
   }
 }
@@ -175,7 +187,16 @@ function renderList() {
     const div = document.createElement("div");
     div.className = "fc-row";
     div.dataset.key = w.key;
-    div.innerHTML = `<span class="fc-r-word">${w.row[1]}</span><span class="fc-r-py">${w.row[2] || ""}</span><span class="fc-r-en">${enOf(w) || "…"}</span>`;
+    for (const [className, text] of [
+      ["fc-r-word", w.row[1]],
+      ["fc-r-py", w.row[2] || ""],
+      ["fc-r-en", enOf(w) || "…"],
+    ]) {
+      const span = document.createElement("span");
+      span.className = className;
+      span.textContent = text;
+      div.appendChild(span);
+    }
     const mkBtn = (label, title, fn) => {
       const b = document.createElement("button");
       b.className = "tool";
@@ -205,10 +226,11 @@ function renderList() {
       more.className = "btn small secondary";
       more.textContent = t("listMore");
       more.onclick = () => {
+        const previousLimit = listLimit;
         listLimit += 300;
         renderList();
-        const vis = currentListWords().slice(0, listLimit).map((w) => w.key);
-        if (getSettings().apiKey) ensureTranslations(vis).then(() => { if (!session && !practice) renderList(); }).catch(() => {});
+        const vis = currentListWords().slice(previousLimit, listLimit).filter((w) => !enOf(w)).slice(0, 25).map((w) => w.key);
+        if (getSettings().connectionCode) ensureTranslations(vis).then(() => { if (!session && !practice) renderList(); }).catch(() => {});
       };
       el.appendChild(more);
     }
@@ -219,7 +241,7 @@ function editRow(rowEl, w) {
   const key = w.key;
   const enSpan = rowEl.querySelector(".fc-r-en");
   if (!enSpan || rowEl.querySelector("input")) return;
-  const cur = w.levelId === SENT_ID ? (sentences().find((s) => "s:" + s.id === key)?.en || "") : tr(key);
+  const cur = w.levelId === SENT_ID ? (sentences().find((s) => "s:" + s.id === key)?.en || tr(key)) : tr(key);
   enSpan.innerHTML = "";
   const inp = document.createElement("input");
   inp.type = "text";
@@ -242,30 +264,45 @@ function editRow(rowEl, w) {
   };
   ok.onclick = () => done(true);
   cancel.onclick = () => done(false);
-  inp.onkeydown = (e) => { if (e.key === "Enter") done(true); if (e.key === "Escape") done(false); };
+  inp.onkeydown = (e) => {
+    if (e.isComposing || e.keyCode === 229) return;
+    if (e.key === "Enter") done(true);
+    if (e.key === "Escape") done(false);
+  };
 }
 
 // ---------- translate whole list ----------
 
 async function translateWholeList(btn) {
   const s = getSettings();
-  if (!s.apiKey) { $("#fc-summary").textContent = t("needKey"); return; }
+  if (!s.connectionCode) { $("#fc-summary").textContent = t("needKey"); return; }
   const words = currentListWords();
-  const missing = words.map((w) => w.key).filter((k) => !translations()[k]);
+  const level = selectedLevel;
+  const missing = words.filter((w) => !enOf(w)).map((w) => w.key);
   if (!missing.length) { $("#fc-summary").textContent = t("translatedDone"); return; }
   btn.disabled = true;
   const CH = 25;
+  let failure = "";
   try {
     for (let i = 0; i < missing.length; i += CH) {
       const chunk = missing.slice(i, i + CH);
-      $("#fc-summary").textContent = t("translatingList", { a: Math.min(i + CH, missing.length), b: missing.length });
-      try { await ensureTranslations(chunk); } catch (e) { console.error("translate chunk failed", e); }
-      renderList();
+      if (level !== selectedLevel || session || practice) return;
+      $("#fc-summary").textContent = t("translatingList", { a: i, b: missing.length });
+      try {
+        await ensureTranslations(chunk);
+      } catch (error) {
+        failure = error?.message || "";
+        break;
+      }
+      if (level === selectedLevel && !session && !practice) renderList();
     }
-    $("#fc-summary").textContent = t("translatedDone");
+    if (level !== selectedLevel || session || practice) return;
+    const remaining = currentListWords().filter((w) => !enOf(w)).length;
+    $("#fc-summary").textContent = failure || (remaining
+      ? t("translationIncomplete", { n: remaining })
+      : t("translatedDone"));
   } finally {
     btn.disabled = false;
-    renderCardsHome();
   }
 }
 
@@ -309,7 +346,7 @@ function renderSessionCard() {
 async function flipCard() {
   if (!session) return;
   const w = session.queue[session.idx];
-  if (w.levelId !== SENT_ID && !tr(w.key)) {
+  if (!enOf(w)) {
     $("#fc-en").textContent = t("translating");
     try { await ensureTranslations([w.key]); } catch {}
     $("#fc-en").textContent = tr(w.key) || "?";
@@ -381,7 +418,7 @@ function coachUserPrompt(w, mode, userText) {
 
 async function startPractice() {
   const s = getSettings();
-  if (!s.apiKey) { $("#fc-summary").textContent = t("needKey"); return; }
+  if (!s.connectionCode) { $("#fc-summary").textContent = t("needKey"); return; }
   const words = currentListWords();
   practice = { words: [...words].sort(() => Math.random() - 0.5), idx: 0, convos: {}, busy: false }; // whole list
   $("#fc-list").style.display = "none";
@@ -542,7 +579,7 @@ async function coach(mode, userText = "", label = "") {
   try {
     const s = getSettings();
     const out = await chatJson({
-      apiKey: s.apiKey,
+      connectionCode: s.connectionCode,
       model: s.model,
       schemaName: "coach",
       schema: COACH_SCHEMA,
@@ -584,7 +621,7 @@ async function practiceMic() {
     if (!blob) return;
     btn.textContent = "…";
     try {
-      const text = await transcribeAudio({ apiKey: s.apiKey, blob });
+      const text = await transcribeAudio({ connectionCode: s.connectionCode, blob });
       if (text) $("#fcp-input").value = ($("#fcp-input").value + " " + text).trim();
     } catch (e) {
       appendErrorTurn(e);
@@ -631,7 +668,9 @@ export function initCards() {
   };
   // practice (coach) wiring
   $("#fcp-send").onclick = sendPractice;
-  $("#fcp-input").addEventListener("keydown", (e) => { if (e.key === "Enter") sendPractice(); });
+  $("#fcp-input").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.isComposing && e.keyCode !== 229) sendPractice();
+  });
   $("#fcp-mic").onclick = practiceMic;
   $("#fcp-listen").onclick = () => practice && speakZh(firstAlt(practice.words[practice.idx].row[1]), 1);
   $("#fcp-listen-08").onclick = () => practice && speakZh(firstAlt(practice.words[practice.idx].row[1]), 0.8);

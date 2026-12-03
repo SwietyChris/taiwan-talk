@@ -40,16 +40,19 @@ export function onVoicesReady(cb) {
   setTimeout(() => cb(getVoices()), 250);
 }
 
-// zh-TW first, then any zh. A voice "sounds Taiwanese" when its lang is
-// zh-TW / zh_TW / cmn-TW. Mainland zh-CN voices are the last resort.
+export function getMandarinVoices() {
+  return getVoices().filter((v) => /^(?:zh|cmn)(?:[-_]|$)/i.test(v.lang));
+}
+
+// Prefer a Taiwan-region voice when the device offers one.
 export function pickBestZhVoice(preferredName = "") {
-  const voices = getVoices().filter((v) => /^zh/i.test(v.lang));
+  const voices = getMandarinVoices();
   if (!voices.length) return null;
   if (preferredName) {
     const exact = voices.find((v) => v.name === preferredName);
     if (exact) return exact;
   }
-  const tw = voices.find((v) => /zh[-_]]?TW|cmn[-_]TW|台/i.test(v.lang + v.name));
+  const tw = voices.find((v) => /^(?:zh|cmn)(?:[-_]Hant)?[-_]TW(?:[-_]|$)/i.test(v.lang));
   return tw || voices[0];
 }
 
@@ -80,7 +83,7 @@ export function stopSpeaking() {
 }
 
 export function hasZhVoice() {
-  return getVoices().some((v) => /^zh/i.test(v.lang));
+  return getMandarinVoices().length > 0;
 }
 
 // ---- Microphone recording ----

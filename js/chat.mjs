@@ -1,14 +1,14 @@
 // chat.mjs — conversation flow: state, Mistral calls, bubble rendering,
 // demo mode (no key), save-word, per-message translation.
 
-import { getPersona, getScenario, buildSystemPrompt } from "./personas.mjs?v=18";
-import { getSettings } from "./store.mjs?v=18";
-import { addSavedWord } from "./store.mjs?v=18";
-import { chat, transcribeAudio } from "./mistral.mjs?v=18";
-import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=18";
-import { toTraditional } from "./hanzi.mjs?v=18";
-import { t } from "./i18n.mjs?v=18";
-import { speak, stopSpeaking, Recorder, pickBestZhVoice, LiveMic, waitForTtsDone, browserRecognitionSupported, listenBrowser, unlockAudio } from "./speech.mjs?v=18";
+import { getPersona, getScenario, buildSystemPrompt } from "./personas.mjs?v=19";
+import { getSettings } from "./store.mjs?v=19";
+import { addSavedWord } from "./store.mjs?v=19";
+import { chat, transcribeAudio } from "./mistral.mjs?v=19";
+import { ensurePinyin, toPinyin } from "./pinyin.mjs?v=19";
+import { toTraditional } from "./hanzi.mjs?v=19";
+import { t } from "./i18n.mjs?v=19";
+import { speak, stopSpeaking, Recorder, pickBestZhVoice, LiveMic, waitForTtsDone, browserRecognitionSupported, listenBrowser, unlockAudio } from "./speech.mjs?v=19";
 
 export class Conversation {
   constructor(personaId, scenarioId) {
@@ -16,7 +16,7 @@ export class Conversation {
     this.scenario = getScenario(scenarioId);
     this.id = `c${Date.now()}`;
     this.messages = []; // {role, content, spoken?:bool, pinyin?:string, translation?}
-    this.demo = !getSettings().apiKey;
+    this.demo = !getSettings().connectionCode;
     this.demoIndex = 0;
     this.busy = false;
     this.recorder = null;
@@ -58,7 +58,7 @@ export class Conversation {
 
   async sendSpoken(blob) {
     const s = getSettings();
-    const text = await transcribeAudio({ apiKey: s.apiKey, blob });
+    const text = await transcribeAudio({ connectionCode: s.connectionCode, blob });
     if (!text) throw new Error("沒有聽到內容（nothing transcribed）— 再試一次，靠近麥克風一點");
     this.push("user", text, { spoken: true });
     return this.fetchReply(text);
@@ -86,7 +86,7 @@ export class Conversation {
           ...this.history().slice(-24),
         ];
         replyText = await chat({
-          apiKey: s.apiKey,
+          connectionCode: s.connectionCode,
           model: s.model,
           messages,
           temperature: 0.9,
@@ -114,7 +114,7 @@ export class Conversation {
         msg.translation = "（Demo 模式：加入 API key 後可以翻譯每句話）";
       } else {
         const out = await chat({
-          apiKey: s.apiKey,
+          connectionCode: s.connectionCode,
           model: s.model,
           messages: [
             {
@@ -319,7 +319,7 @@ export class ChatUI {
       await this.afterUserUtterance(blob, micBtn);
     } else {
       stopSpeaking();
-      if (s.sttMode === "browser" || (!s.apiKey && s.sttMode === "auto")) {
+      if (s.sttMode === "browser" || (!s.connectionCode && s.sttMode === "auto")) {
         this.startBrowserSTT(micBtn);
         return;
       }
@@ -401,8 +401,8 @@ export class ChatUI {
     unlockAudio();
     if (this.live) return;
     const s = getSettings();
-    if (!s.apiKey) {
-      this.error("即時模式需要 API key（語音辨識要用 Voxtral）。到 ⚙️ 設定貼上 key，或先用「點按／長按」模式。");
+    if (!s.connectionCode) {
+      this.error(t("needKey"));
       return;
     }
     try {
